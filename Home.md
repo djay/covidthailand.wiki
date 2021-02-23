@@ -58,7 +58,18 @@ There are several possible numbers that could be used for this. The most accurat
 
 # Where is the testing happening?
 
-This data is taken from the weekly summary of testing across the various Thailand health districts. 
+This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov.
 
 [[ tests_area.png ]]
 
+# Where are the cases/positive results
+
+I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data.
+
+[[ pos_area.png ]]
+
+# Is enough testing being done in each part of thailand?
+
+Positivity is calculated as pos/tests for each area and then scaled according to the total positivity for that time period
+
+[[ positivity_area.png ]]
