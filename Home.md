@@ -19,7 +19,7 @@ It turns out the "Tests" number in the situation reports is unlikely to mean "Te
 
 After this I discovered OurWorldInData was also graphing Thailand testing data. However at that time it was at least a month out of date.
 
-[![OurWorldInData Thailand Tests](https://ourworldindata.org/7922c5ac-bf4c-4f24-98d9-4842e4c9a616)](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
+[![OurWorldInData Thailand Tests](blob:https://ourworldindata.org/3a031a53-b416-49e8-b11b-c78e4912b2d3)](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
 
 
 After talking to OurWorldInData about if they could use the PUI numbers instead to get more up to date testing data they said that MOPH had made available an XLSX on their site previously that had actual testing data and this is what they preferred to use. 
