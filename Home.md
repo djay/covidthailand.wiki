@@ -41,24 +41,30 @@ The PUI's follow the testing numbers reasonably well (except for April and Jan w
 
 # How many confirmed cases/positive tests?
 
-You'd think this number would be the easiest to get and understand.
+You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
-The Confirmed cases seems to be more useful to use than the positive test results as the positive test results seems to exclude the results from tests done as part of the active case finding during Jan/Feb 2021. However confirmed cases in April seem to be much lower than positive tests results during that period which is so far unexplained.
+## First Wave
+In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
+
+## Second Wave
+
+During the second wave positive results and cases were closer up until early Feburary. At this time there was a government inititive to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. There could be many reasons for this such as a different kinds of tests being used (such as rapid tests or antibody tests) and those aren't part of the data set. 
+
 
 [[ cases.png ]] 
 
 
-
 # Is enough testing being done?
 
-WHO recommends a positivity rate of under 3%. This is the number of positive results / number of people tested.
-There are several possible numbers that could be used for this. The most accurate is perhaps the purple "Positivity Tests/Cases" line. 
+One way to work out if enough testing is being done is to measure positivity, the number of positive tests / tests performed, or the number of confirmed cases / people tested. Since we aren't sure on the confirmed cases in April or the positive test data in Feb it makes it hard to know which positivity metric is more correct.
+
+WHO recommends a positivity rate of under 3%.
 
 [[ positivity.png ]]
 
 # Where is the testing happening?
 
-This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov.
+This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov. It seems to correspond with the public tests but it's hard to tell. This means the total tests done would be more than this.
 
 [[ tests_area.png ]]
 
