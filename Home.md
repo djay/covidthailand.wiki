@@ -55,11 +55,17 @@ During the second wave positive results and cases were closer up until early Feb
 
 # Is enough testing being done?
 
-One way to work out if enough testing is being done is to measure positivity, the number of positive tests / tests performed, or the number of confirmed cases / people tested. Since we aren't sure on the confirmed cases in April or the positive test data in Feb it makes it hard to know which positivity metric is more correct.
+One way to work out if enough testing is being done is to measure positivity, the number of positive tests / tests performed, or the number of confirmed cases / people tested. This should answer the question "if we test more will we find more", because if we are currently testing and only finding 1 in 100 positive then testing more might not that much more.  
+
+Since we aren't sure on the confirmed cases in April or the positive test data in Feb it makes it hard to know which positivity metric is more correct.
 
 WHO recommends a positivity rate of under 3%.
 
 [[ positivity.png ]]
+
+Using positivity as a way to measure testing does depend however how you determine who to test. It assumes everyone has an equal chance of being tested.
+The outbreak in with the migrant workers showed that positivity is not enough, since these workers had strong disincentives to not get tested (lack of insurance, illegal immigration status, not much money or time to go to the doctor, fear of losing income by being quarantined etc).
+
 
 # Where is the testing happening?
 
