@@ -13,20 +13,26 @@ Then I started seeing Test numbers appear next to daily PUI numbers so I started
 
 [[ tests.png ]]
 
-It turns out the "Tests" number in the situation reports is unlikely to mean "Tests Performed" but rather a measure of the number people tested including those who did not meet PUI criteria. This number is not very useful as it seems to just be the PUI number with 
+It turns out the "Tests" number in the situation reports is unlikely to mean "Tests Performed" but rather a measure of the number people tested including those who did not meet PUI criteria. This number is not very useful as it seems to just be the daily PUI number with a couple of dumps additional numbers mid year (possibly everyone privately tested up to that point). 
+
+## OurWorldInData
 
 After this I discovered OurWorldInData was also graphing Thailand testing data. However at that time it was at least a month out of date.
 
-<iframe src="https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World" loading="lazy" style="width: 100%; height: 600px; border: 0px none;"></iframe>
+[[https://ourworldindata.org/7922c5ac-bf4c-4f24-98d9-4842e4c9a616]](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
+
 
 After talking to OurWorldInData about if they could use the PUI numbers instead to get more up to date testing data they said that MOPH had made available an XLSX on their site previously that had actual testing data and this is what they preferred to use. 
 
-A few days later they let me know the XLSX data was available again and updated
+A few days later they let me know the XLSX data was available again and updated.
 
-There are two sourcing for testing data. The situation reports quote a PUI and Tests performed numbers. However they are largely follow the same curve which indicates the Tests number is most likely "People tested" rather than actually tests performed. It is about 30% larger than the PUI number which seems to indicate it might include those tested privately that weren't considered for free testing since they didn't qualify for the PUI criteria. PUI stands for Person Under Investigation and the criteria determine that someone should be tested based on their symptoms and/or who they have had contact with. That criteria has changed over time.
+## MOPH Testing data
 
-The other source of testing seems to show numbers of tests performed and is consistently higher than the PUI numbers indicating it most likely includes private tests and repeat tests.
+Next I parsed the XLSX with testing data from the MOPH shared folder. It contains a Pos number (presumably Positive test results) and a Total number (presumably total number of tests performed. In also also numbers for data that didn't have an assigned date up until the 3rd April. In the tests graph above I've included this data by distributing it relative to existing data before the 3rd of April.
 
+Next I discovered there was additional testing information is a series of powerpoints (in both PPTX and PDF formats). This broke the tests down by health area and by private vs public. It also includes information of which hospitals performed the tests (not yet parsed). Due to missing files I ended up having to parse all these different formats.
+
+# Understanding the testing data.
 
 
 
