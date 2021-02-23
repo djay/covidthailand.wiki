@@ -48,8 +48,7 @@ In the first wave (April) there seemed to be a lot more positive test results th
 
 ## Second Wave
 
-During the second wave positive results and cases were closer up until early Feburary. At this time there was a government inititive to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. There could be many reasons for this such as a different kinds of tests being used (such as rapid tests or antibody tests) and those aren't part of the data set. 
-
+During the second wave positive results and cases were closer up until early Feburary. At this time there was a government inititive to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. There could be many reasons for this such as a different kinds of tests being used (such as rapid tests or antibody tests) and those aren't part of the data set. It could also mean the testing data is slower than the confirmed cases get reported. This seems possible. As of late Feb the positive results are rising while confirmed cases are falling.
 
 [[ cases.png ]] 
 
