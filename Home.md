@@ -64,7 +64,7 @@ This data is taken from the weekly summary of testing across the various Thailan
 
 # Where are the cases/positive results
 
-I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data.
+I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place and some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
 
 [[ pos_area.png ]]
 
