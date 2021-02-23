@@ -22,7 +22,9 @@ After this I discovered OurWorldInData was also graphing Thailand testing data. 
 [![OurWorldInData Thailand Tests](blob:https://ourworldindata.org/3a031a53-b416-49e8-b11b-c78e4912b2d3)](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
 
 
-After talking to OurWorldInData about if they could use the PUI numbers instead to get more up to date testing data they said that MOPH had made available an XLSX on their site previously that had actual testing data and this is what they preferred to use. 
+After talking to OurWorldInData about if they could use the PUI numbers instead to get more up to date testing data they said that MOPH had made available an XLSX on their site previously that had actual testing data and this is what they preferred to use.
+
+Note they are using the XLSX data which is turns out is only the public testing data. Private tests would include quarantine hotels and anyone paying for a test for fit to fly or because they don't qualify as a PUI.
 
 A few days later they let me know the XLSX data was available again and updated.
 
@@ -34,6 +36,16 @@ Next I discovered there was additional testing information is a series of powerp
 
 # Understanding the testing data.
 
+The PUI's follow the testing numbers reasonably well (except for April and Jan which we will discuss later), but there are a lot more tests performed than PUI. Even during the period between the waves, PUI's numbers dropped but tests remained at about 8000 a day. In the graph above I've included the total tests (public+private) and just the private for comparison. The situation report "tests" number (blue) is mostly hidden as its the same as the PUI each day except for a couple of "catch-up" periods?
+
+
+# How many confirmed cases/positive tests?
+
+You'd think this number would be the easiest to get and understand.
+
+The Confirmed cases seems to be more useful to use than the positive test results as the positive test results seems to exclude the results from tests done as part of the active case finding during Jan/Feb 2021. However confirmed cases in April seem to be much lower than positive tests results during that period which is so far unexplained.
+
+[[ cases.png ]] 
 
 
 
@@ -43,13 +55,6 @@ WHO recommends a positivity rate of under 3%. This is the number of positive res
 There are several possible numbers that could be used for this. The most accurate is perhaps the purple "Positivity Tests/Cases" line. 
 
 [[ positivity.png ]]
-
-# How many confirmed cases?
-
-The Confirmed cases seems to be more useful to use than the positive test results as the positive test results seems to exclude the results from tests done as part of the active case finding during Jan/Feb 2021. However confirmed cases in April seem to be much lower than positive tests results during that period which is so far unexplained.
-
-[[ cases.png ]] 
-
 
 # Where is the testing happening?
 
