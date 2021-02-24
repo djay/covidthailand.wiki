@@ -2,6 +2,8 @@
 
 Numbers are taken from ddc.moph.go.th to try to answer a few questions.
 
+The graphs are updated at 22:00 UTC+7 each night (if this badge is Green [![CI](https://github.com/djay/covidthailand/actions/workflows/main.yml/badge.svg)](https://github.com/djay/covidthailand/actions/workflows/main.yml))
+
 # How much Covid testing is Thailand doing?
 
 This was the original question I wanted to answer. There was people saying there were few cases because there was little testing. This seemed unlikely because even if there was little free testing, private testing has been widely available and also due to universal health care the very sick would end up in hospital and most likely get tested. But still, better to see the real numbers.
@@ -84,3 +86,34 @@ I don't yet have a source for confirmed cases by area over time. This graph come
 Positivity is calculated as pos/tests for each area and then scaled according to the total positivity for that time period
 
 [[ positivity_area.png ]]
+
+# Data Sources
+
+Gathers stats from 4 sources and produces some graphs
+
+## Open API Time summary 
+
+- Open API Time summary (2020-01-01 - Yesterday):
+  - Confirmed Cases/Deaths
+  - https://covid19.th-stat.com/th/api
+
+## MOPH daily situation reports
+
+- MOPH daily situation reports (1 Jan 2020 - Yesterday)
+  - PUI/Tested counts
+  - contains many other stats (not parsed)
+  - https://ddc.moph.go.th/viralpneumonia/situation.php
+
+## MOPH weekly Public and Private Covid testing Powerpoints
+
+- weekly(ish) summary report - (2020-04-04 - a week or 2 ago? (missing mid nov)
+- Tests/Positives per health area
+- Tests/Positives Public vs Private
+- Tests per hospital (not parsed)
+- https://service.dmsc.moph.go.th/labscovid19/indexen.php
+
+## Thailand COVID-19 testing data XLSX
+- (2020-01-01 - 1-2 weeks ago) 
+- Tests/Positive results (only from PCR tests?)
+- https://service.dmsc.moph.go.th/labscovid19/indexen.php (link at bottom of page)
+
