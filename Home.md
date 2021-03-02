@@ -41,7 +41,7 @@ Next I discovered there was additional testing information is a series of powerp
 The PUI's follow the testing numbers reasonably well (except for April and Jan which we will discuss later), but there are a lot more tests performed than PUI. Even during the period between the waves, PUI's numbers dropped but tests remained at about 8000 a day. In the graph above I've included the total tests (public+private) and just the private for comparison. The situation report "tests" number (blue) is mostly hidden as its the same as the PUI each day except for a couple of "catch-up" periods?
 
 
-# How many confirmed cases/positive tests?
+# How many confirmed cases and positive tests?
 
 You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
@@ -50,18 +50,20 @@ In the first wave (April) there seemed to be a lot more positive test results th
 
 ## Second Wave
 
-During the second wave positive results and cases were closer up until early Feburary. At this time there was a government inititive to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. There could be many reasons for this such as a different kinds of tests being used (such as rapid tests or antibody tests) and those aren't part of the data set. It could also mean the testing data is slower than the confirmed cases get reported. This seems possible. As of late Feb the positive results are rising while confirmed cases are falling.
+During the second wave positive results and cases were closer up until early February. At this time there was a government inititive to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. There could be many reasons for this such as a different kinds of tests being used (such as rapid tests or antibody tests) and those aren't part of the data set. It could also mean the testing data is slower than the confirmed cases get reported. This seems possible. As of late Feb the positive results are rising while confirmed cases are falling.
 
 [[ cases.png ]] 
 
 
-# Is enough testing being done?
+# Is enough testing being done (Positive Rate)?
 
-One way to work out if enough testing is being done is to measure positivity, the number of positive tests / tests performed, or the number of confirmed cases / people tested. This should answer the question "if we test more will we find more", because if we are currently testing and only finding 1 in 100 positive then testing more might not that much more.  
+One way to work out if enough testing is being done is to measure positive rate, or the share of positive results of tests being performed. Since we also have an idea of the share of positive people compared to the people who were tested (at least for free/public) we can also compare this rate. This should answer the question "if we test more will we find more", because if we are currently testing and only finding 1 in 100 positive then testing more might not that much more.  
 
 Since we aren't sure on the confirmed cases in April or the positive test data in Feb it makes it hard to know which positivity metric is more correct.
 
 WHO recommends a positivity rate of under 3%.
+
+Note OurWorldInData seems to be [using both the public and private testing date to determine their positive rate for thailand](https://ourworldindata.org/coronavirus/country/thailand?country=~THA#are-countries-testing-enough-to-monitor-their-outbreak) 
 
 [[ positivity.png ]]
 
