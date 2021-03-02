@@ -85,7 +85,9 @@ I don't yet have a source for confirmed cases by area over time. This graph come
 
 # Is enough testing being done in each part of thailand?
 
-Positivity is calculated as pos/tests for each area and then scaled according to the total positivity for that time period
+Positivity is calculated as pos/tests for each area and then scaled according to the total positivity for that time period.
+
+As previously noted this seems to be missing positives and tests for feb.
 
 [[ positivity_area.png ]]
 
