@@ -91,6 +91,7 @@ During the second wave there was a worry from some that testing was only happeni
 
 This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov. 
 The data seems to match against the public testing data totals so it seems likely private tests are not included.
+For the labelling of the [Thailand health districts](https://en.wikipedia.org/wiki/Healthcare_in_Thailand#Health_Districts) I am unsure on District 13 found in the data as I couldn't find a definition for it. I've assumed its Bangkok but this could be wrong.
 
 [[ tests_area.png ]]
 
