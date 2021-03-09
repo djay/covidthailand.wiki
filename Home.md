@@ -90,7 +90,7 @@ They are using the same testing data so they also show a better positive rate fo
 During the second wave there was a worry from some that testing was only happening in SS and known clusters. I discovered a source for that data so I've aggregated this over time.
 
 This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov. 
-The data seems to match against the public testing data only so private tests are not included.
+The data seems to match against the public testing data totals so it seems likely private tests are not included.
 
 [[ tests_area.png ]]
 
@@ -99,8 +99,6 @@ The data seems to match against the public testing data only so private tests ar
 I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place. It's possible some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
 
 [[ pos_area.png ]]
-
-[[ tests_area.png ]]
 
 As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
 
