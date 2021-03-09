@@ -4,6 +4,10 @@ Numbers are taken from ddc.moph.go.th to try to answer a few questions.
 
 The graphs are updated at 22:00 UTC+7 each night (if this badge is Green [![CI](https://github.com/djay/covidthailand/actions/workflows/main.yml/badge.svg)](https://github.com/djay/covidthailand/actions/workflows/main.yml))
 
+# Disclaimer
+
+I don't claim I have extracted all the numbers correctly from the different sources. There could be mistakes. I don't work from the government or have inside sources to the meaning of these numbers. Any interpretation of the numbers is my own opinion and doesn't represent any other organisation. Use this data or graphs at your own risk. I take no responsibility for the accuracy of this data.
+
 # How much Covid testing is Thailand doing?
 
 This was the original question I wanted to answer. There was people saying there were few cases because there was little testing. This seemed unlikely because even if there was little free testing, private testing has been widely available and also due to universal health care the very sick would end up in hospital and most likely get tested. But still, better to see the real numbers.
@@ -45,12 +49,17 @@ The PUI's follow the testing numbers reasonably well (except for April and Jan w
 
 You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
-## First Wave
+## What is going on in the April Spike (First wave)?
+
 In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
 
-## Second Wave
+## What is going on in the February Spike (Second wave)?
 
-During the second wave positive results and cases were closer up until early February. At this time there was a government inititive to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. There could be many reasons for this such as a different kinds of tests being used (such as rapid tests or antibody tests) and those aren't part of the data set. It could also mean the testing data is slower than the confirmed cases get reported. This seems possible. As of late Feb the positive results are rising while confirmed cases are falling.
+During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. I later confirmed in reports that they mostly used antibody tests in this proactive testing. The source for testing data seems to only include PCR tests which explains why the data does not include this. This means a few things
+- the positive rate isn't accurate for feb
+- not yet sure if it's common for other governments to include antibody tests in their positive rate (or even confirmed cases)
+- the spike was not likely a spike. Antibody tests pick up previous infections and they didn't retest those who tested positive with antibodies using PCR (or at least not in this dataset). So most of those confirmed cases happened sometime earlier but we can't be sure when.
+
 
 [[ cases.png ]] 
 
@@ -59,35 +68,47 @@ During the second wave positive results and cases were closer up until early Feb
 
 One way to work out if enough testing is being done is to measure positive rate, or the share of positive results of tests being performed. Since we also have an idea of the share of positive people compared to the people who were tested (at least for free/public) we can also compare this rate. This should answer the question "if we test more will we find more", because if we are currently testing and only finding 1 in 100 positive then testing more might not that much more.  
 
-Since we aren't sure on the confirmed cases in April or the positive test data in Feb it makes it hard to know which positivity metric is more correct.
+WHO recommends a positivity rate of under 3% saying this is a sign the country is doing enough testing.
 
-WHO recommends a positivity rate of under 3%.
+
+Since we aren't sure on the confirmed cases in April or the positive test data in Feb it makes it hard to know which positivity metric is more correct. However 
+- The April rate is similar if you use confirmed cases/PUI or positive results/tests (what you are supposed to use?). It shows not enough testing was being done. This is not surprising given the test capacity was in the process of being ramped up like in most other countries.
+- The mid year positive rate is good. Testing was happening despite no cases. Even if you take out the private test data (which might include more ASQ tests?).
+- Mid dec we see a worse positive rate as the SS cluster emerged. But a lot worse if looking at confirmed cases/PUI - so possibly antibody tests were being used here too? Feb saw an even larger difference due to the use of antibody tests. What this means is you can't really rely on the positive rate from dec to show whats going on.
+- Positive rate doesn't tell the whole story. It assumes people are equally likely to be tested or that the most at risk are likely to be tested. Is testing equally spread out across the country? Migrant workers had perhaps had disincentives to not get tested (lack of insurance, illegal immigration status, not much money or time to go to the doctor, fear of losing income by being quarantined etc). There could be other groups who also have a disincentive. 
+
 
 Note OurWorldInData seems to be [using both the public and private testing date to determine their positive rate for thailand](https://ourworldindata.org/coronavirus/country/thailand?country=~THA#are-countries-testing-enough-to-monitor-their-outbreak) 
+They are using the same testing data so they also show a better positive rate for the second wave than it is in reality.
 
 [[ positivity.png ]]
 
-Using positivity as a way to measure testing does depend however how you determine who to test. It assumes everyone has an equal chance of being tested.
-The outbreak in with the migrant workers showed that positivity is not enough, since these workers had strong disincentives to not get tested (lack of insurance, illegal immigration status, not much money or time to go to the doctor, fear of losing income by being quarantined etc).
 
 
 # Where is the testing happening?
 
-This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov. It seems to correspond with the public tests but it's hard to tell. This means the total tests done would be more than this.
+During the second wave there was a worry from some that testing was only happening in SS and known clusters. I discovered a source for that data so I've aggregated this over time.
+
+This data is taken from the weekly summary of testing across the various Thailand health districts. The data is aggregated in date ranges so for this graph I've averaged the value across those dates. There is also one period of missing data in Nov. 
+The data seems to match against the public testing data only so private tests are not included.
 
 [[ tests_area.png ]]
 
 # Where are the cases/positive results
 
-I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place and some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
+I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place. It's possible some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
 
 [[ pos_area.png ]]
 
+[[ tests_area.png ]]
+
+As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
+
 # Is enough testing being done in each part of thailand?
 
-Positivity is calculated as pos/tests for each area and then scaled according to the total positivity for that time period.
+Positive rate is calculated as pos/tests for each area and then scaled according to the total positive rate for that time period.
 
-As previously noted this seems to be missing positives and tests for feb.
+As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
 
 [[ positivity_area.png ]]
 
