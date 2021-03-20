@@ -123,10 +123,11 @@ Gathers stats from 4 sources and produces some graphs
 
 ## MOPH daily situation reports
 
-- MOPH daily situation reports (1 Jan 2020 - Yesterday)
-  - PUI/Tested counts
-  - contains many other stats (not parsed)
-  - https://ddc.moph.go.th/viralpneumonia/situation.php
+- MOPH daily situation reports (1 Jan 2020 - Yesterday) 
+- PUI/Tested counts
+- contains many other stats (not parsed)
+- https://ddc.moph.go.th/viralpneumonia/situation.php
+- https://ddc.moph.go.th/viralpneumonia/eng/situation.php
 
 ## MOPH weekly Public and Private Covid testing Powerpoints
 
