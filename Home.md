@@ -47,22 +47,31 @@ The PUI's follow the testing numbers reasonably well (except for April and Jan w
 
 # How many confirmed cases and positive tests?
 
-You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
-
-## What is going on in the April Spike (First wave)?
-
-In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
-
-## What is going on in the February Spike (Second wave)?
-
-During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. I later confirmed in reports that they mostly used antibody tests in this proactive testing. The source for testing data seems to only include PCR tests which explains why the data does not include this. This means a few things
-- the positive rate isn't accurate for feb
-- not yet sure if it's common for other governments to include antibody tests in their positive rate (or even confirmed cases)
-- the spike was not likely a spike. Antibody tests pick up previous infections and they didn't retest those who tested positive with antibodies using PCR (or at least not in this dataset). So most of those confirmed cases happened sometime earlier but we can't be sure when.
-
+You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. From the situation reports you can also get a breakdown of cases.
 
 [[ cases.png ]] 
 
+[[ cases_types.png ]] 
+
+## April: Why so many more positive results than confirmed cases?
+
+In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
+
+## February: Why more cases than positive results?
+
+During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
+
+There are few possibilities
+- Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
+   - The MOPH testing data seems to only related to PCR tests
+- Antigen tests were used and these aren't included in the testing data
+- PCR tests were used but for some reason not included.
+
+This means a few things
+- the positive rate isn't accurate for feb
+- if antibody tests were used this would be unusual to confirm a case without an additional PCR test
+- if antibody tests were used the confirmed cases are not correct. Historical cases could have occurred months earlier
+- if antigen tests were used and not verified using PCR then this could have been done to save money. The positive rate is still inaccurate.
 
 # Is enough testing being done (Positive Rate)?
 
