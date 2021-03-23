@@ -63,8 +63,11 @@ During the second wave positive results and cases were closer up until early Feb
 
 There are few possibilities
 - Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
-   - The MOPH testing data seems to only related to PCR tests
+   - The MOPH testing data seems to only be for PCR tests
 - Antigen tests were used and these aren't included in the testing data
+- Pooled PCR tests with "group test" setup
+   - for example https://www.smarterbetter.design/origamiassays
+   - Would result in less positive test results than confirmed cases if test data strictly reported tests rather than people tested.
 - PCR tests were used but for some reason not included.
 
 This means a few things
