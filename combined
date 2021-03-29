@@ -1,6 +1,6 @@
 [
    {
-      "index":"2020-01-01T00:00:00.000Z",
+      "Date":"2020-01-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -74,7 +74,7 @@
       "Tests XLS":0.0
    },
    {
-      "index":"2020-01-02T00:00:00.000Z",
+      "Date":"2020-01-02T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -148,7 +148,7 @@
       "Tests XLS":0.0
    },
    {
-      "index":"2020-01-03T00:00:00.000Z",
+      "Date":"2020-01-03T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -222,7 +222,7 @@
       "Tests XLS":0.0
    },
    {
-      "index":"2020-01-04T00:00:00.000Z",
+      "Date":"2020-01-04T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -296,7 +296,7 @@
       "Tests XLS":2.8929618565
    },
    {
-      "index":"2020-01-05T00:00:00.000Z",
+      "Date":"2020-01-05T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -370,7 +370,7 @@
       "Tests XLS":2.8929618565
    },
    {
-      "index":"2020-01-06T00:00:00.000Z",
+      "Date":"2020-01-06T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -444,7 +444,7 @@
       "Tests XLS":7.2324046411
    },
    {
-      "index":"2020-01-07T00:00:00.000Z",
+      "Date":"2020-01-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -518,7 +518,7 @@
       "Tests XLS":0.0
    },
    {
-      "index":"2020-01-08T00:00:00.000Z",
+      "Date":"2020-01-08T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":100.0,
       "Cases":0.0,
@@ -592,7 +592,7 @@
       "Tests XLS":1.4464809282
    },
    {
-      "index":"2020-01-09T00:00:00.000Z",
+      "Date":"2020-01-09T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":30.7692307692,
       "Cases":0.0,
@@ -666,7 +666,7 @@
       "Tests XLS":18.804252067
    },
    {
-      "index":"2020-01-10T00:00:00.000Z",
+      "Date":"2020-01-10T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -740,7 +740,7 @@
       "Tests XLS":26.0366567081
    },
    {
-      "index":"2020-01-11T00:00:00.000Z",
+      "Date":"2020-01-11T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -814,7 +814,7 @@
       "Tests XLS":4.3394427847
    },
    {
-      "index":"2020-01-12T00:00:00.000Z",
+      "Date":"2020-01-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":33.3333333333,
       "Cases":1.0,
@@ -888,7 +888,7 @@
       "Tests XLS":8.6788855694
    },
    {
-      "index":"2020-01-13T00:00:00.000Z",
+      "Date":"2020-01-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":14.2857142857,
       "Cases":0.0,
@@ -962,7 +962,7 @@
       "Tests XLS":20.2507329952
    },
    {
-      "index":"2020-01-14T00:00:00.000Z",
+      "Date":"2020-01-14T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":85.7142857143,
       "Cases":0.0,
@@ -1036,7 +1036,7 @@
       "Tests XLS":10.1253664976
    },
    {
-      "index":"2020-01-15T00:00:00.000Z",
+      "Date":"2020-01-15T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":41.6666666667,
       "Cases":0.0,
@@ -1110,7 +1110,7 @@
       "Tests XLS":17.3577711387
    },
    {
-      "index":"2020-01-16T00:00:00.000Z",
+      "Date":"2020-01-16T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":11.1111111111,
       "Cases":0.0,
@@ -1184,7 +1184,7 @@
       "Tests XLS":13.0183283541
    },
    {
-      "index":"2020-01-17T00:00:00.000Z",
+      "Date":"2020-01-17T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":1.0,
@@ -1258,7 +1258,7 @@
       "Tests XLS":7.2324046411
    },
    {
-      "index":"2020-01-18T00:00:00.000Z",
+      "Date":"2020-01-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":4.347826087,
       "Cases":0.0,
@@ -1332,7 +1332,7 @@
       "Tests XLS":33.2690613493
    },
    {
-      "index":"2020-01-19T00:00:00.000Z",
+      "Date":"2020-01-19T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":16.6666666667,
       "Cases":0.0,
@@ -1406,7 +1406,7 @@
       "Tests XLS":8.6788855694
    },
    {
-      "index":"2020-01-20T00:00:00.000Z",
+      "Date":"2020-01-20T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":6.25,
       "Cases":0.0,
@@ -1480,7 +1480,7 @@
       "Tests XLS":69.431084555
    },
    {
-      "index":"2020-01-21T00:00:00.000Z",
+      "Date":"2020-01-21T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -1554,7 +1554,7 @@
       "Tests XLS":17.3577711387
    },
    {
-      "index":"2020-01-22T00:00:00.000Z",
+      "Date":"2020-01-22T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":12.5,
       "Cases":2.0,
@@ -1628,7 +1628,7 @@
       "Tests XLS":11.5718474258
    },
    {
-      "index":"2020-01-23T00:00:00.000Z",
+      "Date":"2020-01-23T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":12.5,
       "Cases":0.0,
@@ -1702,7 +1702,7 @@
       "Tests XLS":34.7155422775
    },
    {
-      "index":"2020-01-24T00:00:00.000Z",
+      "Date":"2020-01-24T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":10.5263157895,
       "Cases":1.0,
@@ -1776,7 +1776,7 @@
       "Tests XLS":27.4831376364
    },
    {
-      "index":"2020-01-25T00:00:00.000Z",
+      "Date":"2020-01-25T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":7.6923076923,
       "Cases":1.0,
@@ -1850,7 +1850,7 @@
       "Tests XLS":37.608504134
    },
    {
-      "index":"2020-01-26T00:00:00.000Z",
+      "Date":"2020-01-26T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":11.4754098361,
       "Cases":2.0,
@@ -1924,7 +1924,7 @@
       "Tests XLS":88.235336622
    },
    {
-      "index":"2020-01-27T00:00:00.000Z",
+      "Date":"2020-01-27T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":6.7796610169,
       "Cases":0.0,
@@ -1998,7 +1998,7 @@
       "Tests XLS":85.3423747655
    },
    {
-      "index":"2020-01-28T00:00:00.000Z",
+      "Date":"2020-01-28T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":12.8205128205,
       "Cases":6.0,
@@ -2072,7 +2072,7 @@
       "Tests XLS":112.8255124019
    },
    {
-      "index":"2020-01-29T00:00:00.000Z",
+      "Date":"2020-01-29T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":7.4074074074,
       "Cases":0.0,
@@ -2146,7 +2146,7 @@
       "Tests XLS":156.2199402487
    },
    {
-      "index":"2020-01-30T00:00:00.000Z",
+      "Date":"2020-01-30T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":5.9259259259,
       "Cases":0.0,
@@ -2220,7 +2220,7 @@
       "Tests XLS":195.2749253109
    },
    {
-      "index":"2020-01-31T00:00:00.000Z",
+      "Date":"2020-01-31T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":4.2253521127,
       "Cases":5.0,
@@ -2294,7 +2294,7 @@
       "Tests XLS":205.4002918085
    },
    {
-      "index":"2020-02-01T00:00:00.000Z",
+      "Date":"2020-02-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":4.0178571429,
       "Cases":0.0,
@@ -2368,7 +2368,7 @@
       "Tests XLS":324.0117279233
    },
    {
-      "index":"2020-02-02T00:00:00.000Z",
+      "Date":"2020-02-02T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":9.1503267974,
       "Cases":0.0,
@@ -2442,7 +2442,7 @@
       "Tests XLS":221.311582019
    },
    {
-      "index":"2020-02-03T00:00:00.000Z",
+      "Date":"2020-02-03T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":6.25,
       "Cases":0.0,
@@ -2516,7 +2516,7 @@
       "Tests XLS":185.1495588133
    },
    {
-      "index":"2020-02-04T00:00:00.000Z",
+      "Date":"2020-02-04T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":6.8085106383,
       "Cases":6.0,
@@ -2590,7 +2590,7 @@
       "Tests XLS":339.9230181338
    },
    {
-      "index":"2020-02-05T00:00:00.000Z",
+      "Date":"2020-02-05T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":2.0671834625,
       "Cases":0.0,
@@ -2664,7 +2664,7 @@
       "Tests XLS":559.7881192246
    },
    {
-      "index":"2020-02-06T00:00:00.000Z",
+      "Date":"2020-02-06T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":3.9024390244,
       "Cases":0.0,
@@ -2738,7 +2738,7 @@
       "Tests XLS":296.5285902869
    },
    {
-      "index":"2020-02-07T00:00:00.000Z",
+      "Date":"2020-02-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":2.6315789474,
       "Cases":0.0,
@@ -2812,7 +2812,7 @@
       "Tests XLS":219.8651010908
    },
    {
-      "index":"2020-02-08T00:00:00.000Z",
+      "Date":"2020-02-08T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":7.6923076923,
       "Cases":7.0,
@@ -2886,7 +2886,7 @@
       "Tests XLS":150.4340165358
    },
    {
-      "index":"2020-02-09T00:00:00.000Z",
+      "Date":"2020-02-09T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":4.9180327869,
       "Cases":0.0,
@@ -2960,7 +2960,7 @@
       "Tests XLS":88.235336622
    },
    {
-      "index":"2020-02-10T00:00:00.000Z",
+      "Date":"2020-02-10T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":9.8039215686,
       "Cases":0.0,
@@ -3034,7 +3034,7 @@
       "Tests XLS":73.7705273397
    },
    {
-      "index":"2020-02-11T00:00:00.000Z",
+      "Date":"2020-02-11T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":3.0769230769,
       "Cases":1.0,
@@ -3108,7 +3108,7 @@
       "Tests XLS":94.0212603349
    },
    {
-      "index":"2020-02-12T00:00:00.000Z",
+      "Date":"2020-02-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":4.3103448276,
       "Cases":0.0,
@@ -3182,7 +3182,7 @@
       "Tests XLS":167.7917876746
    },
    {
-      "index":"2020-02-13T00:00:00.000Z",
+      "Date":"2020-02-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":7.2463768116,
       "Cases":0.0,
@@ -3256,7 +3256,7 @@
       "Tests XLS":99.8071840478
    },
    {
-      "index":"2020-02-14T00:00:00.000Z",
+      "Date":"2020-02-14T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":3.7735849057,
       "Cases":0.0,
@@ -3330,7 +3330,7 @@
       "Tests XLS":76.6634891961
    },
    {
-      "index":"2020-02-15T00:00:00.000Z",
+      "Date":"2020-02-15T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":7.4074074074,
       "Cases":1.0,
@@ -3404,7 +3404,7 @@
       "Tests XLS":117.1649551865
    },
    {
-      "index":"2020-02-16T00:00:00.000Z",
+      "Date":"2020-02-16T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -3478,7 +3478,7 @@
       "Tests XLS":47.7338706316
    },
    {
-      "index":"2020-02-17T00:00:00.000Z",
+      "Date":"2020-02-17T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.8,
       "Cases":1.0,
@@ -3552,7 +3552,7 @@
       "Tests XLS":180.8101160286
    },
    {
-      "index":"2020-02-18T00:00:00.000Z",
+      "Date":"2020-02-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":4.8387096774,
       "Cases":0.0,
@@ -3626,7 +3626,7 @@
       "Tests XLS":179.3636351004
    },
    {
-      "index":"2020-02-19T00:00:00.000Z",
+      "Date":"2020-02-19T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.5319148936,
       "Cases":0.0,
@@ -3700,7 +3700,7 @@
       "Tests XLS":271.9384145071
    },
    {
-      "index":"2020-02-20T00:00:00.000Z",
+      "Date":"2020-02-20T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":1.0362694301,
       "Cases":0.0,
@@ -3774,7 +3774,7 @@
       "Tests XLS":279.1708191482
    },
    {
-      "index":"2020-02-21T00:00:00.000Z",
+      "Date":"2020-02-21T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":2.1052631579,
       "Cases":0.0,
@@ -3848,7 +3848,7 @@
       "Tests XLS":274.8313763635
    },
    {
-      "index":"2020-02-22T00:00:00.000Z",
+      "Date":"2020-02-22T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -3922,7 +3922,7 @@
       "Tests XLS":260.3665670812
    },
    {
-      "index":"2020-02-23T00:00:00.000Z",
+      "Date":"2020-02-23T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.7843137255,
       "Cases":0.0,
@@ -3996,7 +3996,7 @@
       "Tests XLS":368.8526366984
    },
    {
-      "index":"2020-02-24T00:00:00.000Z",
+      "Date":"2020-02-24T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":1.1396011396,
       "Cases":0.0,
@@ -4070,7 +4070,7 @@
       "Tests XLS":507.7148058084
    },
    {
-      "index":"2020-02-25T00:00:00.000Z",
+      "Date":"2020-02-25T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":1.226993865,
       "Cases":2.0,
@@ -4144,7 +4144,7 @@
       "Tests XLS":707.329173904
    },
    {
-      "index":"2020-02-26T00:00:00.000Z",
+      "Date":"2020-02-26T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.8321775312,
       "Cases":3.0,
@@ -4218,7 +4218,7 @@
       "Tests XLS":1042.9127492531
    },
    {
-      "index":"2020-02-27T00:00:00.000Z",
+      "Date":"2020-02-27T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -4292,7 +4292,7 @@
       "Tests XLS":2030.8592232335
    },
    {
-      "index":"2020-02-28T00:00:00.000Z",
+      "Date":"2020-02-28T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1703577513,
       "Cases":1.0,
@@ -4366,7 +4366,7 @@
       "Tests XLS":1698.1686097408
    },
    {
-      "index":"2020-02-29T00:00:00.000Z",
+      "Date":"2020-02-29T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1367989056,
       "Cases":1.0,
@@ -4440,7 +4440,7 @@
       "Tests XLS":1057.3775585354
    },
    {
-      "index":"2020-03-01T00:00:00.000Z",
+      "Date":"2020-03-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3220611916,
       "Cases":0.0,
@@ -4514,7 +4514,7 @@
       "Tests XLS":898.2646564302
    },
    {
-      "index":"2020-03-02T00:00:00.000Z",
+      "Date":"2020-03-02T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3994673768,
       "Cases":1.0,
@@ -4588,7 +4588,7 @@
       "Tests XLS":1086.3071771
    },
    {
-      "index":"2020-03-03T00:00:00.000Z",
+      "Date":"2020-03-03T00:00:00.000Z",
       "% Detection Private":25.0,
       "% Detection Public":0.8379888268,
       "Cases":0.0,
@@ -4662,7 +4662,7 @@
       "Tests XLS":1035.680344612
    },
    {
-      "index":"2020-03-04T00:00:00.000Z",
+      "Date":"2020-03-04T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.6329113924,
       "Cases":0.0,
@@ -4736,7 +4736,7 @@
       "Tests XLS":914.1759466407
    },
    {
-      "index":"2020-03-05T00:00:00.000Z",
+      "Date":"2020-03-05T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2980625931,
       "Cases":4.0,
@@ -4810,7 +4810,7 @@
       "Tests XLS":970.5887028417
    },
    {
-      "index":"2020-03-06T00:00:00.000Z",
+      "Date":"2020-03-06T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.4846526656,
       "Cases":1.0,
@@ -4884,7 +4884,7 @@
       "Tests XLS":895.3716945738
    },
    {
-      "index":"2020-03-07T00:00:00.000Z",
+      "Date":"2020-03-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.5747126437,
       "Cases":2.0,
@@ -4958,7 +4958,7 @@
       "Tests XLS":1006.7507260474
    },
    {
-      "index":"2020-03-08T00:00:00.000Z",
+      "Date":"2020-03-08T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":1.9642857143,
       "Cases":0.0,
@@ -5032,7 +5032,7 @@
       "Tests XLS":810.0293198082
    },
    {
-      "index":"2020-03-09T00:00:00.000Z",
+      "Date":"2020-03-09T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.9913258984,
       "Cases":0.0,
@@ -5106,7 +5106,7 @@
       "Tests XLS":1167.3101090808
    },
    {
-      "index":"2020-03-10T00:00:00.000Z",
+      "Date":"2020-03-10T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":1.9639934534,
       "Cases":3.0,
@@ -5180,7 +5180,7 @@
       "Tests XLS":883.7998471479
    },
    {
-      "index":"2020-03-11T00:00:00.000Z",
+      "Date":"2020-03-11T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":2.1890547264,
       "Cases":6.0,
@@ -5254,7 +5254,7 @@
       "Tests XLS":1453.7133328701
    },
    {
-      "index":"2020-03-12T00:00:00.000Z",
+      "Date":"2020-03-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":3.320683112,
       "Cases":11.0,
@@ -5328,7 +5328,7 @@
       "Tests XLS":1524.5908983534
    },
    {
-      "index":"2020-03-13T00:00:00.000Z",
+      "Date":"2020-03-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":3.5313001605,
       "Cases":5.0,
@@ -5402,7 +5402,7 @@
       "Tests XLS":1802.3152365733
    },
    {
-      "index":"2020-03-14T00:00:00.000Z",
+      "Date":"2020-03-14T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":3.9085545723,
       "Cases":7.0,
@@ -5476,7 +5476,7 @@
       "Tests XLS":1961.4281386785
    },
    {
-      "index":"2020-03-15T00:00:00.000Z",
+      "Date":"2020-03-15T00:00:00.000Z",
       "% Detection Private":5.223880597,
       "% Detection Public":5.4131054131,
       "Cases":32.0,
@@ -5550,7 +5550,7 @@
       "Tests XLS":3046.2888348503
    },
    {
-      "index":"2020-03-16T00:00:00.000Z",
+      "Date":"2020-03-16T00:00:00.000Z",
       "% Detection Private":37.5,
       "% Detection Public":4.6575342466,
       "Cases":33.0,
@@ -5624,7 +5624,7 @@
       "Tests XLS":3167.7932328215
    },
    {
-      "index":"2020-03-17T00:00:00.000Z",
+      "Date":"2020-03-17T00:00:00.000Z",
       "% Detection Private":4.5901639344,
       "% Detection Public":5.1549652119,
       "Cases":30.0,
@@ -5698,7 +5698,7 @@
       "Tests XLS":4573.7726950601
    },
    {
-      "index":"2020-03-18T00:00:00.000Z",
+      "Date":"2020-03-18T00:00:00.000Z",
       "% Detection Private":7.7586206897,
       "% Detection Public":6.5652818991,
       "Cases":35.0,
@@ -5772,7 +5772,7 @@
       "Tests XLS":3899.7125825054
    },
    {
-      "index":"2020-03-19T00:00:00.000Z",
+      "Date":"2020-03-19T00:00:00.000Z",
       "% Detection Private":11.7839607201,
       "% Detection Public":8.2210708117,
       "Cases":60.0,
@@ -5846,7 +5846,7 @@
       "Tests XLS":4187.562287223
    },
    {
-      "index":"2020-03-20T00:00:00.000Z",
+      "Date":"2020-03-20T00:00:00.000Z",
       "% Detection Private":11.3594040968,
       "% Detection Public":9.6254148886,
       "Cases":50.0,
@@ -5920,7 +5920,7 @@
       "Tests XLS":3050.628277635
    },
    {
-      "index":"2020-03-21T00:00:00.000Z",
+      "Date":"2020-03-21T00:00:00.000Z",
       "% Detection Private":34.0206185567,
       "% Detection Public":13.1894484412,
       "Cases":89.0,
@@ -5994,7 +5994,7 @@
       "Tests XLS":2412.730188286
    },
    {
-      "index":"2020-03-22T00:00:00.000Z",
+      "Date":"2020-03-22T00:00:00.000Z",
       "% Detection Private":94.298245614,
       "% Detection Public":16.3265306122,
       "Cases":188.0,
@@ -6068,7 +6068,7 @@
       "Tests XLS":2976.8577502953
    },
    {
-      "index":"2020-03-23T00:00:00.000Z",
+      "Date":"2020-03-23T00:00:00.000Z",
       "% Detection Private":15.770609319,
       "% Detection Public":8.6534402702,
       "Cases":122.0,
@@ -6142,7 +6142,7 @@
       "Tests XLS":3426.7133189745
    },
    {
-      "index":"2020-03-24T00:00:00.000Z",
+      "Date":"2020-03-24T00:00:00.000Z",
       "% Detection Private":43.4375,
       "% Detection Public":16.5890816758,
       "Cases":106.0,
@@ -6216,7 +6216,7 @@
       "Tests XLS":3418.0344334051
    },
    {
-      "index":"2020-03-25T00:00:00.000Z",
+      "Date":"2020-03-25T00:00:00.000Z",
       "% Detection Private":44.1475826972,
       "% Detection Public":16.0451590831,
       "Cases":107.0,
@@ -6290,7 +6290,7 @@
       "Tests XLS":4228.0637532134
    },
    {
-      "index":"2020-03-26T00:00:00.000Z",
+      "Date":"2020-03-26T00:00:00.000Z",
       "% Detection Private":31.0251798561,
       "% Detection Public":12.805241215,
       "Cases":111.0,
@@ -6364,7 +6364,7 @@
       "Tests XLS":4857.282956993
    },
    {
-      "index":"2020-03-27T00:00:00.000Z",
+      "Date":"2020-03-27T00:00:00.000Z",
       "% Detection Private":12.3577235772,
       "% Detection Public":6.6491688539,
       "Cases":91.0,
@@ -6438,7 +6438,7 @@
       "Tests XLS":4959.9831028972
    },
    {
-      "index":"2020-03-28T00:00:00.000Z",
+      "Date":"2020-03-28T00:00:00.000Z",
       "% Detection Private":28.3938814532,
       "% Detection Public":13.8561096308,
       "Cases":109.0,
@@ -6512,7 +6512,7 @@
       "Tests XLS":3799.9053984576
    },
    {
-      "index":"2020-03-29T00:00:00.000Z",
+      "Date":"2020-03-29T00:00:00.000Z",
       "% Detection Private":10.4186046512,
       "% Detection Public":7.8187472235,
       "Cases":143.0,
@@ -6586,7 +6586,7 @@
       "Tests XLS":3256.0285694435
    },
    {
-      "index":"2020-03-30T00:00:00.000Z",
+      "Date":"2020-03-30T00:00:00.000Z",
       "% Detection Private":6.9090909091,
       "% Detection Public":5.1293103448,
       "Cases":136.0,
@@ -6660,7 +6660,7 @@
       "Tests XLS":3355.8357534913
    },
    {
-      "index":"2020-03-31T00:00:00.000Z",
+      "Date":"2020-03-31T00:00:00.000Z",
       "% Detection Private":24.043715847,
       "% Detection Public":13.9664804469,
       "Cases":127.0,
@@ -6734,7 +6734,7 @@
       "Tests XLS":3624.8812061419
    },
    {
-      "index":"2020-04-01T00:00:00.000Z",
+      "Date":"2020-04-01T00:00:00.000Z",
       "% Detection Private":16.3498098859,
       "% Detection Public":9.2906013684,
       "Cases":120.0,
@@ -6808,7 +6808,7 @@
       "Tests XLS":4016.8775376919
    },
    {
-      "index":"2020-04-02T00:00:00.000Z",
+      "Date":"2020-04-02T00:00:00.000Z",
       "% Detection Private":13.6146496815,
       "% Detection Public":8.3361457982,
       "Cases":104.0,
@@ -6882,7 +6882,7 @@
       "Tests XLS":4285.9229903425
    },
    {
-      "index":"2020-04-03T00:00:00.000Z",
+      "Date":"2020-04-03T00:00:00.000Z",
       "% Detection Private":27.3309608541,
       "% Detection Public":15.8942795076,
       "Cases":103.0,
@@ -6956,7 +6956,7 @@
       "Tests XLS":3995.1803237685
    },
    {
-      "index":"2020-04-04T00:00:00.000Z",
+      "Date":"2020-04-04T00:00:00.000Z",
       "% Detection Private":22.5175918686,
       "% Detection Public":11.3201630605,
       "Cases":89.0,
@@ -7030,7 +7030,7 @@
       "Tests XLS":3189.0
    },
    {
-      "index":"2020-04-05T00:00:00.000Z",
+      "Date":"2020-04-05T00:00:00.000Z",
       "% Detection Private":2.1387283237,
       "% Detection Public":2.8368794326,
       "Cases":102.0,
@@ -7104,7 +7104,7 @@
       "Tests XLS":3525.0
    },
    {
-      "index":"2020-04-06T00:00:00.000Z",
+      "Date":"2020-04-06T00:00:00.000Z",
       "% Detection Private":0.7992477668,
       "% Detection Public":3.3410434336,
       "Cases":51.0,
@@ -7178,7 +7178,7 @@
       "Tests XLS":3891.0
    },
    {
-      "index":"2020-04-07T00:00:00.000Z",
+      "Date":"2020-04-07T00:00:00.000Z",
       "% Detection Private":0.853970965,
       "% Detection Public":2.0472773322,
       "Cases":38.0,
@@ -7252,7 +7252,7 @@
       "Tests XLS":4738.0
    },
    {
-      "index":"2020-04-08T00:00:00.000Z",
+      "Date":"2020-04-08T00:00:00.000Z",
       "% Detection Private":1.6974169742,
       "% Detection Public":2.1556256572,
       "Cases":111.0,
@@ -7326,7 +7326,7 @@
       "Tests XLS":3804.0
    },
    {
-      "index":"2020-04-09T00:00:00.000Z",
+      "Date":"2020-04-09T00:00:00.000Z",
       "% Detection Private":1.1450381679,
       "% Detection Public":2.5160749231,
       "Cases":54.0,
@@ -7400,7 +7400,7 @@
       "Tests XLS":3577.0
    },
    {
-      "index":"2020-04-10T00:00:00.000Z",
+      "Date":"2020-04-10T00:00:00.000Z",
       "% Detection Private":0.4464285714,
       "% Detection Public":1.9332627119,
       "Cases":50.0,
@@ -7474,7 +7474,7 @@
       "Tests XLS":3776.0
    },
    {
-      "index":"2020-04-11T00:00:00.000Z",
+      "Date":"2020-04-11T00:00:00.000Z",
       "% Detection Private":0.5076142132,
       "% Detection Public":1.8499486125,
       "Cases":45.0,
@@ -7548,7 +7548,7 @@
       "Tests XLS":3892.0
    },
    {
-      "index":"2020-04-12T00:00:00.000Z",
+      "Date":"2020-04-12T00:00:00.000Z",
       "% Detection Private":0.4611330698,
       "% Detection Public":2.7596223675,
       "Cases":33.0,
@@ -7622,7 +7622,7 @@
       "Tests XLS":2754.0
    },
    {
-      "index":"2020-04-13T00:00:00.000Z",
+      "Date":"2020-04-13T00:00:00.000Z",
       "% Detection Private":0.989010989,
       "% Detection Public":2.2174148188,
       "Cases":28.0,
@@ -7696,7 +7696,7 @@
       "Tests XLS":3698.0
    },
    {
-      "index":"2020-04-14T00:00:00.000Z",
+      "Date":"2020-04-14T00:00:00.000Z",
       "% Detection Private":0.3075571178,
       "% Detection Public":1.7161885246,
       "Cases":34.0,
@@ -7770,7 +7770,7 @@
       "Tests XLS":3904.0
    },
    {
-      "index":"2020-04-15T00:00:00.000Z",
+      "Date":"2020-04-15T00:00:00.000Z",
       "% Detection Private":0.4942339374,
       "% Detection Public":1.393728223,
       "Cases":30.0,
@@ -7844,7 +7844,7 @@
       "Tests XLS":4879.0
    },
    {
-      "index":"2020-04-16T00:00:00.000Z",
+      "Date":"2020-04-16T00:00:00.000Z",
       "% Detection Private":0.1546551191,
       "% Detection Public":1.4762871378,
       "Cases":29.0,
@@ -7918,7 +7918,7 @@
       "Tests XLS":5419.0
    },
    {
-      "index":"2020-04-17T00:00:00.000Z",
+      "Date":"2020-04-17T00:00:00.000Z",
       "% Detection Private":0.0962772786,
       "% Detection Public":1.103843009,
       "Cases":28.0,
@@ -7992,7 +7992,7 @@
       "Tests XLS":4892.0
    },
    {
-      "index":"2020-04-18T00:00:00.000Z",
+      "Date":"2020-04-18T00:00:00.000Z",
       "% Detection Private":0.1690004829,
       "% Detection Public":0.7448186528,
       "Cases":33.0,
@@ -8066,7 +8066,7 @@
       "Tests XLS":6176.0
    },
    {
-      "index":"2020-04-19T00:00:00.000Z",
+      "Date":"2020-04-19T00:00:00.000Z",
       "% Detection Private":0.266844563,
       "% Detection Public":1.3210927004,
       "Cases":32.0,
@@ -8140,7 +8140,7 @@
       "Tests XLS":4466.0
    },
    {
-      "index":"2020-04-20T00:00:00.000Z",
+      "Date":"2020-04-20T00:00:00.000Z",
       "% Detection Private":0.2968617472,
       "% Detection Public":1.3494318182,
       "Cases":27.0,
@@ -8214,7 +8214,7 @@
       "Tests XLS":4224.0
    },
    {
-      "index":"2020-04-21T00:00:00.000Z",
+      "Date":"2020-04-21T00:00:00.000Z",
       "% Detection Private":0.3110419907,
       "% Detection Public":0.7975348922,
       "Cases":19.0,
@@ -8288,7 +8288,7 @@
       "Tests XLS":5517.0
    },
    {
-      "index":"2020-04-22T00:00:00.000Z",
+      "Date":"2020-04-22T00:00:00.000Z",
       "% Detection Private":0.1823866597,
       "% Detection Public":0.8798499928,
       "Cases":15.0,
@@ -8362,7 +8362,7 @@
       "Tests XLS":6933.0
    },
    {
-      "index":"2020-04-23T00:00:00.000Z",
+      "Date":"2020-04-23T00:00:00.000Z",
       "% Detection Private":0.1719287277,
       "% Detection Public":0.357839948,
       "Cases":13.0,
@@ -8436,7 +8436,7 @@
       "Tests XLS":9222.0
    },
    {
-      "index":"2020-04-24T00:00:00.000Z",
+      "Date":"2020-04-24T00:00:00.000Z",
       "% Detection Private":0.3213367609,
       "% Detection Public":1.3022828252,
       "Cases":15.0,
@@ -8510,7 +8510,7 @@
       "Tests XLS":6527.0
    },
    {
-      "index":"2020-04-25T00:00:00.000Z",
+      "Date":"2020-04-25T00:00:00.000Z",
       "% Detection Private":0.3849114704,
       "% Detection Public":0.6584801566,
       "Cases":53.0,
@@ -8584,7 +8584,7 @@
       "Tests XLS":5619.0
    },
    {
-      "index":"2020-04-26T00:00:00.000Z",
+      "Date":"2020-04-26T00:00:00.000Z",
       "% Detection Private":0.1625025391,
       "% Detection Public":0.4112405757,
       "Cases":15.0,
@@ -8658,7 +8658,7 @@
       "Tests XLS":5836.0
    },
    {
-      "index":"2020-04-27T00:00:00.000Z",
+      "Date":"2020-04-27T00:00:00.000Z",
       "% Detection Private":0.253118785,
       "% Detection Public":0.6442021804,
       "Cases":9.0,
@@ -8732,7 +8732,7 @@
       "Tests XLS":8072.0
    },
    {
-      "index":"2020-04-28T00:00:00.000Z",
+      "Date":"2020-04-28T00:00:00.000Z",
       "% Detection Private":0.2596653203,
       "% Detection Public":0.3584229391,
       "Cases":7.0,
@@ -8806,7 +8806,7 @@
       "Tests XLS":9765.0
    },
    {
-      "index":"2020-04-29T00:00:00.000Z",
+      "Date":"2020-04-29T00:00:00.000Z",
       "% Detection Private":0.1623640201,
       "% Detection Public":0.3191974464,
       "Cases":9.0,
@@ -8880,7 +8880,7 @@
       "Tests XLS":8772.0
    },
    {
-      "index":"2020-04-30T00:00:00.000Z",
+      "Date":"2020-04-30T00:00:00.000Z",
       "% Detection Private":0.0834028357,
       "% Detection Public":0.1400682833,
       "Cases":7.0,
@@ -8954,7 +8954,7 @@
       "Tests XLS":11423.0
    },
    {
-      "index":"2020-05-01T00:00:00.000Z",
+      "Date":"2020-05-01T00:00:00.000Z",
       "% Detection Private":0.2456499488,
       "% Detection Public":0.411686587,
       "Cases":6.0,
@@ -9028,7 +9028,7 @@
       "Tests XLS":7530.0
    },
    {
-      "index":"2020-05-02T00:00:00.000Z",
+      "Date":"2020-05-02T00:00:00.000Z",
       "% Detection Private":0.0479156684,
       "% Detection Public":0.0540949908,
       "Cases":6.0,
@@ -9102,7 +9102,7 @@
       "Tests XLS":9243.0
    },
    {
-      "index":"2020-05-03T00:00:00.000Z",
+      "Date":"2020-05-03T00:00:00.000Z",
       "% Detection Private":0.0492125984,
       "% Detection Public":0.4437140509,
       "Cases":3.0,
@@ -9176,7 +9176,7 @@
       "Tests XLS":6085.0
    },
    {
-      "index":"2020-05-04T00:00:00.000Z",
+      "Date":"2020-05-04T00:00:00.000Z",
       "% Detection Private":0.3299422601,
       "% Detection Public":0.3532483489,
       "Cases":18.0,
@@ -9250,7 +9250,7 @@
       "Tests XLS":6511.0
    },
    {
-      "index":"2020-05-05T00:00:00.000Z",
+      "Date":"2020-05-05T00:00:00.000Z",
       "% Detection Private":0.2102803738,
       "% Detection Public":0.2184002184,
       "Cases":1.0,
@@ -9324,7 +9324,7 @@
       "Tests XLS":7326.0
    },
    {
-      "index":"2020-05-06T00:00:00.000Z",
+      "Date":"2020-05-06T00:00:00.000Z",
       "% Detection Private":0.3315250151,
       "% Detection Public":0.3553545469,
       "Cases":1.0,
@@ -9398,7 +9398,7 @@
       "Tests XLS":6191.0
    },
    {
-      "index":"2020-05-07T00:00:00.000Z",
+      "Date":"2020-05-07T00:00:00.000Z",
       "% Detection Private":0.0258866166,
       "% Detection Public":0.4173731577,
       "Cases":3.0,
@@ -9472,7 +9472,7 @@
       "Tests XLS":7667.0
    },
    {
-      "index":"2020-05-08T00:00:00.000Z",
+      "Date":"2020-05-08T00:00:00.000Z",
       "% Detection Private":0.3803393798,
       "% Detection Public":0.2273875695,
       "Cases":8.0,
@@ -9546,7 +9546,7 @@
       "Tests XLS":7916.0
    },
    {
-      "index":"2020-05-09T00:00:00.000Z",
+      "Date":"2020-05-09T00:00:00.000Z",
       "% Detection Private":0.1841620626,
       "% Detection Public":0.1614465612,
       "Cases":4.0,
@@ -9620,7 +9620,7 @@
       "Tests XLS":6194.0
    },
    {
-      "index":"2020-05-10T00:00:00.000Z",
+      "Date":"2020-05-10T00:00:00.000Z",
       "% Detection Private":0.1076812635,
       "% Detection Public":0.1076040172,
       "Cases":5.0,
@@ -9694,7 +9694,7 @@
       "Tests XLS":5576.0
    },
    {
-      "index":"2020-05-11T00:00:00.000Z",
+      "Date":"2020-05-11T00:00:00.000Z",
       "% Detection Private":0.2027027027,
       "% Detection Public":0.2257336343,
       "Cases":6.0,
@@ -9768,7 +9768,7 @@
       "Tests XLS":5759.0
    },
    {
-      "index":"2020-05-12T00:00:00.000Z",
+      "Date":"2020-05-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1768607222,
       "Cases":2.0,
@@ -9842,7 +9842,7 @@
       "Tests XLS":6785.0
    },
    {
-      "index":"2020-05-13T00:00:00.000Z",
+      "Date":"2020-05-13T00:00:00.000Z",
       "% Detection Private":0.0336587008,
       "% Detection Public":0.1209677419,
       "Cases":0.0,
@@ -9916,7 +9916,7 @@
       "Tests XLS":7440.0
    },
    {
-      "index":"2020-05-14T00:00:00.000Z",
+      "Date":"2020-05-14T00:00:00.000Z",
       "% Detection Private":0.1912045889,
       "% Detection Public":0.1997146933,
       "Cases":1.0,
@@ -9990,7 +9990,7 @@
       "Tests XLS":7010.0
    },
    {
-      "index":"2020-05-15T00:00:00.000Z",
+      "Date":"2020-05-15T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0495356037,
       "Cases":7.0,
@@ -10064,7 +10064,7 @@
       "Tests XLS":8075.0
    },
    {
-      "index":"2020-05-16T00:00:00.000Z",
+      "Date":"2020-05-16T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1232475736,
       "Cases":0.0,
@@ -10138,7 +10138,7 @@
       "Tests XLS":6491.0
    },
    {
-      "index":"2020-05-17T00:00:00.000Z",
+      "Date":"2020-05-17T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0494682167,
       "Cases":3.0,
@@ -10212,7 +10212,7 @@
       "Tests XLS":4043.0
    },
    {
-      "index":"2020-05-18T00:00:00.000Z",
+      "Date":"2020-05-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0739535572,
       "Cases":3.0,
@@ -10286,7 +10286,7 @@
       "Tests XLS":6761.0
    },
    {
-      "index":"2020-05-19T00:00:00.000Z",
+      "Date":"2020-05-19T00:00:00.000Z",
       "% Detection Private":0.0263019463,
       "% Detection Public":0.1306165099,
       "Cases":2.0,
@@ -10360,7 +10360,7 @@
       "Tests XLS":7656.0
    },
    {
-      "index":"2020-05-20T00:00:00.000Z",
+      "Date":"2020-05-20T00:00:00.000Z",
       "% Detection Private":0.0226090889,
       "% Detection Public":0.0468713382,
       "Cases":1.0,
@@ -10434,7 +10434,7 @@
       "Tests XLS":8534.0
    },
    {
-      "index":"2020-05-21T00:00:00.000Z",
+      "Date":"2020-05-21T00:00:00.000Z",
       "% Detection Private":0.0230840259,
       "% Detection Public":0.0927321201,
       "Cases":3.0,
@@ -10508,7 +10508,7 @@
       "Tests XLS":8627.0
    },
    {
-      "index":"2020-05-22T00:00:00.000Z",
+      "Date":"2020-05-22T00:00:00.000Z",
       "% Detection Private":0.0259807742,
       "% Detection Public":0.0646328852,
       "Cases":0.0,
@@ -10582,7 +10582,7 @@
       "Tests XLS":7736.0
    },
    {
-      "index":"2020-05-23T00:00:00.000Z",
+      "Date":"2020-05-23T00:00:00.000Z",
       "% Detection Private":0.0292397661,
       "% Detection Public":0.0379075057,
       "Cases":3.0,
@@ -10656,7 +10656,7 @@
       "Tests XLS":7914.0
    },
    {
-      "index":"2020-05-24T00:00:00.000Z",
+      "Date":"2020-05-24T00:00:00.000Z",
       "% Detection Private":0.1908396947,
       "% Detection Public":0.1861330852,
       "Cases":0.0,
@@ -10730,7 +10730,7 @@
       "Tests XLS":4298.0
    },
    {
-      "index":"2020-05-25T00:00:00.000Z",
+      "Date":"2020-05-25T00:00:00.000Z",
       "% Detection Private":0.0305436775,
       "% Detection Public":0.1586526727,
       "Cases":2.0,
@@ -10804,7 +10804,7 @@
       "Tests XLS":8194.0
    },
    {
-      "index":"2020-05-26T00:00:00.000Z",
+      "Date":"2020-05-26T00:00:00.000Z",
       "% Detection Private":0.0891265597,
       "% Detection Public":0.065267051,
       "Cases":3.0,
@@ -10878,7 +10878,7 @@
       "Tests XLS":9193.0
    },
    {
-      "index":"2020-05-27T00:00:00.000Z",
+      "Date":"2020-05-27T00:00:00.000Z",
       "% Detection Private":0.1096491228,
       "% Detection Public":0.2694341882,
       "Cases":9.0,
@@ -10952,7 +10952,7 @@
       "Tests XLS":10021.0
    },
    {
-      "index":"2020-05-28T00:00:00.000Z",
+      "Date":"2020-05-28T00:00:00.000Z",
       "% Detection Private":0.0256081946,
       "% Detection Public":0.1633808953,
       "Cases":11.0,
@@ -11026,7 +11026,7 @@
       "Tests XLS":9181.0
    },
    {
-      "index":"2020-05-29T00:00:00.000Z",
+      "Date":"2020-05-29T00:00:00.000Z",
       "% Detection Private":0.1428571429,
       "% Detection Public":0.1255851125,
       "Cases":11.0,
@@ -11100,7 +11100,7 @@
       "Tests XLS":8759.0
    },
    {
-      "index":"2020-05-30T00:00:00.000Z",
+      "Date":"2020-05-30T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0644496004,
       "Cases":1.0,
@@ -11174,7 +11174,7 @@
       "Tests XLS":7758.0
    },
    {
-      "index":"2020-05-31T00:00:00.000Z",
+      "Date":"2020-05-31T00:00:00.000Z",
       "% Detection Private":0.0451467269,
       "% Detection Public":0.0625390869,
       "Cases":4.0,
@@ -11248,7 +11248,7 @@
       "Tests XLS":4797.0
    },
    {
-      "index":"2020-06-01T00:00:00.000Z",
+      "Date":"2020-06-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0246822165,
       "Cases":1.0,
@@ -11322,7 +11322,7 @@
       "Tests XLS":8103.0
    },
    {
-      "index":"2020-06-02T00:00:00.000Z",
+      "Date":"2020-06-02T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0485767026,
       "Cases":1.0,
@@ -11396,7 +11396,7 @@
       "Tests XLS":10293.0
    },
    {
-      "index":"2020-06-03T00:00:00.000Z",
+      "Date":"2020-06-03T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0746714456,
       "Cases":1.0,
@@ -11470,7 +11470,7 @@
       "Tests XLS":6696.0
    },
    {
-      "index":"2020-06-04T00:00:00.000Z",
+      "Date":"2020-06-04T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0598265031,
       "Cases":17.0,
@@ -11544,7 +11544,7 @@
       "Tests XLS":10029.0
    },
    {
-      "index":"2020-06-05T00:00:00.000Z",
+      "Date":"2020-06-05T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0669418721,
       "Cases":1.0,
@@ -11618,7 +11618,7 @@
       "Tests XLS":8963.0
    },
    {
-      "index":"2020-06-06T00:00:00.000Z",
+      "Date":"2020-06-06T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1140901312,
       "Cases":2.0,
@@ -11692,7 +11692,7 @@
       "Tests XLS":5259.0
    },
    {
-      "index":"2020-06-07T00:00:00.000Z",
+      "Date":"2020-06-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0590434954,
       "Cases":8.0,
@@ -11766,7 +11766,7 @@
       "Tests XLS":5081.0
    },
    {
-      "index":"2020-06-08T00:00:00.000Z",
+      "Date":"2020-06-08T00:00:00.000Z",
       "% Detection Private":0.0377786173,
       "% Detection Public":0.0692041522,
       "Cases":7.0,
@@ -11840,7 +11840,7 @@
       "Tests XLS":8670.0
    },
    {
-      "index":"2020-06-09T00:00:00.000Z",
+      "Date":"2020-06-09T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.03800114,
       "Cases":2.0,
@@ -11914,7 +11914,7 @@
       "Tests XLS":10526.0
    },
    {
-      "index":"2020-06-10T00:00:00.000Z",
+      "Date":"2020-06-10T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0755667506,
       "Cases":4.0,
@@ -11988,7 +11988,7 @@
       "Tests XLS":7940.0
    },
    {
-      "index":"2020-06-11T00:00:00.000Z",
+      "Date":"2020-06-11T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0385876905,
       "Cases":0.0,
@@ -12062,7 +12062,7 @@
       "Tests XLS":10366.0
    },
    {
-      "index":"2020-06-12T00:00:00.000Z",
+      "Date":"2020-06-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1020639601,
       "Cases":4.0,
@@ -12136,7 +12136,7 @@
       "Tests XLS":8818.0
    },
    {
-      "index":"2020-06-13T00:00:00.000Z",
+      "Date":"2020-06-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1066477071,
       "Cases":5.0,
@@ -12210,7 +12210,7 @@
       "Tests XLS":5626.0
    },
    {
-      "index":"2020-06-14T00:00:00.000Z",
+      "Date":"2020-06-14T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.041684035,
       "Cases":1.0,
@@ -12284,7 +12284,7 @@
       "Tests XLS":4798.0
    },
    {
-      "index":"2020-06-15T00:00:00.000Z",
+      "Date":"2020-06-15T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":0.0,
@@ -12358,7 +12358,7 @@
       "Tests XLS":7963.0
    },
    {
-      "index":"2020-06-16T00:00:00.000Z",
+      "Date":"2020-06-16T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1678603402,
       "Cases":0.0,
@@ -12432,7 +12432,7 @@
       "Tests XLS":8936.0
    },
    {
-      "index":"2020-06-17T00:00:00.000Z",
+      "Date":"2020-06-17T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0124968758,
       "Cases":0.0,
@@ -12506,7 +12506,7 @@
       "Tests XLS":8002.0
    },
    {
-      "index":"2020-06-18T00:00:00.000Z",
+      "Date":"2020-06-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0245790832,
       "Cases":6.0,
@@ -12580,7 +12580,7 @@
       "Tests XLS":8137.0
    },
    {
-      "index":"2020-06-19T00:00:00.000Z",
+      "Date":"2020-06-19T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1160934552,
       "Cases":5.0,
@@ -12654,7 +12654,7 @@
       "Tests XLS":6891.0
    },
    {
-      "index":"2020-06-20T00:00:00.000Z",
+      "Date":"2020-06-20T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1014455998,
       "Cases":1.0,
@@ -12728,7 +12728,7 @@
       "Tests XLS":3943.0
    },
    {
-      "index":"2020-06-21T00:00:00.000Z",
+      "Date":"2020-06-21T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2496532594,
       "Cases":1.0,
@@ -12802,7 +12802,7 @@
       "Tests XLS":3605.0
    },
    {
-      "index":"2020-06-22T00:00:00.000Z",
+      "Date":"2020-06-22T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.17727639,
       "Cases":3.0,
@@ -12876,7 +12876,7 @@
       "Tests XLS":6205.0
    },
    {
-      "index":"2020-06-23T00:00:00.000Z",
+      "Date":"2020-06-23T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0692161274,
       "Cases":5.0,
@@ -12950,7 +12950,7 @@
       "Tests XLS":5779.0
    },
    {
-      "index":"2020-06-24T00:00:00.000Z",
+      "Date":"2020-06-24T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1520045601,
       "Cases":1.0,
@@ -13024,7 +13024,7 @@
       "Tests XLS":5263.0
    },
    {
-      "index":"2020-06-25T00:00:00.000Z",
+      "Date":"2020-06-25T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0599610253,
       "Cases":1.0,
@@ -13098,7 +13098,7 @@
       "Tests XLS":6671.0
    },
    {
-      "index":"2020-06-26T00:00:00.000Z",
+      "Date":"2020-06-26T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0925925926,
       "Cases":4.0,
@@ -13172,7 +13172,7 @@
       "Tests XLS":4320.0
    },
    {
-      "index":"2020-06-27T00:00:00.000Z",
+      "Date":"2020-06-27T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1975726785,
       "Cases":0.0,
@@ -13246,7 +13246,7 @@
       "Tests XLS":3543.0
    },
    {
-      "index":"2020-06-28T00:00:00.000Z",
+      "Date":"2020-06-28T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1570475069,
       "Cases":0.0,
@@ -13320,7 +13320,7 @@
       "Tests XLS":2547.0
    },
    {
-      "index":"2020-06-29T00:00:00.000Z",
+      "Date":"2020-06-29T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1864222464,
       "Cases":7.0,
@@ -13394,7 +13394,7 @@
       "Tests XLS":6437.0
    },
    {
-      "index":"2020-06-30T00:00:00.000Z",
+      "Date":"2020-06-30T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0570450656,
       "Cases":2.0,
@@ -13468,7 +13468,7 @@
       "Tests XLS":5259.0
    },
    {
-      "index":"2020-07-01T00:00:00.000Z",
+      "Date":"2020-07-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3196347032,
       "Cases":2.0,
@@ -13542,7 +13542,7 @@
       "Tests XLS":4380.0
    },
    {
-      "index":"2020-07-02T00:00:00.000Z",
+      "Date":"2020-07-02T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2583423036,
       "Cases":6.0,
@@ -13616,7 +13616,7 @@
       "Tests XLS":4645.0
    },
    {
-      "index":"2020-07-03T00:00:00.000Z",
+      "Date":"2020-07-03T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0705052879,
       "Cases":1.0,
@@ -13690,7 +13690,7 @@
       "Tests XLS":4255.0
    },
    {
-      "index":"2020-07-04T00:00:00.000Z",
+      "Date":"2020-07-04T00:00:00.000Z",
       "% Detection Private":0.0839630563,
       "% Detection Public":0.0831255195,
       "Cases":5.0,
@@ -13764,7 +13764,7 @@
       "Tests XLS":2406.0
    },
    {
-      "index":"2020-07-05T00:00:00.000Z",
+      "Date":"2020-07-05T00:00:00.000Z",
       "% Detection Private":0.089206066,
       "% Detection Public":0.3163305654,
       "Cases":5.0,
@@ -13838,7 +13838,7 @@
       "Tests XLS":2529.0
    },
    {
-      "index":"2020-07-06T00:00:00.000Z",
+      "Date":"2020-07-06T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1926782274,
       "Cases":5.0,
@@ -13912,7 +13912,7 @@
       "Tests XLS":3114.0
    },
    {
-      "index":"2020-07-07T00:00:00.000Z",
+      "Date":"2020-07-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2666666667,
       "Cases":0.0,
@@ -13986,7 +13986,7 @@
       "Tests XLS":3000.0
    },
    {
-      "index":"2020-07-08T00:00:00.000Z",
+      "Date":"2020-07-08T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1137980085,
       "Cases":2.0,
@@ -14060,7 +14060,7 @@
       "Tests XLS":3515.0
    },
    {
-      "index":"2020-07-09T00:00:00.000Z",
+      "Date":"2020-07-09T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0692041522,
       "Cases":5.0,
@@ -14134,7 +14134,7 @@
       "Tests XLS":4335.0
    },
    {
-      "index":"2020-07-10T00:00:00.000Z",
+      "Date":"2020-07-10T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3152088258,
       "Cases":0.0,
@@ -14208,7 +14208,7 @@
       "Tests XLS":5076.0
    },
    {
-      "index":"2020-07-11T00:00:00.000Z",
+      "Date":"2020-07-11T00:00:00.000Z",
       "% Detection Private":0.0534473544,
       "% Detection Public":0.1507386192,
       "Cases":14.0,
@@ -14282,7 +14282,7 @@
       "Tests XLS":3317.0
    },
    {
-      "index":"2020-07-12T00:00:00.000Z",
+      "Date":"2020-07-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3554923569,
       "Cases":1.0,
@@ -14356,7 +14356,7 @@
       "Tests XLS":2813.0
    },
    {
-      "index":"2020-07-13T00:00:00.000Z",
+      "Date":"2020-07-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.6309148265,
       "Cases":3.0,
@@ -14430,7 +14430,7 @@
       "Tests XLS":4121.0
    },
    {
-      "index":"2020-07-14T00:00:00.000Z",
+      "Date":"2020-07-14T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0816060062,
       "Cases":7.0,
@@ -14504,7 +14504,7 @@
       "Tests XLS":6127.0
    },
    {
-      "index":"2020-07-15T00:00:00.000Z",
+      "Date":"2020-07-15T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0556896232,
       "Cases":5.0,
@@ -14578,7 +14578,7 @@
       "Tests XLS":5387.0
    },
    {
-      "index":"2020-07-16T00:00:00.000Z",
+      "Date":"2020-07-16T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0478755236,
       "Cases":4.0,
@@ -14652,7 +14652,7 @@
       "Tests XLS":8355.0
    },
    {
-      "index":"2020-07-17T00:00:00.000Z",
+      "Date":"2020-07-17T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1493032515,
       "Cases":3.0,
@@ -14726,7 +14726,7 @@
       "Tests XLS":6028.0
    },
    {
-      "index":"2020-07-18T00:00:00.000Z",
+      "Date":"2020-07-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.061462815,
       "Cases":7.0,
@@ -14800,7 +14800,7 @@
       "Tests XLS":4881.0
    },
    {
-      "index":"2020-07-19T00:00:00.000Z",
+      "Date":"2020-07-19T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0903614458,
       "Cases":3.0,
@@ -14874,7 +14874,7 @@
       "Tests XLS":3320.0
    },
    {
-      "index":"2020-07-20T00:00:00.000Z",
+      "Date":"2020-07-20T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1902748414,
       "Cases":1.0,
@@ -14948,7 +14948,7 @@
       "Tests XLS":4730.0
    },
    {
-      "index":"2020-07-21T00:00:00.000Z",
+      "Date":"2020-07-21T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3129890454,
       "Cases":5.0,
@@ -15022,7 +15022,7 @@
       "Tests XLS":4473.0
    },
    {
-      "index":"2020-07-22T00:00:00.000Z",
+      "Date":"2020-07-22T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1352366642,
       "Cases":6.0,
@@ -15096,7 +15096,7 @@
       "Tests XLS":6655.0
    },
    {
-      "index":"2020-07-23T00:00:00.000Z",
+      "Date":"2020-07-23T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2422983731,
       "Cases":8.0,
@@ -15170,7 +15170,7 @@
       "Tests XLS":5778.0
    },
    {
-      "index":"2020-07-24T00:00:00.000Z",
+      "Date":"2020-07-24T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.051975052,
       "Cases":10.0,
@@ -15244,7 +15244,7 @@
       "Tests XLS":5772.0
    },
    {
-      "index":"2020-07-25T00:00:00.000Z",
+      "Date":"2020-07-25T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3849114704,
       "Cases":3.0,
@@ -15318,7 +15318,7 @@
       "Tests XLS":3897.0
    },
    {
-      "index":"2020-07-26T00:00:00.000Z",
+      "Date":"2020-07-26T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2363268062,
       "Cases":9.0,
@@ -15392,7 +15392,7 @@
       "Tests XLS":2962.0
    },
    {
-      "index":"2020-07-27T00:00:00.000Z",
+      "Date":"2020-07-27T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1386962552,
       "Cases":4.0,
@@ -15466,7 +15466,7 @@
       "Tests XLS":4326.0
    },
    {
-      "index":"2020-07-28T00:00:00.000Z",
+      "Date":"2020-07-28T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0865051903,
       "Cases":2.0,
@@ -15540,7 +15540,7 @@
       "Tests XLS":4624.0
    },
    {
-      "index":"2020-07-29T00:00:00.000Z",
+      "Date":"2020-07-29T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3358077059,
       "Cases":1.0,
@@ -15614,7 +15614,7 @@
       "Tests XLS":5658.0
    },
    {
-      "index":"2020-07-30T00:00:00.000Z",
+      "Date":"2020-07-30T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0867678959,
       "Cases":6.0,
@@ -15688,7 +15688,7 @@
       "Tests XLS":6915.0
    },
    {
-      "index":"2020-07-31T00:00:00.000Z",
+      "Date":"2020-07-31T00:00:00.000Z",
       "% Detection Private":0.0698567936,
       "% Detection Public":0.0994233446,
       "Cases":6.0,
@@ -15762,7 +15762,7 @@
       "Tests XLS":5029.0
    },
    {
-      "index":"2020-08-01T00:00:00.000Z",
+      "Date":"2020-08-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.32599837,
       "Cases":2.0,
@@ -15836,7 +15836,7 @@
       "Tests XLS":3681.0
    },
    {
-      "index":"2020-08-02T00:00:00.000Z",
+      "Date":"2020-08-02T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0941619586,
       "Cases":5.0,
@@ -15910,7 +15910,7 @@
       "Tests XLS":3186.0
    },
    {
-      "index":"2020-08-03T00:00:00.000Z",
+      "Date":"2020-08-03T00:00:00.000Z",
       "% Detection Private":0.0426439232,
       "% Detection Public":0.270197244,
       "Cases":3.0,
@@ -15984,7 +15984,7 @@
       "Tests XLS":3701.0
    },
    {
-      "index":"2020-08-04T00:00:00.000Z",
+      "Date":"2020-08-04T00:00:00.000Z",
       "% Detection Private":0.0895656068,
       "% Detection Public":0.2275600506,
       "Cases":1.0,
@@ -16058,7 +16058,7 @@
       "Tests XLS":3955.0
    },
    {
-      "index":"2020-08-05T00:00:00.000Z",
+      "Date":"2020-08-05T00:00:00.000Z",
       "% Detection Private":0.0386249517,
       "% Detection Public":0.6312581628,
       "Cases":7.0,
@@ -16132,7 +16132,7 @@
       "Tests XLS":4594.0
    },
    {
-      "index":"2020-08-06T00:00:00.000Z",
+      "Date":"2020-08-06T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.6021073758,
       "Cases":2.0,
@@ -16206,7 +16206,7 @@
       "Tests XLS":3986.0
    },
    {
-      "index":"2020-08-07T00:00:00.000Z",
+      "Date":"2020-08-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1103022281,
       "Cases":15.0,
@@ -16280,7 +16280,7 @@
       "Tests XLS":4533.0
    },
    {
-      "index":"2020-08-08T00:00:00.000Z",
+      "Date":"2020-08-08T00:00:00.000Z",
       "% Detection Private":0.0715307582,
       "% Detection Public":0.2740351678,
       "Cases":3.0,
@@ -16354,7 +16354,7 @@
       "Tests XLS":4379.0
    },
    {
-      "index":"2020-08-09T00:00:00.000Z",
+      "Date":"2020-08-09T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":3.0,
@@ -16428,7 +16428,7 @@
       "Tests XLS":3552.0
    },
    {
-      "index":"2020-08-10T00:00:00.000Z",
+      "Date":"2020-08-10T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1406074241,
       "Cases":0.0,
@@ -16502,7 +16502,7 @@
       "Tests XLS":3556.0
    },
    {
-      "index":"2020-08-11T00:00:00.000Z",
+      "Date":"2020-08-11T00:00:00.000Z",
       "% Detection Private":0.0413907285,
       "% Detection Public":0.1934235977,
       "Cases":0.0,
@@ -16576,7 +16576,7 @@
       "Tests XLS":4136.0
    },
    {
-      "index":"2020-08-12T00:00:00.000Z",
+      "Date":"2020-08-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.6495128654,
       "Cases":5.0,
@@ -16650,7 +16650,7 @@
       "Tests XLS":4003.0
    },
    {
-      "index":"2020-08-13T00:00:00.000Z",
+      "Date":"2020-08-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.4214179474,
       "Cases":3.0,
@@ -16724,7 +16724,7 @@
       "Tests XLS":4034.0
    },
    {
-      "index":"2020-08-14T00:00:00.000Z",
+      "Date":"2020-08-14T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1849568434,
       "Cases":17.0,
@@ -16798,7 +16798,7 @@
       "Tests XLS":3244.0
    },
    {
-      "index":"2020-08-15T00:00:00.000Z",
+      "Date":"2020-08-15T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0595947557,
       "Cases":0.0,
@@ -16872,7 +16872,7 @@
       "Tests XLS":3356.0
    },
    {
-      "index":"2020-08-16T00:00:00.000Z",
+      "Date":"2020-08-16T00:00:00.000Z",
       "% Detection Private":0.0475285171,
       "% Detection Public":0.0651041667,
       "Cases":1.0,
@@ -16946,7 +16946,7 @@
       "Tests XLS":3072.0
    },
    {
-      "index":"2020-08-17T00:00:00.000Z",
+      "Date":"2020-08-17T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3050211168,
       "Cases":1.0,
@@ -17020,7 +17020,7 @@
       "Tests XLS":4262.0
    },
    {
-      "index":"2020-08-18T00:00:00.000Z",
+      "Date":"2020-08-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2142857143,
       "Cases":3.0,
@@ -17094,7 +17094,7 @@
       "Tests XLS":4200.0
    },
    {
-      "index":"2020-08-19T00:00:00.000Z",
+      "Date":"2020-08-19T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0483247423,
       "Cases":1.0,
@@ -17168,7 +17168,7 @@
       "Tests XLS":6208.0
    },
    {
-      "index":"2020-08-20T00:00:00.000Z",
+      "Date":"2020-08-20T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0182715147,
       "Cases":7.0,
@@ -17242,7 +17242,7 @@
       "Tests XLS":5473.0
    },
    {
-      "index":"2020-08-21T00:00:00.000Z",
+      "Date":"2020-08-21T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2327205027,
       "Cases":1.0,
@@ -17316,7 +17316,7 @@
       "Tests XLS":4297.0
    },
    {
-      "index":"2020-08-22T00:00:00.000Z",
+      "Date":"2020-08-22T00:00:00.000Z",
       "% Detection Private":0.0399520575,
       "% Detection Public":0.168161435,
       "Cases":0.0,
@@ -17390,7 +17390,7 @@
       "Tests XLS":3568.0
    },
    {
-      "index":"2020-08-23T00:00:00.000Z",
+      "Date":"2020-08-23T00:00:00.000Z",
       "% Detection Private":0.0563697858,
       "% Detection Public":0.5626406602,
       "Cases":5.0,
@@ -17464,7 +17464,7 @@
       "Tests XLS":2666.0
    },
    {
-      "index":"2020-08-24T00:00:00.000Z",
+      "Date":"2020-08-24T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0935103797,
       "Cases":2.0,
@@ -17538,7 +17538,7 @@
       "Tests XLS":5347.0
    },
    {
-      "index":"2020-08-25T00:00:00.000Z",
+      "Date":"2020-08-25T00:00:00.000Z",
       "% Detection Private":0.0435919791,
       "% Detection Public":0.0542299349,
       "Cases":5.0,
@@ -17612,7 +17612,7 @@
       "Tests XLS":3688.0
    },
    {
-      "index":"2020-08-26T00:00:00.000Z",
+      "Date":"2020-08-26T00:00:00.000Z",
       "% Detection Private":0.0595947557,
       "% Detection Public":0.134382799,
       "Cases":1.0,
@@ -17686,7 +17686,7 @@
       "Tests XLS":5209.0
    },
    {
-      "index":"2020-08-27T00:00:00.000Z",
+      "Date":"2020-08-27T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1233045623,
       "Cases":1.0,
@@ -17760,7 +17760,7 @@
       "Tests XLS":4866.0
    },
    {
-      "index":"2020-08-28T00:00:00.000Z",
+      "Date":"2020-08-28T00:00:00.000Z",
       "% Detection Private":0.12816405,
       "% Detection Public":0.2103049422,
       "Cases":6.0,
@@ -17834,7 +17834,7 @@
       "Tests XLS":4755.0
    },
    {
-      "index":"2020-08-29T00:00:00.000Z",
+      "Date":"2020-08-29T00:00:00.000Z",
       "% Detection Private":0.0416319734,
       "% Detection Public":0.084198709,
       "Cases":1.0,
@@ -17908,7 +17908,7 @@
       "Tests XLS":3563.0
    },
    {
-      "index":"2020-08-30T00:00:00.000Z",
+      "Date":"2020-08-30T00:00:00.000Z",
       "% Detection Private":0.2565198803,
       "% Detection Public":0.1900108578,
       "Cases":0.0,
@@ -17982,7 +17982,7 @@
       "Tests XLS":3684.0
    },
    {
-      "index":"2020-08-31T00:00:00.000Z",
+      "Date":"2020-08-31T00:00:00.000Z",
       "% Detection Private":0.0409836066,
       "% Detection Public":0.2405773857,
       "Cases":1.0,
@@ -18056,7 +18056,7 @@
       "Tests XLS":4988.0
    },
    {
-      "index":"2020-09-01T00:00:00.000Z",
+      "Date":"2020-09-01T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0947867299,
       "Cases":5.0,
@@ -18130,7 +18130,7 @@
       "Tests XLS":4220.0
    },
    {
-      "index":"2020-09-02T00:00:00.000Z",
+      "Date":"2020-09-02T00:00:00.000Z",
       "% Detection Private":0.0475737393,
       "% Detection Public":0.0785134781,
       "Cases":8.0,
@@ -18204,7 +18204,7 @@
       "Tests XLS":3821.0
    },
    {
-      "index":"2020-09-03T00:00:00.000Z",
+      "Date":"2020-09-03T00:00:00.000Z",
       "% Detection Private":0.1028806584,
       "% Detection Public":0.1706120708,
       "Cases":2.0,
@@ -18278,7 +18278,7 @@
       "Tests XLS":4689.0
    },
    {
-      "index":"2020-09-04T00:00:00.000Z",
+      "Date":"2020-09-04T00:00:00.000Z",
       "% Detection Private":0.1385041551,
       "% Detection Public":0.2192021043,
       "Cases":4.0,
@@ -18352,7 +18352,7 @@
       "Tests XLS":4562.0
    },
    {
-      "index":"2020-09-05T00:00:00.000Z",
+      "Date":"2020-09-05T00:00:00.000Z",
       "% Detection Private":0.04995005,
       "% Detection Public":0.1722356183,
       "Cases":7.0,
@@ -18426,7 +18426,7 @@
       "Tests XLS":2903.0
    },
    {
-      "index":"2020-09-06T00:00:00.000Z",
+      "Date":"2020-09-06T00:00:00.000Z",
       "% Detection Private":0.1105583195,
       "% Detection Public":0.1443834825,
       "Cases":6.0,
@@ -18500,7 +18500,7 @@
       "Tests XLS":3463.0
    },
    {
-      "index":"2020-09-07T00:00:00.000Z",
+      "Date":"2020-09-07T00:00:00.000Z",
       "% Detection Private":0.0737735153,
       "% Detection Public":0.0633312223,
       "Cases":1.0,
@@ -18574,7 +18574,7 @@
       "Tests XLS":4737.0
    },
    {
-      "index":"2020-09-08T00:00:00.000Z",
+      "Date":"2020-09-08T00:00:00.000Z",
       "% Detection Private":0.0421052632,
       "% Detection Public":0.1295546559,
       "Cases":1.0,
@@ -18648,7 +18648,7 @@
       "Tests XLS":6175.0
    },
    {
-      "index":"2020-09-09T00:00:00.000Z",
+      "Date":"2020-09-09T00:00:00.000Z",
       "% Detection Private":0.0736919676,
       "% Detection Public":0.260804769,
       "Cases":1.0,
@@ -18722,7 +18722,7 @@
       "Tests XLS":5368.0
    },
    {
-      "index":"2020-09-10T00:00:00.000Z",
+      "Date":"2020-09-10T00:00:00.000Z",
       "% Detection Private":0.112528132,
       "% Detection Public":0.18046922,
       "Cases":7.0,
@@ -18796,7 +18796,7 @@
       "Tests XLS":4987.0
    },
    {
-      "index":"2020-09-11T00:00:00.000Z",
+      "Date":"2020-09-11T00:00:00.000Z",
       "% Detection Private":0.0432338954,
       "% Detection Public":0.119760479,
       "Cases":7.0,
@@ -18870,7 +18870,7 @@
       "Tests XLS":5010.0
    },
    {
-      "index":"2020-09-12T00:00:00.000Z",
+      "Date":"2020-09-12T00:00:00.000Z",
       "% Detection Private":0.1540041068,
       "% Detection Public":0.2196485623,
       "Cases":5.0,
@@ -18944,7 +18944,7 @@
       "Tests XLS":5008.0
    },
    {
-      "index":"2020-09-13T00:00:00.000Z",
+      "Date":"2020-09-13T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1340033501,
       "Cases":7.0,
@@ -19018,7 +19018,7 @@
       "Tests XLS":2985.0
    },
    {
-      "index":"2020-09-14T00:00:00.000Z",
+      "Date":"2020-09-14T00:00:00.000Z",
       "% Detection Private":0.1160541586,
       "% Detection Public":0.364547733,
       "Cases":2.0,
@@ -19092,7 +19092,7 @@
       "Tests XLS":4389.0
    },
    {
-      "index":"2020-09-15T00:00:00.000Z",
+      "Date":"2020-09-15T00:00:00.000Z",
       "% Detection Private":0.0716845878,
       "% Detection Public":0.0731707317,
       "Cases":5.0,
@@ -19166,7 +19166,7 @@
       "Tests XLS":4100.0
    },
    {
-      "index":"2020-09-16T00:00:00.000Z",
+      "Date":"2020-09-16T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1180637544,
       "Cases":10.0,
@@ -19240,7 +19240,7 @@
       "Tests XLS":4235.0
    },
    {
-      "index":"2020-09-17T00:00:00.000Z",
+      "Date":"2020-09-17T00:00:00.000Z",
       "% Detection Private":0.0749344324,
       "% Detection Public":0.0991325898,
       "Cases":0.0,
@@ -19314,7 +19314,7 @@
       "Tests XLS":4035.0
    },
    {
-      "index":"2020-09-18T00:00:00.000Z",
+      "Date":"2020-09-18T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0915750916,
       "Cases":7.0,
@@ -19388,7 +19388,7 @@
       "Tests XLS":4368.0
    },
    {
-      "index":"2020-09-19T00:00:00.000Z",
+      "Date":"2020-09-19T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0,
       "Cases":3.0,
@@ -19462,7 +19462,7 @@
       "Tests XLS":3004.0
    },
    {
-      "index":"2020-09-20T00:00:00.000Z",
+      "Date":"2020-09-20T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1275103602,
       "Cases":6.0,
@@ -19536,7 +19536,7 @@
       "Tests XLS":3137.0
    },
    {
-      "index":"2020-09-21T00:00:00.000Z",
+      "Date":"2020-09-21T00:00:00.000Z",
       "% Detection Private":0.0321750322,
       "% Detection Public":0.0576036866,
       "Cases":0.0,
@@ -19610,7 +19610,7 @@
       "Tests XLS":5208.0
    },
    {
-      "index":"2020-09-22T00:00:00.000Z",
+      "Date":"2020-09-22T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0724637681,
       "Cases":5.0,
@@ -19684,7 +19684,7 @@
       "Tests XLS":5520.0
    },
    {
-      "index":"2020-09-23T00:00:00.000Z",
+      "Date":"2020-09-23T00:00:00.000Z",
       "% Detection Private":0.034965035,
       "% Detection Public":0.0869376223,
       "Cases":3.0,
@@ -19758,7 +19758,7 @@
       "Tests XLS":4601.0
    },
    {
-      "index":"2020-09-24T00:00:00.000Z",
+      "Date":"2020-09-24T00:00:00.000Z",
       "% Detection Private":0.1063452676,
       "% Detection Public":0.1709767044,
       "Cases":2.0,
@@ -19832,7 +19832,7 @@
       "Tests XLS":4679.0
    },
    {
-      "index":"2020-09-25T00:00:00.000Z",
+      "Date":"2020-09-25T00:00:00.000Z",
       "% Detection Private":0.0453926464,
       "% Detection Public":0.0890868597,
       "Cases":3.0,
@@ -19906,7 +19906,7 @@
       "Tests XLS":4490.0
    },
    {
-      "index":"2020-09-26T00:00:00.000Z",
+      "Date":"2020-09-26T00:00:00.000Z",
       "% Detection Private":0.0963855422,
       "% Detection Public":0.8290660814,
       "Cases":3.0,
@@ -19980,7 +19980,7 @@
       "Tests XLS":4101.0
    },
    {
-      "index":"2020-09-27T00:00:00.000Z",
+      "Date":"2020-09-27T00:00:00.000Z",
       "% Detection Private":0.1787310098,
       "% Detection Public":0.8229360234,
       "Cases":1.0,
@@ -20054,7 +20054,7 @@
       "Tests XLS":3767.0
    },
    {
-      "index":"2020-09-28T00:00:00.000Z",
+      "Date":"2020-09-28T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1225740552,
       "Cases":22.0,
@@ -20128,7 +20128,7 @@
       "Tests XLS":4895.0
    },
    {
-      "index":"2020-09-29T00:00:00.000Z",
+      "Date":"2020-09-29T00:00:00.000Z",
       "% Detection Private":0.092879257,
       "% Detection Public":0.5592841163,
       "Cases":14.0,
@@ -20202,7 +20202,7 @@
       "Tests XLS":5364.0
    },
    {
-      "index":"2020-09-30T00:00:00.000Z",
+      "Date":"2020-09-30T00:00:00.000Z",
       "% Detection Private":0.1079913607,
       "% Detection Public":0.1603206413,
       "Cases":5.0,
@@ -20276,7 +20276,7 @@
       "Tests XLS":4990.0
    },
    {
-      "index":"2020-10-01T00:00:00.000Z",
+      "Date":"2020-10-01T00:00:00.000Z",
       "% Detection Private":0.2267573696,
       "% Detection Public":0.2303086135,
       "Cases":5.0,
@@ -20350,7 +20350,7 @@
       "Tests XLS":4342.0
    },
    {
-      "index":"2020-10-02T00:00:00.000Z",
+      "Date":"2020-10-02T00:00:00.000Z",
       "% Detection Private":0.1620089105,
       "% Detection Public":0.1220405175,
       "Cases":6.0,
@@ -20424,7 +20424,7 @@
       "Tests XLS":4097.0
    },
    {
-      "index":"2020-10-03T00:00:00.000Z",
+      "Date":"2020-10-03T00:00:00.000Z",
       "% Detection Private":0.2410800386,
       "% Detection Public":0.2098321343,
       "Cases":8.0,
@@ -20498,7 +20498,7 @@
       "Tests XLS":3336.0
    },
    {
-      "index":"2020-10-04T00:00:00.000Z",
+      "Date":"2020-10-04T00:00:00.000Z",
       "% Detection Private":0.045620438,
       "% Detection Public":0.6329113924,
       "Cases":2.0,
@@ -20572,7 +20572,7 @@
       "Tests XLS":3950.0
    },
    {
-      "index":"2020-10-05T00:00:00.000Z",
+      "Date":"2020-10-05T00:00:00.000Z",
       "% Detection Private":0.1525940997,
       "% Detection Public":0.9145607702,
       "Cases":5.0,
@@ -20646,7 +20646,7 @@
       "Tests XLS":4155.0
    },
    {
-      "index":"2020-10-06T00:00:00.000Z",
+      "Date":"2020-10-06T00:00:00.000Z",
       "% Detection Private":0.1257334451,
       "% Detection Public":0.2837977296,
       "Cases":10.0,
@@ -20720,7 +20720,7 @@
       "Tests XLS":3876.0
    },
    {
-      "index":"2020-10-07T00:00:00.000Z",
+      "Date":"2020-10-07T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0935672515,
       "Cases":15.0,
@@ -20794,7 +20794,7 @@
       "Tests XLS":4275.0
    },
    {
-      "index":"2020-10-08T00:00:00.000Z",
+      "Date":"2020-10-08T00:00:00.000Z",
       "% Detection Private":0.1529051988,
       "% Detection Public":0.283347864,
       "Cases":7.0,
@@ -20868,7 +20868,7 @@
       "Tests XLS":4588.0
    },
    {
-      "index":"2020-10-09T00:00:00.000Z",
+      "Date":"2020-10-09T00:00:00.000Z",
       "% Detection Private":0.171895144,
       "% Detection Public":0.4421016834,
       "Cases":6.0,
@@ -20942,7 +20942,7 @@
       "Tests XLS":5881.0
    },
    {
-      "index":"2020-10-10T00:00:00.000Z",
+      "Date":"2020-10-10T00:00:00.000Z",
       "% Detection Private":0.1898433792,
       "% Detection Public":0.1305483029,
       "Cases":6.0,
@@ -21016,7 +21016,7 @@
       "Tests XLS":4596.0
    },
    {
-      "index":"2020-10-11T00:00:00.000Z",
+      "Date":"2020-10-11T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.0594707107,
       "Cases":2.0,
@@ -21090,7 +21090,7 @@
       "Tests XLS":3363.0
    },
    {
-      "index":"2020-10-12T00:00:00.000Z",
+      "Date":"2020-10-12T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.2372479241,
       "Cases":5.0,
@@ -21164,7 +21164,7 @@
       "Tests XLS":5058.0
    },
    {
-      "index":"2020-10-13T00:00:00.000Z",
+      "Date":"2020-10-13T00:00:00.000Z",
       "% Detection Private":0.227014756,
       "% Detection Public":0.9409190372,
       "Cases":2.0,
@@ -21238,7 +21238,7 @@
       "Tests XLS":4570.0
    },
    {
-      "index":"2020-10-14T00:00:00.000Z",
+      "Date":"2020-10-14T00:00:00.000Z",
       "% Detection Private":0.1553760099,
       "% Detection Public":0.4806729421,
       "Cases":9.0,
@@ -21312,7 +21312,7 @@
       "Tests XLS":4993.0
    },
    {
-      "index":"2020-10-15T00:00:00.000Z",
+      "Date":"2020-10-15T00:00:00.000Z",
       "% Detection Private":0.2309468822,
       "% Detection Public":0.2724224644,
       "Cases":13.0,
@@ -21386,7 +21386,7 @@
       "Tests XLS":4772.0
    },
    {
-      "index":"2020-10-16T00:00:00.000Z",
+      "Date":"2020-10-16T00:00:00.000Z",
       "% Detection Private":0.1253656498,
       "% Detection Public":0.3969829297,
       "Cases":4.0,
@@ -21460,7 +21460,7 @@
       "Tests XLS":5038.0
    },
    {
-      "index":"2020-10-17T00:00:00.000Z",
+      "Date":"2020-10-17T00:00:00.000Z",
       "% Detection Private":0.0626959248,
       "% Detection Public":0.5027932961,
       "Cases":10.0,
@@ -21534,7 +21534,7 @@
       "Tests XLS":3580.0
    },
    {
-      "index":"2020-10-18T00:00:00.000Z",
+      "Date":"2020-10-18T00:00:00.000Z",
       "% Detection Private":0.0544662309,
       "% Detection Public":0.2046559222,
       "Cases":7.0,
@@ -21608,7 +21608,7 @@
       "Tests XLS":3909.0
    },
    {
-      "index":"2020-10-19T00:00:00.000Z",
+      "Date":"2020-10-19T00:00:00.000Z",
       "% Detection Private":0.1625355547,
       "% Detection Public":0.2814636108,
       "Cases":5.0,
@@ -21682,7 +21682,7 @@
       "Tests XLS":4974.0
    },
    {
-      "index":"2020-10-20T00:00:00.000Z",
+      "Date":"2020-10-20T00:00:00.000Z",
       "% Detection Private":0.0347584289,
       "% Detection Public":0.351031154,
       "Cases":9.0,
@@ -21756,7 +21756,7 @@
       "Tests XLS":6837.0
    },
    {
-      "index":"2020-10-21T00:00:00.000Z",
+      "Date":"2020-10-21T00:00:00.000Z",
       "% Detection Private":0.1764446405,
       "% Detection Public":0.3374354903,
       "Cases":9.0,
@@ -21830,7 +21830,7 @@
       "Tests XLS":5038.0
    },
    {
-      "index":"2020-10-22T00:00:00.000Z",
+      "Date":"2020-10-22T00:00:00.000Z",
       "% Detection Private":0.1264222503,
       "% Detection Public":0.4036326942,
       "Cases":10.0,
@@ -21904,7 +21904,7 @@
       "Tests XLS":4955.0
    },
    {
-      "index":"2020-10-23T00:00:00.000Z",
+      "Date":"2020-10-23T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.3971962617,
       "Cases":8.0,
@@ -21978,7 +21978,7 @@
       "Tests XLS":4280.0
    },
    {
-      "index":"2020-10-24T00:00:00.000Z",
+      "Date":"2020-10-24T00:00:00.000Z",
       "% Detection Private":0.0625390869,
       "% Detection Public":0.1975308642,
       "Cases":4.0,
@@ -22052,7 +22052,7 @@
       "Tests XLS":4050.0
    },
    {
-      "index":"2020-10-25T00:00:00.000Z",
+      "Date":"2020-10-25T00:00:00.000Z",
       "% Detection Private":0.0572737686,
       "% Detection Public":1.0722169663,
       "Cases":5.0,
@@ -22126,7 +22126,7 @@
       "Tests XLS":3171.0
    },
    {
-      "index":"2020-10-26T00:00:00.000Z",
+      "Date":"2020-10-26T00:00:00.000Z",
       "% Detection Private":0.0896860987,
       "% Detection Public":0.3671221701,
       "Cases":7.0,
@@ -22200,7 +22200,7 @@
       "Tests XLS":4903.0
    },
    {
-      "index":"2020-10-27T00:00:00.000Z",
+      "Date":"2020-10-27T00:00:00.000Z",
       "% Detection Private":0.0815660685,
       "% Detection Public":0.1753360608,
       "Cases":3.0,
@@ -22274,7 +22274,7 @@
       "Tests XLS":5133.0
    },
    {
-      "index":"2020-10-28T00:00:00.000Z",
+      "Date":"2020-10-28T00:00:00.000Z",
       "% Detection Private":0.1780151313,
       "% Detection Public":0.5882352941,
       "Cases":13.0,
@@ -22348,7 +22348,7 @@
       "Tests XLS":4250.0
    },
    {
-      "index":"2020-10-29T00:00:00.000Z",
+      "Date":"2020-10-29T00:00:00.000Z",
       "% Detection Private":0.2754820937,
       "% Detection Public":0.3962139555,
       "Cases":4.0,
@@ -22422,7 +22422,7 @@
       "Tests XLS":4543.0
    },
    {
-      "index":"2020-10-30T00:00:00.000Z",
+      "Date":"2020-10-30T00:00:00.000Z",
       "% Detection Private":0.281848929,
       "% Detection Public":0.7170294494,
       "Cases":12.0,
@@ -22496,7 +22496,7 @@
       "Tests XLS":3905.0
    },
    {
-      "index":"2020-10-31T00:00:00.000Z",
+      "Date":"2020-10-31T00:00:00.000Z",
       "% Detection Private":0.21893815,
       "% Detection Public":0.2843332386,
       "Cases":5.0,
@@ -22570,7 +22570,7 @@
       "Tests XLS":3517.0
    },
    {
-      "index":"2020-11-01T00:00:00.000Z",
+      "Date":"2020-11-01T00:00:00.000Z",
       "% Detection Private":0.2612671457,
       "% Detection Public":0.3350083752,
       "Cases":4.0,
@@ -22644,7 +22644,7 @@
       "Tests XLS":2985.0
    },
    {
-      "index":"2020-11-02T00:00:00.000Z",
+      "Date":"2020-11-02T00:00:00.000Z",
       "% Detection Private":0.0464468184,
       "% Detection Public":0.2410800386,
       "Cases":3.0,
@@ -22718,7 +22718,7 @@
       "Tests XLS":4148.0
    },
    {
-      "index":"2020-11-03T00:00:00.000Z",
+      "Date":"2020-11-03T00:00:00.000Z",
       "% Detection Private":0.0820681165,
       "% Detection Public":0.5158578525,
       "Cases":10.0,
@@ -22792,7 +22792,7 @@
       "Tests XLS":5234.0
    },
    {
-      "index":"2020-11-04T00:00:00.000Z",
+      "Date":"2020-11-04T00:00:00.000Z",
       "% Detection Private":0.0875273523,
       "% Detection Public":0.2418113871,
       "Cases":7.0,
@@ -22866,7 +22866,7 @@
       "Tests XLS":4549.0
    },
    {
-      "index":"2020-11-05T00:00:00.000Z",
+      "Date":"2020-11-05T00:00:00.000Z",
       "% Detection Private":0.2844950213,
       "% Detection Public":0.4376871689,
       "Cases":6.0,
@@ -22940,7 +22940,7 @@
       "Tests XLS":4341.0
    },
    {
-      "index":"2020-11-06T00:00:00.000Z",
+      "Date":"2020-11-06T00:00:00.000Z",
       "% Detection Private":0.285225328,
       "% Detection Public":0.6926952141,
       "Cases":8.0,
@@ -23014,7 +23014,7 @@
       "Tests XLS":3176.0
    },
    {
-      "index":"2020-11-07T00:00:00.000Z",
+      "Date":"2020-11-07T00:00:00.000Z",
       "% Detection Private":0.3436426117,
       "% Detection Public":0.1563314226,
       "Cases":12.0,
@@ -23088,7 +23088,7 @@
       "Tests XLS":3838.0
    },
    {
-      "index":"2020-11-08T00:00:00.000Z",
+      "Date":"2020-11-08T00:00:00.000Z",
       "% Detection Private":0.0,
       "% Detection Public":0.1776198934,
       "Cases":7.0,
@@ -23162,7 +23162,7 @@
       "Tests XLS":2815.0
    },
    {
-      "index":"2020-11-09T00:00:00.000Z",
+      "Date":"2020-11-09T00:00:00.000Z",
       "% Detection Private":0.1299545159,
       "% Detection Public":0.2511861569,
       "Cases":3.0,
@@ -23236,7 +23236,7 @@
       "Tests XLS":3583.0
    },
    {
-      "index":"2020-11-10T00:00:00.000Z",
+      "Date":"2020-11-10T00:00:00.000Z",
       "% Detection Private":0.1569037657,
       "% Detection Public":0.2787307033,
       "Cases":4.0,
@@ -23310,7 +23310,7 @@
       "Tests XLS":4664.0
    },
    {
-      "index":"2020-11-11T00:00:00.000Z",
+      "Date":"2020-11-11T00:00:00.000Z",
       "% Detection Private":0.0424448217,
       "% Detection Public":0.4283572499,
       "Cases":3.0,
@@ -23384,7 +23384,7 @@
       "Tests XLS":4669.0
    },
    {
-      "index":"2020-11-12T00:00:00.000Z",
+      "Date":"2020-11-12T00:00:00.000Z",
       "% Detection Private":0.300450676,
       "% Detection Public":0.3427172583,
       "Cases":5.0,
@@ -23458,7 +23458,7 @@
       "Tests XLS":4085.0
    },
    {
-      "index":"2020-11-13T00:00:00.000Z",
+      "Date":"2020-11-13T00:00:00.000Z",
       "% Detection Private":0.1053185887,
       "% Detection Public":0.2886002886,
       "Cases":9.0,
@@ -23532,7 +23532,7 @@
       "Tests XLS":3465.0
    },
    {
-      "index":"2020-11-14T00:00:00.000Z",
+      "Date":"2020-11-14T00:00:00.000Z",
       "% Detection Private":0.2040816327,
       "% Detection Public":0.1448016218,
       "Cases":5.0,
@@ -23606,7 +23606,7 @@
       "Tests XLS":3453.0
    },
    {
-      "index":"2020-11-15T00:00:00.000Z",
+      "Date":"2020-11-15T00:00:00.000Z",
       "% Detection Private":0.2169197397,
       "% Detection Public":0.1965408805,
       "Cases":8.0,
@@ -23680,7 +23680,7 @@
       "Tests XLS":2544.0
    },
    {
-      "index":"2020-11-16T00:00:00.000Z",
+      "Date":"2020-11-16T00:00:00.000Z",
       "% Detection Private":0.1250781739,
       "% Detection Public":0.3275466754,
       "Cases":1.0,
@@ -23754,7 +23754,7 @@
       "Tests XLS":3053.0
    },
    {
-      "index":"2020-11-17T00:00:00.000Z",
+      "Date":"2020-11-17T00:00:00.000Z",
       "% Detection Private":0.226039783,
       "% Detection Public":0.4261363636,
       "Cases":3.0,
@@ -23828,7 +23828,7 @@
       "Tests XLS":4224.0
    },
    {
-      "index":"2020-11-18T00:00:00.000Z",
+      "Date":"2020-11-18T00:00:00.000Z",
       "% Detection Private":0.0906618314,
       "% Detection Public":0.46875,
       "Cases":2.0,
@@ -23902,7 +23902,7 @@
       "Tests XLS":4480.0
    },
    {
-      "index":"2020-11-19T00:00:00.000Z",
+      "Date":"2020-11-19T00:00:00.000Z",
       "% Detection Private":0.1690140845,
       "% Detection Public":0.4245465071,
       "Cases":8.0,
@@ -23976,7 +23976,7 @@
       "Tests XLS":2591.0
    },
    {
-      "index":"2020-11-20T00:00:00.000Z",
+      "Date":"2020-11-20T00:00:00.000Z",
       "% Detection Private":0.4548038658,
       "% Detection Public":0.6505931879,
       "Cases":4.0,
@@ -24050,7 +24050,7 @@
       "Tests XLS":2613.0
    },
    {
-      "index":"2020-11-21T00:00:00.000Z",
+      "Date":"2020-11-21T00:00:00.000Z",
       "% Detection Private":0.2913752914,
       "% Detection Public":0.9113504557,
       "Cases":10.0,
@@ -24124,7 +24124,7 @@
       "Tests XLS":2414.0
    },
    {
-      "index":"2020-11-22T00:00:00.000Z",
+      "Date":"2020-11-22T00:00:00.000Z",
       "% Detection Private":0.0711743772,
       "% Detection Public":0.1230516817,
       "Cases":11.0,
@@ -24198,7 +24198,7 @@
       "Tests XLS":2438.0
    },
    {
-      "index":"2020-11-23T00:00:00.000Z",
+      "Date":"2020-11-23T00:00:00.000Z",
       "% Detection Private":0.0594883998,
       "% Detection Public":0.3533568905,
       "Cases":7.0,
@@ -24272,7 +24272,7 @@
       "Tests XLS":3679.0
    },
    {
-      "index":"2020-11-24T00:00:00.000Z",
+      "Date":"2020-11-24T00:00:00.000Z",
       "% Detection Private":0.4743083004,
       "% Detection Public":0.8505467801,
       "Cases":2.0,
@@ -24346,7 +24346,7 @@
       "Tests XLS":4115.0
    },
    {
-      "index":"2020-11-25T00:00:00.000Z",
+      "Date":"2020-11-25T00:00:00.000Z",
       "% Detection Private":0.0779423227,
       "% Detection Public":0.5413940898,
       "Cases":4.0,
@@ -24420,7 +24420,7 @@
       "Tests XLS":4433.0
    },
    {
-      "index":"2020-11-26T00:00:00.000Z",
+      "Date":"2020-11-26T00:00:00.000Z",
       "% Detection Private":0.1063829787,
       "% Detection Public":0.495049505,
       "Cases":16.0,
@@ -24494,7 +24494,7 @@
       "Tests XLS":3434.0
    },
    {
-      "index":"2020-11-27T00:00:00.000Z",
+      "Date":"2020-11-27T00:00:00.000Z",
       "% Detection Private":0.2572016461,
       "% Detection Public":0.5108246169,
       "Cases":19.0,
@@ -24568,7 +24568,7 @@
       "Tests XLS":4111.0
    },
    {
-      "index":"2020-11-28T00:00:00.000Z",
+      "Date":"2020-11-28T00:00:00.000Z",
       "% Detection Private":0.2810567735,
       "% Detection Public":0.7465007776,
       "Cases":5.0,
@@ -24642,7 +24642,7 @@
       "Tests XLS":3215.0
    },
    {
-      "index":"2020-11-29T00:00:00.000Z",
+      "Date":"2020-11-29T00:00:00.000Z",
       "% Detection Private":0.6430868167,
       "% Detection Public":0.8030933968,
       "Cases":11.0,
@@ -24716,7 +24716,7 @@
       "Tests XLS":3362.0
    },
    {
-      "index":"2020-11-30T00:00:00.000Z",
+      "Date":"2020-11-30T00:00:00.000Z",
       "% Detection Private":0.2714440825,
       "% Detection Public":0.5549389567,
       "Cases":21.0,
@@ -24790,7 +24790,7 @@
       "Tests XLS":4505.0
    },
    {
-      "index":"2020-12-01T00:00:00.000Z",
+      "Date":"2020-12-01T00:00:00.000Z",
       "% Detection Private":0.1372212693,
       "% Detection Public":0.3815337657,
       "Cases":10.0,
@@ -24864,7 +24864,7 @@
       "Tests XLS":5242.0
    },
    {
-      "index":"2020-12-02T00:00:00.000Z",
+      "Date":"2020-12-02T00:00:00.000Z",
       "% Detection Private":0.234270415,
       "% Detection Public":0.641509434,
       "Cases":18.0,
@@ -24938,7 +24938,7 @@
       "Tests XLS":5300.0
    },
    {
-      "index":"2020-12-03T00:00:00.000Z",
+      "Date":"2020-12-03T00:00:00.000Z",
       "% Detection Private":0.1901140684,
       "% Detection Public":0.4857089483,
       "Cases":13.0,
@@ -25012,7 +25012,7 @@
       "Tests XLS":5353.0
    },
    {
-      "index":"2020-12-04T00:00:00.000Z",
+      "Date":"2020-12-04T00:00:00.000Z",
       "% Detection Private":0.1526717557,
       "% Detection Public":0.5187618883,
       "Cases":14.0,
@@ -25086,7 +25086,7 @@
       "Tests XLS":5783.0
    },
    {
-      "index":"2020-12-05T00:00:00.000Z",
+      "Date":"2020-12-05T00:00:00.000Z",
       "% Detection Private":0.3348681457,
       "% Detection Public":0.5471698113,
       "Cases":19.0,
@@ -25160,7 +25160,7 @@
       "Tests XLS":5300.0
    },
    {
-      "index":"2020-12-06T00:00:00.000Z",
+      "Date":"2020-12-06T00:00:00.000Z",
       "% Detection Private":0.226963232,
       "% Detection Public":0.7417102967,
       "Cases":14.0,
@@ -25234,7 +25234,7 @@
       "Tests XLS":4584.0
    },
    {
-      "index":"2020-12-07T00:00:00.000Z",
+      "Date":"2020-12-07T00:00:00.000Z",
       "% Detection Private":0.2733307302,
       "% Detection Public":0.6143584343,
       "Cases":21.0,
@@ -25308,7 +25308,7 @@
       "Tests XLS":5697.0
    },
    {
-      "index":"2020-12-08T00:00:00.000Z",
+      "Date":"2020-12-08T00:00:00.000Z",
       "% Detection Private":0.1620307858,
       "% Detection Public":0.4385363848,
       "Cases":19.0,
@@ -25382,7 +25382,7 @@
       "Tests XLS":7297.0
    },
    {
-      "index":"2020-12-09T00:00:00.000Z",
+      "Date":"2020-12-09T00:00:00.000Z",
       "% Detection Private":0.2284263959,
       "% Detection Public":0.3516540766,
       "Cases":25.0,
@@ -25456,7 +25456,7 @@
       "Tests XLS":7678.0
    },
    {
-      "index":"2020-12-10T00:00:00.000Z",
+      "Date":"2020-12-10T00:00:00.000Z",
       "% Detection Private":0.1315097317,
       "% Detection Public":0.2601908066,
       "Cases":18.0,
@@ -25530,7 +25530,7 @@
       "Tests XLS":5765.0
    },
    {
-      "index":"2020-12-11T00:00:00.000Z",
+      "Date":"2020-12-11T00:00:00.000Z",
       "% Detection Private":0.2450122506,
       "% Detection Public":0.7725321888,
       "Cases":11.0,
@@ -25604,7 +25604,7 @@
       "Tests XLS":4660.0
    },
    {
-      "index":"2020-12-12T00:00:00.000Z",
+      "Date":"2020-12-12T00:00:00.000Z",
       "% Detection Private":0.3863987635,
       "% Detection Public":0.840751731,
       "Cases":12.0,
@@ -25678,7 +25678,7 @@
       "Tests XLS":4044.0
    },
    {
-      "index":"2020-12-13T00:00:00.000Z",
+      "Date":"2020-12-13T00:00:00.000Z",
       "% Detection Private":0.1749781277,
       "% Detection Public":1.9261637239,
       "Cases":17.0,
@@ -25752,7 +25752,7 @@
       "Tests XLS":3738.0
    },
    {
-      "index":"2020-12-14T00:00:00.000Z",
+      "Date":"2020-12-14T00:00:00.000Z",
       "% Detection Private":0.1727861771,
       "% Detection Public":0.4725339634,
       "Cases":28.0,
@@ -25826,7 +25826,7 @@
       "Tests XLS":5079.0
    },
    {
-      "index":"2020-12-15T00:00:00.000Z",
+      "Date":"2020-12-15T00:00:00.000Z",
       "% Detection Private":0.1016260163,
       "% Detection Public":0.2267573696,
       "Cases":9.0,
@@ -25900,7 +25900,7 @@
       "Tests XLS":6174.0
    },
    {
-      "index":"2020-12-16T00:00:00.000Z",
+      "Date":"2020-12-16T00:00:00.000Z",
       "% Detection Private":0.1083188908,
       "% Detection Public":0.3539823009,
       "Cases":15.0,
@@ -25974,7 +25974,7 @@
       "Tests XLS":6780.0
    },
    {
-      "index":"2020-12-17T00:00:00.000Z",
+      "Date":"2020-12-17T00:00:00.000Z",
       "% Detection Private":0.42997543,
       "% Detection Public":0.7056638812,
       "Cases":20.0,
@@ -26048,7 +26048,7 @@
       "Tests XLS":5385.0
    },
    {
-      "index":"2020-12-18T00:00:00.000Z",
+      "Date":"2020-12-18T00:00:00.000Z",
       "% Detection Private":0.569259962,
       "% Detection Public":1.2172284644,
       "Cases":16.0,
@@ -26122,7 +26122,7 @@
       "Tests XLS":5340.0
    },
    {
-      "index":"2020-12-19T00:00:00.000Z",
+      "Date":"2020-12-19T00:00:00.000Z",
       "% Detection Private":0.6935270806,
       "% Detection Public":8.6891104006,
       "Cases":34.0,
@@ -26196,7 +26196,7 @@
       "Tests XLS":5317.0
    },
    {
-      "index":"2020-12-20T00:00:00.000Z",
+      "Date":"2020-12-20T00:00:00.000Z",
       "% Detection Private":0.845907636,
       "% Detection Public":3.3288948069,
       "Cases":576.0,
@@ -26270,7 +26270,7 @@
       "Tests XLS":7510.0
    },
    {
-      "index":"2020-12-21T00:00:00.000Z",
+      "Date":"2020-12-21T00:00:00.000Z",
       "% Detection Private":0.7761529809,
       "% Detection Public":3.9587210286,
       "Cases":382.0,
@@ -26344,7 +26344,7 @@
       "Tests XLS":17733.0
    },
    {
-      "index":"2020-12-22T00:00:00.000Z",
+      "Date":"2020-12-22T00:00:00.000Z",
       "% Detection Private":0.4765779379,
       "% Detection Public":0.6555097582,
       "Cases":427.0,
@@ -26418,7 +26418,7 @@
       "Tests XLS":20137.0
    },
    {
-      "index":"2020-12-23T00:00:00.000Z",
+      "Date":"2020-12-23T00:00:00.000Z",
       "% Detection Private":0.5195769159,
       "% Detection Public":0.837135489,
       "Cases":46.0,
@@ -26492,7 +26492,7 @@
       "Tests XLS":25205.0
    },
    {
-      "index":"2020-12-23T10:49:03.000Z",
+      "Date":"2020-12-23T10:49:03.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":null,
@@ -26566,7 +26566,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2020-12-24T00:00:00.000Z",
+      "Date":"2020-12-24T00:00:00.000Z",
       "% Detection Private":0.4231798946,
       "% Detection Public":0.5213476046,
       "Cases":67.0,
@@ -26640,7 +26640,7 @@
       "Tests XLS":25319.0
    },
    {
-      "index":"2020-12-25T00:00:00.000Z",
+      "Date":"2020-12-25T00:00:00.000Z",
       "% Detection Private":0.4485776805,
       "% Detection Public":0.379711232,
       "Cases":81.0,
@@ -26714,7 +26714,7 @@
       "Tests XLS":21332.0
    },
    {
-      "index":"2020-12-26T00:00:00.000Z",
+      "Date":"2020-12-26T00:00:00.000Z",
       "% Detection Private":0.4156275977,
       "% Detection Public":0.4554361066,
       "Cases":110.0,
@@ -26788,7 +26788,7 @@
       "Tests XLS":18883.0
    },
    {
-      "index":"2020-12-27T00:00:00.000Z",
+      "Date":"2020-12-27T00:00:00.000Z",
       "% Detection Private":0.9856100926,
       "% Detection Public":1.5008544468,
       "Cases":121.0,
@@ -26862,7 +26862,7 @@
       "Tests XLS":13459.0
    },
    {
-      "index":"2020-12-28T00:00:00.000Z",
+      "Date":"2020-12-28T00:00:00.000Z",
       "% Detection Private":0.7088094894,
       "% Detection Public":0.5454372984,
       "Cases":144.0,
@@ -26936,7 +26936,7 @@
       "Tests XLS":21084.0
    },
    {
-      "index":"2020-12-29T00:00:00.000Z",
+      "Date":"2020-12-29T00:00:00.000Z",
       "% Detection Private":0.9605662285,
       "% Detection Public":2.479866431,
       "Cases":155.0,
@@ -27010,7 +27010,7 @@
       "Tests XLS":20364.0
    },
    {
-      "index":"2020-12-30T00:00:00.000Z",
+      "Date":"2020-12-30T00:00:00.000Z",
       "% Detection Private":0.8315750279,
       "% Detection Public":2.999572101,
       "Cases":250.0,
@@ -27084,7 +27084,7 @@
       "Tests XLS":23370.0
    },
    {
-      "index":"2020-12-31T00:00:00.000Z",
+      "Date":"2020-12-31T00:00:00.000Z",
       "% Detection Private":1.2689867333,
       "% Detection Public":2.8469491772,
       "Cases":194.0,
@@ -27158,7 +27158,7 @@
       "Tests XLS":13734.0
    },
    {
-      "index":"2021-01-01T00:00:00.000Z",
+      "Date":"2021-01-01T00:00:00.000Z",
       "% Detection Private":2.2656597068,
       "% Detection Public":1.8601734769,
       "Cases":279.0,
@@ -27232,7 +27232,7 @@
       "Tests XLS":9569.0
    },
    {
-      "index":"2021-01-02T00:00:00.000Z",
+      "Date":"2021-01-02T00:00:00.000Z",
       "% Detection Private":1.3886478042,
       "% Detection Public":1.3845744209,
       "Cases":216.0,
@@ -27306,7 +27306,7 @@
       "Tests XLS":11267.0
    },
    {
-      "index":"2021-01-03T00:00:00.000Z",
+      "Date":"2021-01-03T00:00:00.000Z",
       "% Detection Private":1.669968865,
       "% Detection Public":1.853156708,
       "Cases":315.0,
@@ -27380,7 +27380,7 @@
       "Tests XLS":14192.0
    },
    {
-      "index":"2021-01-04T00:00:00.000Z",
+      "Date":"2021-01-04T00:00:00.000Z",
       "% Detection Private":1.1165523996,
       "% Detection Public":1.01083651,
       "Cases":745.0,
@@ -27454,7 +27454,7 @@
       "Tests XLS":23347.0
    },
    {
-      "index":"2021-01-05T00:00:00.000Z",
+      "Date":"2021-01-05T00:00:00.000Z",
       "% Detection Private":0.6936199463,
       "% Detection Public":0.9132856006,
       "Cases":527.0,
@@ -27528,7 +27528,7 @@
       "Tests XLS":31425.0
    },
    {
-      "index":"2021-01-06T00:00:00.000Z",
+      "Date":"2021-01-06T00:00:00.000Z",
       "% Detection Private":0.4443315983,
       "% Detection Public":0.6299911269,
       "Cases":365.0,
@@ -27602,7 +27602,7 @@
       "Tests XLS":33810.0
    },
    {
-      "index":"2021-01-07T00:00:00.000Z",
+      "Date":"2021-01-07T00:00:00.000Z",
       "% Detection Private":0.3982987916,
       "% Detection Public":0.6556171686,
       "Cases":305.0,
@@ -27676,7 +27676,7 @@
       "Tests XLS":32641.0
    },
    {
-      "index":"2021-01-08T00:00:00.000Z",
+      "Date":"2021-01-08T00:00:00.000Z",
       "% Detection Private":0.4107387344,
       "% Detection Public":0.6656469522,
       "Cases":205.0,
@@ -27750,7 +27750,7 @@
       "Tests XLS":35304.0
    },
    {
-      "index":"2021-01-09T00:00:00.000Z",
+      "Date":"2021-01-09T00:00:00.000Z",
       "% Detection Private":1.6921478403,
       "% Detection Public":1.4257056885,
       "Cases":212.0,
@@ -27824,7 +27824,7 @@
       "Tests XLS":27916.0
    },
    {
-      "index":"2021-01-10T00:00:00.000Z",
+      "Date":"2021-01-10T00:00:00.000Z",
       "% Detection Private":2.6364909006,
       "% Detection Public":1.8284816871,
       "Cases":245.0,
@@ -27898,7 +27898,7 @@
       "Tests XLS":17829.0
    },
    {
-      "index":"2021-01-11T00:00:00.000Z",
+      "Date":"2021-01-11T00:00:00.000Z",
       "% Detection Private":0.2083457349,
       "% Detection Public":0.3989140673,
       "Cases":249.0,
@@ -27972,7 +27972,7 @@
       "Tests XLS":36098.0
    },
    {
-      "index":"2021-01-12T00:00:00.000Z",
+      "Date":"2021-01-12T00:00:00.000Z",
       "% Detection Private":0.2766768863,
       "% Detection Public":0.4721499932,
       "Cases":287.0,
@@ -28046,7 +28046,7 @@
       "Tests XLS":29228.0
    },
    {
-      "index":"2021-01-13T00:00:00.000Z",
+      "Date":"2021-01-13T00:00:00.000Z",
       "% Detection Private":0.3205961355,
       "% Detection Public":0.5045226855,
       "Cases":157.0,
@@ -28120,7 +28120,7 @@
       "Tests XLS":27749.0
    },
    {
-      "index":"2021-01-14T00:00:00.000Z",
+      "Date":"2021-01-14T00:00:00.000Z",
       "% Detection Private":0.1821335646,
       "% Detection Public":0.5155780484,
       "Cases":271.0,
@@ -28194,7 +28194,7 @@
       "Tests XLS":31615.0
    },
    {
-      "index":"2021-01-15T00:00:00.000Z",
+      "Date":"2021-01-15T00:00:00.000Z",
       "% Detection Private":0.4024352492,
       "% Detection Public":0.6174313491,
       "Cases":188.0,
@@ -28268,7 +28268,7 @@
       "Tests XLS":29315.0
    },
    {
-      "index":"2021-01-16T00:00:00.000Z",
+      "Date":"2021-01-16T00:00:00.000Z",
       "% Detection Private":0.2398441013,
       "% Detection Public":0.4155647903,
       "Cases":230.0,
@@ -28342,7 +28342,7 @@
       "Tests XLS":21176.0
    },
    {
-      "index":"2021-01-17T00:00:00.000Z",
+      "Date":"2021-01-17T00:00:00.000Z",
       "% Detection Private":0.4480810442,
       "% Detection Public":0.5687135555,
       "Cases":374.0,
@@ -28416,7 +28416,7 @@
       "Tests XLS":13891.0
    },
    {
-      "index":"2021-01-18T00:00:00.000Z",
+      "Date":"2021-01-18T00:00:00.000Z",
       "% Detection Private":0.2202643172,
       "% Detection Public":0.491462735,
       "Cases":369.0,
@@ -28490,7 +28490,7 @@
       "Tests XLS":19737.0
    },
    {
-      "index":"2021-01-19T00:00:00.000Z",
+      "Date":"2021-01-19T00:00:00.000Z",
       "% Detection Private":0.2543181096,
       "% Detection Public":0.6919564454,
       "Cases":171.0,
@@ -28564,7 +28564,7 @@
       "Tests XLS":28470.0
    },
    {
-      "index":"2021-01-20T00:00:00.000Z",
+      "Date":"2021-01-20T00:00:00.000Z",
       "% Detection Private":0.295202952,
       "% Detection Public":0.4809426476,
       "Cases":59.0,
@@ -28638,7 +28638,7 @@
       "Tests XLS":24951.0
    },
    {
-      "index":"2021-01-21T00:00:00.000Z",
+      "Date":"2021-01-21T00:00:00.000Z",
       "% Detection Private":0.3706372902,
       "% Detection Public":0.5493844488,
       "Cases":142.0,
@@ -28712,7 +28712,7 @@
       "Tests XLS":24937.0
    },
    {
-      "index":"2021-01-22T00:00:00.000Z",
+      "Date":"2021-01-22T00:00:00.000Z",
       "% Detection Private":0.3853776701,
       "% Detection Public":0.4091713359,
       "Cases":309.0,
@@ -28786,7 +28786,7 @@
       "Tests XLS":27128.0
    },
    {
-      "index":"2021-01-23T00:00:00.000Z",
+      "Date":"2021-01-23T00:00:00.000Z",
       "% Detection Private":1.0925819436,
       "% Detection Public":1.805074019,
       "Cases":198.0,
@@ -28860,7 +28860,7 @@
       "Tests XLS":18171.0
    },
    {
-      "index":"2021-01-24T00:00:00.000Z",
+      "Date":"2021-01-24T00:00:00.000Z",
       "% Detection Private":0.8879023307,
       "% Detection Public":0.8839127873,
       "Cases":198.0,
@@ -28934,7 +28934,7 @@
       "Tests XLS":10182.0
    },
    {
-      "index":"2021-01-25T00:00:00.000Z",
+      "Date":"2021-01-25T00:00:00.000Z",
       "% Detection Private":0.3675431156,
       "% Detection Public":0.5669453671,
       "Cases":187.0,
@@ -29008,7 +29008,7 @@
       "Tests XLS":17462.0
    },
    {
-      "index":"2021-01-26T00:00:00.000Z",
+      "Date":"2021-01-26T00:00:00.000Z",
       "% Detection Private":0.2989040186,
       "% Detection Public":0.4772378304,
       "Cases":959.0,
@@ -29082,7 +29082,7 @@
       "Tests XLS":24097.0
    },
    {
-      "index":"2021-01-27T00:00:00.000Z",
+      "Date":"2021-01-27T00:00:00.000Z",
       "% Detection Private":0.2276490066,
       "% Detection Public":1.173904422,
       "Cases":819.0,
@@ -29156,7 +29156,7 @@
       "Tests XLS":25215.0
    },
    {
-      "index":"2021-01-28T00:00:00.000Z",
+      "Date":"2021-01-28T00:00:00.000Z",
       "% Detection Private":0.3974868573,
       "% Detection Public":0.6699067385,
       "Cases":756.0,
@@ -29230,7 +29230,7 @@
       "Tests XLS":22839.0
    },
    {
-      "index":"2021-01-29T00:00:00.000Z",
+      "Date":"2021-01-29T00:00:00.000Z",
       "% Detection Private":0.3021562972,
       "% Detection Public":0.8651551313,
       "Cases":802.0,
@@ -29304,7 +29304,7 @@
       "Tests XLS":20112.0
    },
    {
-      "index":"2021-01-30T00:00:00.000Z",
+      "Date":"2021-01-30T00:00:00.000Z",
       "% Detection Private":0.2111932418,
       "% Detection Public":0.5777942128,
       "Cases":930.0,
@@ -29378,7 +29378,7 @@
       "Tests XLS":21634.0
    },
    {
-      "index":"2021-01-31T00:00:00.000Z",
+      "Date":"2021-01-31T00:00:00.000Z",
       "% Detection Private":0.3739094308,
       "% Detection Public":1.6895101099,
       "Cases":829.0,
@@ -29452,7 +29452,7 @@
       "Tests XLS":14738.0
    },
    {
-      "index":"2021-02-01T00:00:00.000Z",
+      "Date":"2021-02-01T00:00:00.000Z",
       "% Detection Private":0.4863024801,
       "% Detection Public":1.4228110599,
       "Cases":836.0,
@@ -29526,7 +29526,7 @@
       "Tests XLS":17360.0
    },
    {
-      "index":"2021-02-02T00:00:00.000Z",
+      "Date":"2021-02-02T00:00:00.000Z",
       "% Detection Private":0.4332912078,
       "% Detection Public":0.7523176236,
       "Cases":836.0,
@@ -29600,7 +29600,7 @@
       "Tests XLS":20603.0
    },
    {
-      "index":"2021-02-03T00:00:00.000Z",
+      "Date":"2021-02-03T00:00:00.000Z",
       "% Detection Private":0.5914467698,
       "% Detection Public":0.819749364,
       "Cases":795.0,
@@ -29674,7 +29674,7 @@
       "Tests XLS":21226.0
    },
    {
-      "index":"2021-02-04T00:00:00.000Z",
+      "Date":"2021-02-04T00:00:00.000Z",
       "% Detection Private":0.345373435,
       "% Detection Public":0.7572906867,
       "Cases":809.0,
@@ -29748,7 +29748,7 @@
       "Tests XLS":21260.0
    },
    {
-      "index":"2021-02-05T00:00:00.000Z",
+      "Date":"2021-02-05T00:00:00.000Z",
       "% Detection Private":0.5179615706,
       "% Detection Public":0.9985582314,
       "Cases":586.0,
@@ -29822,7 +29822,7 @@
       "Tests XLS":18727.0
    },
    {
-      "index":"2021-02-06T00:00:00.000Z",
+      "Date":"2021-02-06T00:00:00.000Z",
       "% Detection Private":0.3543586109,
       "% Detection Public":0.4603886398,
       "Cases":490.0,
@@ -29896,7 +29896,7 @@
       "Tests XLS":16725.0
    },
    {
-      "index":"2021-02-07T00:00:00.000Z",
+      "Date":"2021-02-07T00:00:00.000Z",
       "% Detection Private":0.1837270341,
       "% Detection Public":1.0792099369,
       "Cases":237.0,
@@ -29970,7 +29970,7 @@
       "Tests XLS":9822.0
    },
    {
-      "index":"2021-02-08T00:00:00.000Z",
+      "Date":"2021-02-08T00:00:00.000Z",
       "% Detection Private":0.343980344,
       "% Detection Public":1.2629336579,
       "Cases":186.0,
@@ -30044,7 +30044,7 @@
       "Tests XLS":13144.0
    },
    {
-      "index":"2021-02-09T00:00:00.000Z",
+      "Date":"2021-02-09T00:00:00.000Z",
       "% Detection Private":0.2486678508,
       "% Detection Public":0.5811841627,
       "Cases":189.0,
@@ -30118,7 +30118,7 @@
       "Tests XLS":16518.0
    },
    {
-      "index":"2021-02-10T00:00:00.000Z",
+      "Date":"2021-02-10T00:00:00.000Z",
       "% Detection Private":0.2167238577,
       "% Detection Public":1.0436270317,
       "Cases":157.0,
@@ -30192,7 +30192,7 @@
       "Tests XLS":17535.0
    },
    {
-      "index":"2021-02-11T00:00:00.000Z",
+      "Date":"2021-02-11T00:00:00.000Z",
       "% Detection Private":0.2690724913,
       "% Detection Public":0.6886574074,
       "Cases":201.0,
@@ -30266,7 +30266,7 @@
       "Tests XLS":17280.0
    },
    {
-      "index":"2021-02-12T00:00:00.000Z",
+      "Date":"2021-02-12T00:00:00.000Z",
       "% Detection Private":0.2325040688,
       "% Detection Public":1.4443374565,
       "Cases":175.0,
@@ -30340,7 +30340,7 @@
       "Tests XLS":13501.0
    },
    {
-      "index":"2021-02-13T00:00:00.000Z",
+      "Date":"2021-02-13T00:00:00.000Z",
       "% Detection Private":0.3867403315,
       "% Detection Public":4.2745581587,
       "Cases":126.0,
@@ -30414,7 +30414,7 @@
       "Tests XLS":7299.0
    },
    {
-      "index":"2021-02-14T00:00:00.000Z",
+      "Date":"2021-02-14T00:00:00.000Z",
       "% Detection Private":0.5057316251,
       "% Detection Public":4.5159508355,
       "Cases":166.0,
@@ -30488,7 +30488,7 @@
       "Tests XLS":7241.0
    },
    {
-      "index":"2021-02-15T00:00:00.000Z",
+      "Date":"2021-02-15T00:00:00.000Z",
       "% Detection Private":0.7723761926,
       "% Detection Public":1.4117832637,
       "Cases":143.0,
@@ -30562,7 +30562,7 @@
       "Tests XLS":12679.0
    },
    {
-      "index":"2021-02-16T00:00:00.000Z",
+      "Date":"2021-02-16T00:00:00.000Z",
       "% Detection Private":0.4523181304,
       "% Detection Public":1.1878337033,
       "Cases":72.0,
@@ -30636,7 +30636,7 @@
       "Tests XLS":16669.0
    },
    {
-      "index":"2021-02-17T00:00:00.000Z",
+      "Date":"2021-02-17T00:00:00.000Z",
       "% Detection Private":0.3028336578,
       "% Detection Public":0.9681544176,
       "Cases":175.0,
@@ -30710,7 +30710,7 @@
       "Tests XLS":16423.0
    },
    {
-      "index":"2021-02-18T00:00:00.000Z",
+      "Date":"2021-02-18T00:00:00.000Z",
       "% Detection Private":0.2922468626,
       "% Detection Public":0.6249634951,
       "Cases":150.0,
@@ -30784,7 +30784,7 @@
       "Tests XLS":17121.0
    },
    {
-      "index":"2021-02-19T00:00:00.000Z",
+      "Date":"2021-02-19T00:00:00.000Z",
       "% Detection Private":0.2597852442,
       "% Detection Public":0.523255814,
       "Cases":130.0,
@@ -30858,7 +30858,7 @@
       "Tests XLS":18920.0
    },
    {
-      "index":"2021-02-20T00:00:00.000Z",
+      "Date":"2021-02-20T00:00:00.000Z",
       "% Detection Private":0.0548696845,
       "% Detection Public":0.8270896176,
       "Cases":82.0,
@@ -30932,7 +30932,7 @@
       "Tests XLS":10277.0
    },
    {
-      "index":"2021-02-21T00:00:00.000Z",
+      "Date":"2021-02-21T00:00:00.000Z",
       "% Detection Private":0.1725923369,
       "% Detection Public":0.4445654146,
       "Cases":92.0,
@@ -31006,7 +31006,7 @@
       "Tests XLS":11022.0
    },
    {
-      "index":"2021-02-22T00:00:00.000Z",
+      "Date":"2021-02-22T00:00:00.000Z",
       "% Detection Private":0.1350829795,
       "% Detection Public":0.4845789864,
       "Cases":89.0,
@@ -31080,7 +31080,7 @@
       "Tests XLS":17541.0
    },
    {
-      "index":"2021-02-23T00:00:00.000Z",
+      "Date":"2021-02-23T00:00:00.000Z",
       "% Detection Private":0.1808615587,
       "% Detection Public":0.8968827265,
       "Cases":95.0,
@@ -31154,7 +31154,7 @@
       "Tests XLS":20627.0
    },
    {
-      "index":"2021-02-24T00:00:00.000Z",
+      "Date":"2021-02-24T00:00:00.000Z",
       "% Detection Private":0.159411404,
       "% Detection Public":0.5016932146,
       "Cases":93.0,
@@ -31228,7 +31228,7 @@
       "Tests XLS":23919.0
    },
    {
-      "index":"2021-02-25T00:00:00.000Z",
+      "Date":"2021-02-25T00:00:00.000Z",
       "% Detection Private":0.1175548589,
       "% Detection Public":0.4607817758,
       "Cases":72.0,
@@ -31302,7 +31302,7 @@
       "Tests XLS":19315.0
    },
    {
-      "index":"2021-02-26T00:00:00.000Z",
+      "Date":"2021-02-26T00:00:00.000Z",
       "% Detection Private":0.0178571429,
       "% Detection Public":0.4901612559,
       "Cases":45.0,
@@ -31376,7 +31376,7 @@
       "Tests XLS":14077.0
    },
    {
-      "index":"2021-02-27T00:00:00.000Z",
+      "Date":"2021-02-27T00:00:00.000Z",
       "% Detection Private":0.7302405498,
       "% Detection Public":0.9199534736,
       "Cases":72.0,
@@ -31450,7 +31450,7 @@
       "Tests XLS":9457.0
    },
    {
-      "index":"2021-02-28T00:00:00.000Z",
+      "Date":"2021-02-28T00:00:00.000Z",
       "% Detection Private":0.1456452083,
       "% Detection Public":0.8938917398,
       "Cases":70.0,
@@ -31524,7 +31524,7 @@
       "Tests XLS":6041.0
    },
    {
-      "index":"2021-03-01T00:00:00.000Z",
+      "Date":"2021-03-01T00:00:00.000Z",
       "% Detection Private":0.0982511299,
       "% Detection Public":0.6234126068,
       "Cases":80.0,
@@ -31598,7 +31598,7 @@
       "Tests XLS":12993.0
    },
    {
-      "index":"2021-03-02T00:00:00.000Z",
+      "Date":"2021-03-02T00:00:00.000Z",
       "% Detection Private":0.0994365264,
       "% Detection Public":0.5135000828,
       "Cases":42.0,
@@ -31672,7 +31672,7 @@
       "Tests XLS":18111.0
    },
    {
-      "index":"2021-03-03T00:00:00.000Z",
+      "Date":"2021-03-03T00:00:00.000Z",
       "% Detection Private":0.2131438721,
       "% Detection Public":0.535529195,
       "Cases":35.0,
@@ -31746,7 +31746,7 @@
       "Tests XLS":17366.0
    },
    {
-      "index":"2021-03-04T00:00:00.000Z",
+      "Date":"2021-03-04T00:00:00.000Z",
       "% Detection Private":0.1734468622,
       "% Detection Public":0.3283807063,
       "Cases":54.0,
@@ -31820,7 +31820,7 @@
       "Tests XLS":18576.0
    },
    {
-      "index":"2021-03-05T00:00:00.000Z",
+      "Date":"2021-03-05T00:00:00.000Z",
       "% Detection Private":0.0668002672,
       "% Detection Public":0.4631685807,
       "Cases":79.0,
@@ -31894,7 +31894,7 @@
       "Tests XLS":15761.0
    },
    {
-      "index":"2021-03-06T00:00:00.000Z",
+      "Date":"2021-03-06T00:00:00.000Z",
       "% Detection Private":0.068212824,
       "% Detection Public":0.4971526711,
       "Cases":64.0,
@@ -31968,7 +31968,7 @@
       "Tests XLS":11063.0
    },
    {
-      "index":"2021-03-07T00:00:00.000Z",
+      "Date":"2021-03-07T00:00:00.000Z",
       "% Detection Private":0.2283578991,
       "% Detection Public":0.8844196753,
       "Cases":65.0,
@@ -32042,7 +32042,7 @@
       "Tests XLS":8254.0
    },
    {
-      "index":"2021-03-08T00:00:00.000Z",
+      "Date":"2021-03-08T00:00:00.000Z",
       "% Detection Private":0.0717746277,
       "% Detection Public":0.811570912,
       "Cases":71.0,
@@ -32116,7 +32116,7 @@
       "Tests XLS":12445.0
    },
    {
-      "index":"2021-03-09T00:00:00.000Z",
+      "Date":"2021-03-09T00:00:00.000Z",
       "% Detection Private":0.2519798416,
       "% Detection Public":0.4120962366,
       "Cases":60.0,
@@ -32190,7 +32190,7 @@
       "Tests XLS":16501.0
    },
    {
-      "index":"2021-03-10T00:00:00.000Z",
+      "Date":"2021-03-10T00:00:00.000Z",
       "% Detection Private":0.2765826675,
       "% Detection Public":0.5695219467,
       "Cases":39.0,
@@ -32264,7 +32264,7 @@
       "Tests XLS":17383.0
    },
    {
-      "index":"2021-03-11T00:00:00.000Z",
+      "Date":"2021-03-11T00:00:00.000Z",
       "% Detection Private":0.2692429522,
       "% Detection Public":0.6829456865,
       "Cases":58.0,
@@ -32338,7 +32338,7 @@
       "Tests XLS":15521.0
    },
    {
-      "index":"2021-03-12T00:00:00.000Z",
+      "Date":"2021-03-12T00:00:00.000Z",
       "% Detection Private":0.1573701696,
       "% Detection Public":0.737835682,
       "Cases":81.0,
@@ -32412,7 +32412,7 @@
       "Tests XLS":15044.0
    },
    {
-      "index":"2021-03-13T00:00:00.000Z",
+      "Date":"2021-03-13T00:00:00.000Z",
       "% Detection Private":0.0621632822,
       "% Detection Public":0.6281518181,
       "Cases":78.0,
@@ -32486,7 +32486,7 @@
       "Tests XLS":11303.0
    },
    {
-      "index":"2021-03-14T00:00:00.000Z",
+      "Date":"2021-03-14T00:00:00.000Z",
       "% Detection Private":0.5054151625,
       "% Detection Public":1.1079679397,
       "Cases":170.0,
@@ -32560,7 +32560,7 @@
       "Tests XLS":8484.0
    },
    {
-      "index":"2021-03-15T00:00:00.000Z",
+      "Date":"2021-03-15T00:00:00.000Z",
       "% Detection Private":0.4464871963,
       "% Detection Public":1.398069611,
       "Cases":78.0,
@@ -32634,7 +32634,7 @@
       "Tests XLS":17095.0
    },
    {
-      "index":"2021-03-16T00:00:00.000Z",
+      "Date":"2021-03-16T00:00:00.000Z",
       "% Detection Private":0.6142322097,
       "% Detection Public":0.918524403,
       "Cases":149.0,
@@ -32708,7 +32708,7 @@
       "Tests XLS":20141.0
    },
    {
-      "index":"2021-03-17T00:00:00.000Z",
+      "Date":"2021-03-17T00:00:00.000Z",
       "% Detection Private":0.3515453347,
       "% Detection Public":0.4432340062,
       "Cases":248.0,
@@ -32782,7 +32782,7 @@
       "Tests XLS":18726.0
    },
    {
-      "index":"2021-03-18T00:00:00.000Z",
+      "Date":"2021-03-18T00:00:00.000Z",
       "% Detection Private":0.2855288774,
       "% Detection Public":0.5432299335,
       "Cases":92.0,
@@ -32856,7 +32856,7 @@
       "Tests XLS":19697.0
    },
    {
-      "index":"2021-03-19T00:00:00.000Z",
+      "Date":"2021-03-19T00:00:00.000Z",
       "% Detection Private":0.2358490566,
       "% Detection Public":0.6005350221,
       "Cases":100.0,
@@ -32930,7 +32930,7 @@
       "Tests XLS":18317.0
    },
    {
-      "index":"2021-03-20T00:00:00.000Z",
+      "Date":"2021-03-20T00:00:00.000Z",
       "% Detection Private":0.122324159,
       "% Detection Public":0.7097889149,
       "Cases":119.0,
@@ -33004,7 +33004,7 @@
       "Tests XLS":16202.0
    },
    {
-      "index":"2021-03-21T00:00:00.000Z",
+      "Date":"2021-03-21T00:00:00.000Z",
       "% Detection Private":0.2121756161,
       "% Detection Public":3.0329440474,
       "Cases":90.0,
@@ -33078,7 +33078,7 @@
       "Tests XLS":11474.0
    },
    {
-      "index":"2021-03-22T00:00:00.000Z",
+      "Date":"2021-03-22T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":73.0,
@@ -33152,7 +33152,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-23T00:00:00.000Z",
+      "Date":"2021-03-23T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":401.0,
@@ -33226,7 +33226,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-24T00:00:00.000Z",
+      "Date":"2021-03-24T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":69.0,
@@ -33300,7 +33300,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-25T00:00:00.000Z",
+      "Date":"2021-03-25T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":97.0,
@@ -33374,7 +33374,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-26T00:00:00.000Z",
+      "Date":"2021-03-26T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":134.0,
@@ -33448,7 +33448,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-27T00:00:00.000Z",
+      "Date":"2021-03-27T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":80.0,
@@ -33522,7 +33522,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-28T00:00:00.000Z",
+      "Date":"2021-03-28T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":77.0,
@@ -33596,7 +33596,7 @@
       "Tests XLS":null
    },
    {
-      "index":"2021-03-29T00:00:00.000Z",
+      "Date":"2021-03-29T00:00:00.000Z",
       "% Detection Private":null,
       "% Detection Public":null,
       "Cases":39.0,

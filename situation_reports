@@ -1,6 +1,6 @@
 [
    {
-      "index":"2020-01-31T00:00:00.000Z",
+      "Date":"2020-01-31T00:00:00.000Z",
       "Cases":null,
       "Cases Cum":19.0,
       "Cases Imported":null,
@@ -25,7 +25,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-01T00:00:00.000Z",
+      "Date":"2020-02-01T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":19.0,
       "Cases Imported":null,
@@ -50,7 +50,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-02T00:00:00.000Z",
+      "Date":"2020-02-02T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":19.0,
       "Cases Imported":null,
@@ -75,7 +75,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-03T00:00:00.000Z",
+      "Date":"2020-02-03T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":19.0,
       "Cases Imported":null,
@@ -100,7 +100,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-04T00:00:00.000Z",
+      "Date":"2020-02-04T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":25.0,
       "Cases Imported":null,
@@ -125,7 +125,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-05T00:00:00.000Z",
+      "Date":"2020-02-05T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":25.0,
       "Cases Imported":null,
@@ -150,7 +150,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-06T00:00:00.000Z",
+      "Date":"2020-02-06T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":25.0,
       "Cases Imported":null,
@@ -175,7 +175,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-07T00:00:00.000Z",
+      "Date":"2020-02-07T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":25.0,
       "Cases Imported":null,
@@ -200,7 +200,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-08T00:00:00.000Z",
+      "Date":"2020-02-08T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":32.0,
       "Cases Imported":null,
@@ -225,7 +225,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-09T00:00:00.000Z",
+      "Date":"2020-02-09T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":32.0,
       "Cases Imported":null,
@@ -250,7 +250,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-10T00:00:00.000Z",
+      "Date":"2020-02-10T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":32.0,
       "Cases Imported":null,
@@ -275,7 +275,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-11T00:00:00.000Z",
+      "Date":"2020-02-11T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":33.0,
       "Cases Imported":null,
@@ -300,7 +300,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-12T00:00:00.000Z",
+      "Date":"2020-02-12T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":33.0,
       "Cases Imported":null,
@@ -325,7 +325,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-13T00:00:00.000Z",
+      "Date":"2020-02-13T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":33.0,
       "Cases Imported":null,
@@ -350,7 +350,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-14T00:00:00.000Z",
+      "Date":"2020-02-14T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":33.0,
       "Cases Imported":null,
@@ -375,7 +375,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-15T00:00:00.000Z",
+      "Date":"2020-02-15T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":34.0,
       "Cases Imported":null,
@@ -400,7 +400,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-16T00:00:00.000Z",
+      "Date":"2020-02-16T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":34.0,
       "Cases Imported":null,
@@ -425,7 +425,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-17T00:00:00.000Z",
+      "Date":"2020-02-17T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -450,7 +450,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-18T00:00:00.000Z",
+      "Date":"2020-02-18T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -475,7 +475,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-19T00:00:00.000Z",
+      "Date":"2020-02-19T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -500,7 +500,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-20T00:00:00.000Z",
+      "Date":"2020-02-20T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -525,7 +525,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-21T00:00:00.000Z",
+      "Date":"2020-02-21T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -550,7 +550,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-22T00:00:00.000Z",
+      "Date":"2020-02-22T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -575,7 +575,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-23T00:00:00.000Z",
+      "Date":"2020-02-23T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -600,7 +600,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-24T00:00:00.000Z",
+      "Date":"2020-02-24T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":35.0,
       "Cases Imported":null,
@@ -625,7 +625,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-25T00:00:00.000Z",
+      "Date":"2020-02-25T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":37.0,
       "Cases Imported":null,
@@ -650,7 +650,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-26T00:00:00.000Z",
+      "Date":"2020-02-26T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":40.0,
       "Cases Imported":null,
@@ -675,7 +675,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-27T00:00:00.000Z",
+      "Date":"2020-02-27T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":40.0,
       "Cases Imported":null,
@@ -700,7 +700,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-28T00:00:00.000Z",
+      "Date":"2020-02-28T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":41.0,
       "Cases Imported":null,
@@ -725,7 +725,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-02-29T00:00:00.000Z",
+      "Date":"2020-02-29T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":42.0,
       "Cases Imported":null,
@@ -750,7 +750,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-01T00:00:00.000Z",
+      "Date":"2020-03-01T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":42.0,
       "Cases Imported":null,
@@ -775,7 +775,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-02T00:00:00.000Z",
+      "Date":"2020-03-02T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":43.0,
       "Cases Imported":null,
@@ -800,7 +800,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-03T00:00:00.000Z",
+      "Date":"2020-03-03T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":43.0,
       "Cases Imported":null,
@@ -825,7 +825,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-04T00:00:00.000Z",
+      "Date":"2020-03-04T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":43.0,
       "Cases Imported":null,
@@ -850,7 +850,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-05T00:00:00.000Z",
+      "Date":"2020-03-05T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":47.0,
       "Cases Imported":null,
@@ -875,7 +875,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-06T00:00:00.000Z",
+      "Date":"2020-03-06T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":48.0,
       "Cases Imported":null,
@@ -900,7 +900,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-07T00:00:00.000Z",
+      "Date":"2020-03-07T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":50.0,
       "Cases Imported":null,
@@ -925,7 +925,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-08T00:00:00.000Z",
+      "Date":"2020-03-08T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":50.0,
       "Cases Imported":null,
@@ -950,7 +950,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-09T00:00:00.000Z",
+      "Date":"2020-03-09T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":50.0,
       "Cases Imported":null,
@@ -975,7 +975,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-10T00:00:00.000Z",
+      "Date":"2020-03-10T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":53.0,
       "Cases Imported":null,
@@ -1000,7 +1000,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-11T00:00:00.000Z",
+      "Date":"2020-03-11T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":59.0,
       "Cases Imported":null,
@@ -1025,7 +1025,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-12T00:00:00.000Z",
+      "Date":"2020-03-12T00:00:00.000Z",
       "Cases":11.0,
       "Cases Cum":70.0,
       "Cases Imported":null,
@@ -1050,7 +1050,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-13T00:00:00.000Z",
+      "Date":"2020-03-13T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":75.0,
       "Cases Imported":null,
@@ -1075,7 +1075,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-14T00:00:00.000Z",
+      "Date":"2020-03-14T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":75.0,
       "Cases Imported":null,
@@ -1100,7 +1100,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-15T00:00:00.000Z",
+      "Date":"2020-03-15T00:00:00.000Z",
       "Cases":39.0,
       "Cases Cum":114.0,
       "Cases Imported":null,
@@ -1125,7 +1125,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-16T00:00:00.000Z",
+      "Date":"2020-03-16T00:00:00.000Z",
       "Cases":33.0,
       "Cases Cum":147.0,
       "Cases Imported":null,
@@ -1150,7 +1150,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-17T00:00:00.000Z",
+      "Date":"2020-03-17T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":147.0,
       "Cases Imported":null,
@@ -1175,7 +1175,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-18T00:00:00.000Z",
+      "Date":"2020-03-18T00:00:00.000Z",
       "Cases":65.0,
       "Cases Cum":212.0,
       "Cases Imported":null,
@@ -1200,7 +1200,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-19T00:00:00.000Z",
+      "Date":"2020-03-19T00:00:00.000Z",
       "Cases":60.0,
       "Cases Cum":272.0,
       "Cases Imported":null,
@@ -1225,7 +1225,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-20T00:00:00.000Z",
+      "Date":"2020-03-20T00:00:00.000Z",
       "Cases":50.0,
       "Cases Cum":322.0,
       "Cases Imported":null,
@@ -1250,7 +1250,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-21T00:00:00.000Z",
+      "Date":"2020-03-21T00:00:00.000Z",
       "Cases":89.0,
       "Cases Cum":411.0,
       "Cases Imported":null,
@@ -1275,7 +1275,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-22T00:00:00.000Z",
+      "Date":"2020-03-22T00:00:00.000Z",
       "Cases":188.0,
       "Cases Cum":599.0,
       "Cases Imported":null,
@@ -1300,7 +1300,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-23T00:00:00.000Z",
+      "Date":"2020-03-23T00:00:00.000Z",
       "Cases":122.0,
       "Cases Cum":721.0,
       "Cases Imported":null,
@@ -1325,7 +1325,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-24T00:00:00.000Z",
+      "Date":"2020-03-24T00:00:00.000Z",
       "Cases":106.0,
       "Cases Cum":827.0,
       "Cases Imported":null,
@@ -1350,7 +1350,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-25T00:00:00.000Z",
+      "Date":"2020-03-25T00:00:00.000Z",
       "Cases":107.0,
       "Cases Cum":934.0,
       "Cases Imported":null,
@@ -1375,7 +1375,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-26T00:00:00.000Z",
+      "Date":"2020-03-26T00:00:00.000Z",
       "Cases":111.0,
       "Cases Cum":1045.0,
       "Cases Imported":null,
@@ -1400,7 +1400,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-27T00:00:00.000Z",
+      "Date":"2020-03-27T00:00:00.000Z",
       "Cases":91.0,
       "Cases Cum":1136.0,
       "Cases Imported":null,
@@ -1425,7 +1425,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-28T00:00:00.000Z",
+      "Date":"2020-03-28T00:00:00.000Z",
       "Cases":110.0,
       "Cases Cum":1246.0,
       "Cases Imported":null,
@@ -1450,7 +1450,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-29T00:00:00.000Z",
+      "Date":"2020-03-29T00:00:00.000Z",
       "Cases":142.0,
       "Cases Cum":1388.0,
       "Cases Imported":null,
@@ -1475,7 +1475,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-30T00:00:00.000Z",
+      "Date":"2020-03-30T00:00:00.000Z",
       "Cases":136.0,
       "Cases Cum":1524.0,
       "Cases Imported":null,
@@ -1500,7 +1500,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-03-31T00:00:00.000Z",
+      "Date":"2020-03-31T00:00:00.000Z",
       "Cases":127.0,
       "Cases Cum":1651.0,
       "Cases Imported":null,
@@ -1525,7 +1525,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-01T00:00:00.000Z",
+      "Date":"2020-04-01T00:00:00.000Z",
       "Cases":120.0,
       "Cases Cum":1771.0,
       "Cases Imported":null,
@@ -1550,7 +1550,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-02T00:00:00.000Z",
+      "Date":"2020-04-02T00:00:00.000Z",
       "Cases":104.0,
       "Cases Cum":1875.0,
       "Cases Imported":null,
@@ -1575,7 +1575,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-03T00:00:00.000Z",
+      "Date":"2020-04-03T00:00:00.000Z",
       "Cases":103.0,
       "Cases Cum":1978.0,
       "Cases Imported":null,
@@ -1600,7 +1600,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-04T00:00:00.000Z",
+      "Date":"2020-04-04T00:00:00.000Z",
       "Cases":89.0,
       "Cases Cum":2067.0,
       "Cases Imported":null,
@@ -1625,7 +1625,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-05T00:00:00.000Z",
+      "Date":"2020-04-05T00:00:00.000Z",
       "Cases":102.0,
       "Cases Cum":2169.0,
       "Cases Imported":null,
@@ -1650,7 +1650,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-06T00:00:00.000Z",
+      "Date":"2020-04-06T00:00:00.000Z",
       "Cases":51.0,
       "Cases Cum":2220.0,
       "Cases Imported":null,
@@ -1675,7 +1675,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-07T00:00:00.000Z",
+      "Date":"2020-04-07T00:00:00.000Z",
       "Cases":38.0,
       "Cases Cum":2258.0,
       "Cases Imported":null,
@@ -1700,7 +1700,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-08T00:00:00.000Z",
+      "Date":"2020-04-08T00:00:00.000Z",
       "Cases":111.0,
       "Cases Cum":2369.0,
       "Cases Imported":null,
@@ -1725,7 +1725,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-09T00:00:00.000Z",
+      "Date":"2020-04-09T00:00:00.000Z",
       "Cases":54.0,
       "Cases Cum":2423.0,
       "Cases Imported":null,
@@ -1750,7 +1750,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-10T00:00:00.000Z",
+      "Date":"2020-04-10T00:00:00.000Z",
       "Cases":50.0,
       "Cases Cum":2473.0,
       "Cases Imported":3.0,
@@ -1775,7 +1775,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-11T00:00:00.000Z",
+      "Date":"2020-04-11T00:00:00.000Z",
       "Cases":45.0,
       "Cases Cum":2518.0,
       "Cases Imported":12.0,
@@ -1800,7 +1800,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-12T00:00:00.000Z",
+      "Date":"2020-04-12T00:00:00.000Z",
       "Cases":33.0,
       "Cases Cum":2551.0,
       "Cases Imported":1.0,
@@ -1825,7 +1825,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-13T00:00:00.000Z",
+      "Date":"2020-04-13T00:00:00.000Z",
       "Cases":28.0,
       "Cases Cum":2579.0,
       "Cases Imported":4.0,
@@ -1850,7 +1850,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-14T00:00:00.000Z",
+      "Date":"2020-04-14T00:00:00.000Z",
       "Cases":34.0,
       "Cases Cum":2613.0,
       "Cases Imported":1.0,
@@ -1875,7 +1875,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-15T00:00:00.000Z",
+      "Date":"2020-04-15T00:00:00.000Z",
       "Cases":30.0,
       "Cases Cum":2643.0,
       "Cases Imported":1.0,
@@ -1900,7 +1900,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-16T00:00:00.000Z",
+      "Date":"2020-04-16T00:00:00.000Z",
       "Cases":29.0,
       "Cases Cum":2672.0,
       "Cases Imported":0.0,
@@ -1925,7 +1925,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-17T00:00:00.000Z",
+      "Date":"2020-04-17T00:00:00.000Z",
       "Cases":28.0,
       "Cases Cum":2700.0,
       "Cases Imported":0.0,
@@ -1950,7 +1950,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-18T00:00:00.000Z",
+      "Date":"2020-04-18T00:00:00.000Z",
       "Cases":33.0,
       "Cases Cum":2733.0,
       "Cases Imported":2.0,
@@ -1975,7 +1975,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-19T00:00:00.000Z",
+      "Date":"2020-04-19T00:00:00.000Z",
       "Cases":32.0,
       "Cases Cum":2765.0,
       "Cases Imported":4.0,
@@ -2000,7 +2000,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-20T00:00:00.000Z",
+      "Date":"2020-04-20T00:00:00.000Z",
       "Cases":27.0,
       "Cases Cum":2792.0,
       "Cases Imported":3.0,
@@ -2025,7 +2025,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-21T00:00:00.000Z",
+      "Date":"2020-04-21T00:00:00.000Z",
       "Cases":19.0,
       "Cases Cum":2811.0,
       "Cases Imported":1.0,
@@ -2050,7 +2050,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-22T00:00:00.000Z",
+      "Date":"2020-04-22T00:00:00.000Z",
       "Cases":15.0,
       "Cases Cum":2826.0,
       "Cases Imported":0.0,
@@ -2075,7 +2075,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-23T00:00:00.000Z",
+      "Date":"2020-04-23T00:00:00.000Z",
       "Cases":13.0,
       "Cases Cum":2839.0,
       "Cases Imported":0.0,
@@ -2100,7 +2100,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-24T00:00:00.000Z",
+      "Date":"2020-04-24T00:00:00.000Z",
       "Cases":15.0,
       "Cases Cum":2854.0,
       "Cases Imported":0.0,
@@ -2125,7 +2125,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-25T00:00:00.000Z",
+      "Date":"2020-04-25T00:00:00.000Z",
       "Cases":53.0,
       "Cases Cum":2907.0,
       "Cases Imported":0.0,
@@ -2150,7 +2150,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-26T00:00:00.000Z",
+      "Date":"2020-04-26T00:00:00.000Z",
       "Cases":15.0,
       "Cases Cum":2922.0,
       "Cases Imported":5.0,
@@ -2175,7 +2175,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-27T00:00:00.000Z",
+      "Date":"2020-04-27T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":2931.0,
       "Cases Imported":7.0,
@@ -2200,7 +2200,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-28T00:00:00.000Z",
+      "Date":"2020-04-28T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":2938.0,
       "Cases Imported":0.0,
@@ -2225,7 +2225,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-29T00:00:00.000Z",
+      "Date":"2020-04-29T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":2947.0,
       "Cases Imported":0.0,
@@ -2250,7 +2250,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-04-30T00:00:00.000Z",
+      "Date":"2020-04-30T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":2954.0,
       "Cases Imported":6.0,
@@ -2275,7 +2275,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-01T00:00:00.000Z",
+      "Date":"2020-05-01T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":2960.0,
       "Cases Imported":0.0,
@@ -2300,7 +2300,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-02T00:00:00.000Z",
+      "Date":"2020-05-02T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":2966.0,
       "Cases Imported":2.0,
@@ -2325,7 +2325,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-03T00:00:00.000Z",
+      "Date":"2020-05-03T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":2969.0,
       "Cases Imported":1.0,
@@ -2350,7 +2350,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-04T00:00:00.000Z",
+      "Date":"2020-05-04T00:00:00.000Z",
       "Cases":18.0,
       "Cases Cum":2987.0,
       "Cases Imported":18.0,
@@ -2375,7 +2375,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-05T00:00:00.000Z",
+      "Date":"2020-05-05T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":2988.0,
       "Cases Imported":0.0,
@@ -2400,7 +2400,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-06T00:00:00.000Z",
+      "Date":"2020-05-06T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":2989.0,
       "Cases Imported":1.0,
@@ -2425,7 +2425,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-07T00:00:00.000Z",
+      "Date":"2020-05-07T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":2992.0,
       "Cases Imported":2.0,
@@ -2450,7 +2450,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-08T00:00:00.000Z",
+      "Date":"2020-05-08T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3000.0,
       "Cases Imported":5.0,
@@ -2475,7 +2475,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-09T00:00:00.000Z",
+      "Date":"2020-05-09T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3004.0,
       "Cases Imported":0.0,
@@ -2500,7 +2500,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-10T00:00:00.000Z",
+      "Date":"2020-05-10T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3009.0,
       "Cases Imported":3.0,
@@ -2525,7 +2525,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-11T00:00:00.000Z",
+      "Date":"2020-05-11T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3015.0,
       "Cases Imported":0.0,
@@ -2550,7 +2550,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-12T00:00:00.000Z",
+      "Date":"2020-05-12T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3017.0,
       "Cases Imported":0.0,
@@ -2575,7 +2575,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-13T00:00:00.000Z",
+      "Date":"2020-05-13T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3017.0,
       "Cases Imported":0.0,
@@ -2600,7 +2600,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-14T00:00:00.000Z",
+      "Date":"2020-05-14T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3018.0,
       "Cases Imported":0.0,
@@ -2625,7 +2625,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-15T00:00:00.000Z",
+      "Date":"2020-05-15T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3025.0,
       "Cases Imported":7.0,
@@ -2650,7 +2650,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-16T00:00:00.000Z",
+      "Date":"2020-05-16T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3025.0,
       "Cases Imported":0.0,
@@ -2675,7 +2675,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-17T00:00:00.000Z",
+      "Date":"2020-05-17T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3028.0,
       "Cases Imported":3.0,
@@ -2700,7 +2700,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-18T00:00:00.000Z",
+      "Date":"2020-05-18T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3031.0,
       "Cases Imported":0.0,
@@ -2725,7 +2725,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-19T00:00:00.000Z",
+      "Date":"2020-05-19T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3033.0,
       "Cases Imported":0.0,
@@ -2750,7 +2750,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-20T00:00:00.000Z",
+      "Date":"2020-05-20T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3034.0,
       "Cases Imported":1.0,
@@ -2775,7 +2775,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-21T00:00:00.000Z",
+      "Date":"2020-05-21T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3037.0,
       "Cases Imported":42.0,
@@ -2800,7 +2800,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-22T00:00:00.000Z",
+      "Date":"2020-05-22T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3037.0,
       "Cases Imported":0.0,
@@ -2825,7 +2825,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-23T00:00:00.000Z",
+      "Date":"2020-05-23T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3040.0,
       "Cases Imported":2.0,
@@ -2850,7 +2850,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-24T00:00:00.000Z",
+      "Date":"2020-05-24T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3040.0,
       "Cases Imported":0.0,
@@ -2875,7 +2875,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-25T00:00:00.000Z",
+      "Date":"2020-05-25T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3042.0,
       "Cases Imported":1.0,
@@ -2900,7 +2900,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-26T00:00:00.000Z",
+      "Date":"2020-05-26T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3045.0,
       "Cases Imported":3.0,
@@ -2925,7 +2925,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-27T00:00:00.000Z",
+      "Date":"2020-05-27T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":3054.0,
       "Cases Imported":9.0,
@@ -2950,7 +2950,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-28T00:00:00.000Z",
+      "Date":"2020-05-28T00:00:00.000Z",
       "Cases":11.0,
       "Cases Cum":3065.0,
       "Cases Imported":11.0,
@@ -2975,7 +2975,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-29T00:00:00.000Z",
+      "Date":"2020-05-29T00:00:00.000Z",
       "Cases":11.0,
       "Cases Cum":3076.0,
       "Cases Imported":11.0,
@@ -3000,7 +3000,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-30T00:00:00.000Z",
+      "Date":"2020-05-30T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3077.0,
       "Cases Imported":1.0,
@@ -3025,7 +3025,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-05-31T00:00:00.000Z",
+      "Date":"2020-05-31T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3081.0,
       "Cases Imported":4.0,
@@ -3050,7 +3050,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-01T00:00:00.000Z",
+      "Date":"2020-06-01T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3082.0,
       "Cases Imported":1.0,
@@ -3075,7 +3075,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-02T00:00:00.000Z",
+      "Date":"2020-06-02T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3083.0,
       "Cases Imported":1.0,
@@ -3100,7 +3100,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-03T00:00:00.000Z",
+      "Date":"2020-06-03T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3084.0,
       "Cases Imported":1.0,
@@ -3125,7 +3125,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-04T00:00:00.000Z",
+      "Date":"2020-06-04T00:00:00.000Z",
       "Cases":17.0,
       "Cases Cum":3101.0,
       "Cases Imported":17.0,
@@ -3150,7 +3150,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-05T00:00:00.000Z",
+      "Date":"2020-06-05T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3102.0,
       "Cases Imported":1.0,
@@ -3175,7 +3175,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-06T00:00:00.000Z",
+      "Date":"2020-06-06T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3104.0,
       "Cases Imported":2.0,
@@ -3200,7 +3200,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-07T00:00:00.000Z",
+      "Date":"2020-06-07T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3112.0,
       "Cases Imported":8.0,
@@ -3225,7 +3225,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-08T00:00:00.000Z",
+      "Date":"2020-06-08T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3119.0,
       "Cases Imported":7.0,
@@ -3250,7 +3250,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-09T00:00:00.000Z",
+      "Date":"2020-06-09T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3121.0,
       "Cases Imported":2.0,
@@ -3275,7 +3275,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-10T00:00:00.000Z",
+      "Date":"2020-06-10T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3125.0,
       "Cases Imported":4.0,
@@ -3300,7 +3300,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-11T00:00:00.000Z",
+      "Date":"2020-06-11T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3125.0,
       "Cases Imported":0.0,
@@ -3325,7 +3325,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-12T00:00:00.000Z",
+      "Date":"2020-06-12T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3125.0,
       "Cases Imported":4.0,
@@ -3350,7 +3350,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-13T00:00:00.000Z",
+      "Date":"2020-06-13T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":3134.0,
       "Cases Imported":6.0,
@@ -3375,7 +3375,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-14T00:00:00.000Z",
+      "Date":"2020-06-14T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3135.0,
       "Cases Imported":1.0,
@@ -3400,7 +3400,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-15T00:00:00.000Z",
+      "Date":"2020-06-15T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3135.0,
       "Cases Imported":0.0,
@@ -3425,7 +3425,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-16T00:00:00.000Z",
+      "Date":"2020-06-16T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3135.0,
       "Cases Imported":0.0,
@@ -3450,7 +3450,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-17T00:00:00.000Z",
+      "Date":"2020-06-17T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3135.0,
       "Cases Imported":0.0,
@@ -3475,7 +3475,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-18T00:00:00.000Z",
+      "Date":"2020-06-18T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3141.0,
       "Cases Imported":4.0,
@@ -3500,7 +3500,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-19T00:00:00.000Z",
+      "Date":"2020-06-19T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3146.0,
       "Cases Imported":7.0,
@@ -3525,7 +3525,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-20T00:00:00.000Z",
+      "Date":"2020-06-20T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3147.0,
       "Cases Imported":1.0,
@@ -3550,7 +3550,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-21T00:00:00.000Z",
+      "Date":"2020-06-21T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3148.0,
       "Cases Imported":1.0,
@@ -3575,7 +3575,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-22T00:00:00.000Z",
+      "Date":"2020-06-22T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3151.0,
       "Cases Imported":3.0,
@@ -3600,7 +3600,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-23T00:00:00.000Z",
+      "Date":"2020-06-23T00:00:00.000Z",
       "Cases":2.3333333333,
       "Cases Cum":null,
       "Cases Imported":2.3333333333,
@@ -3625,7 +3625,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-24T00:00:00.000Z",
+      "Date":"2020-06-24T00:00:00.000Z",
       "Cases":2.3333333333,
       "Cases Cum":null,
       "Cases Imported":2.3333333333,
@@ -3650,7 +3650,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-25T00:00:00.000Z",
+      "Date":"2020-06-25T00:00:00.000Z",
       "Cases":2.3333333333,
       "Cases Cum":3158.0,
       "Cases Imported":2.3333333333,
@@ -3675,7 +3675,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-26T00:00:00.000Z",
+      "Date":"2020-06-26T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3162.0,
       "Cases Imported":3.0,
@@ -3700,7 +3700,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-27T00:00:00.000Z",
+      "Date":"2020-06-27T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3162.0,
       "Cases Imported":0.0,
@@ -3725,7 +3725,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-28T00:00:00.000Z",
+      "Date":"2020-06-28T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3162.0,
       "Cases Imported":0.0,
@@ -3750,7 +3750,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-29T00:00:00.000Z",
+      "Date":"2020-06-29T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3169.0,
       "Cases Imported":7.0,
@@ -3775,7 +3775,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-06-30T00:00:00.000Z",
+      "Date":"2020-06-30T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3171.0,
       "Cases Imported":2.0,
@@ -3800,7 +3800,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2020-07-01T00:00:00.000Z",
+      "Date":"2020-07-01T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3173.0,
       "Cases Imported":2.0,
@@ -3825,7 +3825,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-02T00:00:00.000Z",
+      "Date":"2020-07-02T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3179.0,
       "Cases Imported":6.0,
@@ -3850,7 +3850,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-03T00:00:00.000Z",
+      "Date":"2020-07-03T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3180.0,
       "Cases Imported":1.0,
@@ -3875,7 +3875,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-04T00:00:00.000Z",
+      "Date":"2020-07-04T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3185.0,
       "Cases Imported":5.0,
@@ -3900,7 +3900,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-05T00:00:00.000Z",
+      "Date":"2020-07-05T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3190.0,
       "Cases Imported":5.0,
@@ -3925,7 +3925,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-06T00:00:00.000Z",
+      "Date":"2020-07-06T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3195.0,
       "Cases Imported":5.0,
@@ -3950,7 +3950,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-07T00:00:00.000Z",
+      "Date":"2020-07-07T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3195.0,
       "Cases Imported":0.0,
@@ -3975,7 +3975,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-08T00:00:00.000Z",
+      "Date":"2020-07-08T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3197.0,
       "Cases Imported":2.0,
@@ -4000,7 +4000,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-09T00:00:00.000Z",
+      "Date":"2020-07-09T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3202.0,
       "Cases Imported":5.0,
@@ -4025,7 +4025,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-10T00:00:00.000Z",
+      "Date":"2020-07-10T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3202.0,
       "Cases Imported":0.0,
@@ -4050,7 +4050,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-11T00:00:00.000Z",
+      "Date":"2020-07-11T00:00:00.000Z",
       "Cases":14.0,
       "Cases Cum":3216.0,
       "Cases Imported":14.0,
@@ -4075,7 +4075,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-12T00:00:00.000Z",
+      "Date":"2020-07-12T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3217.0,
       "Cases Imported":1.0,
@@ -4100,7 +4100,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-13T00:00:00.000Z",
+      "Date":"2020-07-13T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3222.0,
       "Cases Imported":3.0,
@@ -4125,7 +4125,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-14T00:00:00.000Z",
+      "Date":"2020-07-14T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3227.0,
       "Cases Imported":7.0,
@@ -4150,7 +4150,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-15T00:00:00.000Z",
+      "Date":"2020-07-15T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3232.0,
       "Cases Imported":0.0,
@@ -4175,7 +4175,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-16T00:00:00.000Z",
+      "Date":"2020-07-16T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3236.0,
       "Cases Imported":9.0,
@@ -4200,7 +4200,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-17T00:00:00.000Z",
+      "Date":"2020-07-17T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3239.0,
       "Cases Imported":3.0,
@@ -4225,7 +4225,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-18T00:00:00.000Z",
+      "Date":"2020-07-18T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3246.0,
       "Cases Imported":7.0,
@@ -4250,7 +4250,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-19T00:00:00.000Z",
+      "Date":"2020-07-19T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3249.0,
       "Cases Imported":3.0,
@@ -4275,7 +4275,7 @@
       "Tested Quarantine Cum":46266.0
    },
    {
-      "index":"2020-07-20T00:00:00.000Z",
+      "Date":"2020-07-20T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3250.0,
       "Cases Imported":1.0,
@@ -4300,7 +4300,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-21T00:00:00.000Z",
+      "Date":"2020-07-21T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3255.0,
       "Cases Imported":5.0,
@@ -4325,7 +4325,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-22T00:00:00.000Z",
+      "Date":"2020-07-22T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3261.0,
       "Cases Imported":6.0,
@@ -4350,7 +4350,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-23T00:00:00.000Z",
+      "Date":"2020-07-23T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3269.0,
       "Cases Imported":8.0,
@@ -4375,7 +4375,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-24T00:00:00.000Z",
+      "Date":"2020-07-24T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":3279.0,
       "Cases Imported":10.0,
@@ -4400,7 +4400,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-25T00:00:00.000Z",
+      "Date":"2020-07-25T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3282.0,
       "Cases Imported":3.0,
@@ -4425,7 +4425,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-26T00:00:00.000Z",
+      "Date":"2020-07-26T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":3291.0,
       "Cases Imported":9.0,
@@ -4450,7 +4450,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-27T00:00:00.000Z",
+      "Date":"2020-07-27T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3295.0,
       "Cases Imported":4.0,
@@ -4475,7 +4475,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-28T00:00:00.000Z",
+      "Date":"2020-07-28T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3297.0,
       "Cases Imported":2.0,
@@ -4500,7 +4500,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-29T00:00:00.000Z",
+      "Date":"2020-07-29T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3298.0,
       "Cases Imported":1.0,
@@ -4525,7 +4525,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-30T00:00:00.000Z",
+      "Date":"2020-07-30T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3304.0,
       "Cases Imported":6.0,
@@ -4550,7 +4550,7 @@
       "Tested Quarantine Cum":58766.0
    },
    {
-      "index":"2020-07-31T00:00:00.000Z",
+      "Date":"2020-07-31T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3310.0,
       "Cases Imported":6.0,
@@ -4575,7 +4575,7 @@
       "Tested Quarantine Cum":63399.0
    },
    {
-      "index":"2020-08-01T00:00:00.000Z",
+      "Date":"2020-08-01T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3312.0,
       "Cases Imported":2.0,
@@ -4600,7 +4600,7 @@
       "Tested Quarantine Cum":63399.0
    },
    {
-      "index":"2020-08-02T00:00:00.000Z",
+      "Date":"2020-08-02T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3317.0,
       "Cases Imported":5.0,
@@ -4625,7 +4625,7 @@
       "Tested Quarantine Cum":63399.0
    },
    {
-      "index":"2020-08-03T00:00:00.000Z",
+      "Date":"2020-08-03T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3320.0,
       "Cases Imported":3.0,
@@ -4650,7 +4650,7 @@
       "Tested Quarantine Cum":63399.0
    },
    {
-      "index":"2020-08-04T00:00:00.000Z",
+      "Date":"2020-08-04T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3321.0,
       "Cases Imported":1.0,
@@ -4675,7 +4675,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-05T00:00:00.000Z",
+      "Date":"2020-08-05T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3328.0,
       "Cases Imported":7.0,
@@ -4700,7 +4700,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-06T00:00:00.000Z",
+      "Date":"2020-08-06T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3330.0,
       "Cases Imported":2.0,
@@ -4725,7 +4725,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-07T00:00:00.000Z",
+      "Date":"2020-08-07T00:00:00.000Z",
       "Cases":15.0,
       "Cases Cum":3345.0,
       "Cases Imported":15.0,
@@ -4750,7 +4750,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-08T00:00:00.000Z",
+      "Date":"2020-08-08T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3345.0,
       "Cases Imported":3.0,
@@ -4775,7 +4775,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-09T00:00:00.000Z",
+      "Date":"2020-08-09T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3351.0,
       "Cases Imported":3.0,
@@ -4800,7 +4800,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-10T00:00:00.000Z",
+      "Date":"2020-08-10T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3351.0,
       "Cases Imported":0.0,
@@ -4825,7 +4825,7 @@
       "Tested Quarantine Cum":66906.0
    },
    {
-      "index":"2020-08-11T00:00:00.000Z",
+      "Date":"2020-08-11T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3351.0,
       "Cases Imported":0.0,
@@ -4850,7 +4850,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-12T00:00:00.000Z",
+      "Date":"2020-08-12T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3356.0,
       "Cases Imported":5.0,
@@ -4875,7 +4875,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-13T00:00:00.000Z",
+      "Date":"2020-08-13T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3359.0,
       "Cases Imported":3.0,
@@ -4900,7 +4900,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-14T00:00:00.000Z",
+      "Date":"2020-08-14T00:00:00.000Z",
       "Cases":17.0,
       "Cases Cum":3376.0,
       "Cases Imported":17.0,
@@ -4925,7 +4925,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-15T00:00:00.000Z",
+      "Date":"2020-08-15T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3376.0,
       "Cases Imported":0.0,
@@ -4950,7 +4950,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-16T00:00:00.000Z",
+      "Date":"2020-08-16T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3377.0,
       "Cases Imported":1.0,
@@ -4975,7 +4975,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-17T00:00:00.000Z",
+      "Date":"2020-08-17T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3378.0,
       "Cases Imported":1.0,
@@ -5000,7 +5000,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-18T00:00:00.000Z",
+      "Date":"2020-08-18T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3381.0,
       "Cases Imported":3.0,
@@ -5025,7 +5025,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-19T00:00:00.000Z",
+      "Date":"2020-08-19T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3382.0,
       "Cases Imported":1.0,
@@ -5050,7 +5050,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-20T00:00:00.000Z",
+      "Date":"2020-08-20T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3389.0,
       "Cases Imported":7.0,
@@ -5075,7 +5075,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-21T00:00:00.000Z",
+      "Date":"2020-08-21T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3390.0,
       "Cases Imported":1.0,
@@ -5100,7 +5100,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-22T00:00:00.000Z",
+      "Date":"2020-08-22T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3390.0,
       "Cases Imported":0.0,
@@ -5125,7 +5125,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-23T00:00:00.000Z",
+      "Date":"2020-08-23T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3395.0,
       "Cases Imported":5.0,
@@ -5150,7 +5150,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-24T00:00:00.000Z",
+      "Date":"2020-08-24T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3397.0,
       "Cases Imported":2.0,
@@ -5175,7 +5175,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-25T00:00:00.000Z",
+      "Date":"2020-08-25T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3397.0,
       "Cases Imported":5.0,
@@ -5200,7 +5200,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-26T00:00:00.000Z",
+      "Date":"2020-08-26T00:00:00.000Z",
       "Cases":3.5,
       "Cases Cum":null,
       "Cases Imported":1.0,
@@ -5225,7 +5225,7 @@
       "Tested Quarantine Cum":69581.0
    },
    {
-      "index":"2020-08-27T00:00:00.000Z",
+      "Date":"2020-08-27T00:00:00.000Z",
       "Cases":3.5,
       "Cases Cum":3404.0,
       "Cases Imported":1.0,
@@ -5250,7 +5250,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-08-28T00:00:00.000Z",
+      "Date":"2020-08-28T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3410.0,
       "Cases Imported":6.0,
@@ -5275,7 +5275,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-08-29T00:00:00.000Z",
+      "Date":"2020-08-29T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3411.0,
       "Cases Imported":1.0,
@@ -5300,7 +5300,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-08-30T00:00:00.000Z",
+      "Date":"2020-08-30T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3411.0,
       "Cases Imported":0.0,
@@ -5325,7 +5325,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-08-31T00:00:00.000Z",
+      "Date":"2020-08-31T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3412.0,
       "Cases Imported":1.0,
@@ -5350,7 +5350,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-01T00:00:00.000Z",
+      "Date":"2020-09-01T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3417.0,
       "Cases Imported":5.0,
@@ -5375,7 +5375,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-02T00:00:00.000Z",
+      "Date":"2020-09-02T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3425.0,
       "Cases Imported":8.0,
@@ -5400,7 +5400,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-03T00:00:00.000Z",
+      "Date":"2020-09-03T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3427.0,
       "Cases Imported":2.0,
@@ -5425,7 +5425,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-04T00:00:00.000Z",
+      "Date":"2020-09-04T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3431.0,
       "Cases Imported":3.0,
@@ -5450,7 +5450,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-05T00:00:00.000Z",
+      "Date":"2020-09-05T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3438.0,
       "Cases Imported":7.0,
@@ -5475,7 +5475,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-06T00:00:00.000Z",
+      "Date":"2020-09-06T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3444.0,
       "Cases Imported":6.0,
@@ -5500,7 +5500,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-07T00:00:00.000Z",
+      "Date":"2020-09-07T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3445.0,
       "Cases Imported":1.0,
@@ -5525,7 +5525,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-08T00:00:00.000Z",
+      "Date":"2020-09-08T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3446.0,
       "Cases Imported":1.0,
@@ -5550,7 +5550,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-09T00:00:00.000Z",
+      "Date":"2020-09-09T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3447.0,
       "Cases Imported":1.0,
@@ -5575,7 +5575,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-10T00:00:00.000Z",
+      "Date":"2020-09-10T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3454.0,
       "Cases Imported":7.0,
@@ -5600,7 +5600,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-11T00:00:00.000Z",
+      "Date":"2020-09-11T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3461.0,
       "Cases Imported":7.0,
@@ -5625,7 +5625,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-12T00:00:00.000Z",
+      "Date":"2020-09-12T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3466.0,
       "Cases Imported":5.0,
@@ -5650,7 +5650,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-13T00:00:00.000Z",
+      "Date":"2020-09-13T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3473.0,
       "Cases Imported":7.0,
@@ -5675,7 +5675,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-14T00:00:00.000Z",
+      "Date":"2020-09-14T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3475.0,
       "Cases Imported":2.0,
@@ -5700,7 +5700,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-15T00:00:00.000Z",
+      "Date":"2020-09-15T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3480.0,
       "Cases Imported":5.0,
@@ -5725,7 +5725,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-16T00:00:00.000Z",
+      "Date":"2020-09-16T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":3490.0,
       "Cases Imported":10.0,
@@ -5750,7 +5750,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-17T00:00:00.000Z",
+      "Date":"2020-09-17T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3490.0,
       "Cases Imported":0.0,
@@ -5775,7 +5775,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-18T00:00:00.000Z",
+      "Date":"2020-09-18T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3497.0,
       "Cases Imported":7.0,
@@ -5800,7 +5800,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-19T00:00:00.000Z",
+      "Date":"2020-09-19T00:00:00.000Z",
       "Cases":-22.0,
       "Cases Cum":3475.0,
       "Cases Imported":3.0,
@@ -5825,7 +5825,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-20T00:00:00.000Z",
+      "Date":"2020-09-20T00:00:00.000Z",
       "Cases":31.0,
       "Cases Cum":3506.0,
       "Cases Imported":6.0,
@@ -5850,7 +5850,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-21T00:00:00.000Z",
+      "Date":"2020-09-21T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":3506.0,
       "Cases Imported":0.0,
@@ -5875,7 +5875,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-22T00:00:00.000Z",
+      "Date":"2020-09-22T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3511.0,
       "Cases Imported":5.0,
@@ -5900,7 +5900,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-23T00:00:00.000Z",
+      "Date":"2020-09-23T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3514.0,
       "Cases Imported":3.0,
@@ -5925,7 +5925,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-24T00:00:00.000Z",
+      "Date":"2020-09-24T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3516.0,
       "Cases Imported":2.0,
@@ -5950,7 +5950,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-25T00:00:00.000Z",
+      "Date":"2020-09-25T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3519.0,
       "Cases Imported":3.0,
@@ -5975,7 +5975,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-26T00:00:00.000Z",
+      "Date":"2020-09-26T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3522.0,
       "Cases Imported":3.0,
@@ -6000,7 +6000,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-27T00:00:00.000Z",
+      "Date":"2020-09-27T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3523.0,
       "Cases Imported":1.0,
@@ -6025,7 +6025,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-28T00:00:00.000Z",
+      "Date":"2020-09-28T00:00:00.000Z",
       "Cases":22.0,
       "Cases Cum":3545.0,
       "Cases Imported":22.0,
@@ -6050,7 +6050,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-29T00:00:00.000Z",
+      "Date":"2020-09-29T00:00:00.000Z",
       "Cases":14.0,
       "Cases Cum":3559.0,
       "Cases Imported":14.0,
@@ -6075,7 +6075,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-09-30T00:00:00.000Z",
+      "Date":"2020-09-30T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3564.0,
       "Cases Imported":5.0,
@@ -6100,7 +6100,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-01T00:00:00.000Z",
+      "Date":"2020-10-01T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3569.0,
       "Cases Imported":5.0,
@@ -6125,7 +6125,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-02T00:00:00.000Z",
+      "Date":"2020-10-02T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3575.0,
       "Cases Imported":6.0,
@@ -6150,7 +6150,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-03T00:00:00.000Z",
+      "Date":"2020-10-03T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3583.0,
       "Cases Imported":8.0,
@@ -6175,7 +6175,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-04T00:00:00.000Z",
+      "Date":"2020-10-04T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3585.0,
       "Cases Imported":2.0,
@@ -6200,7 +6200,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-05T00:00:00.000Z",
+      "Date":"2020-10-05T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3590.0,
       "Cases Imported":5.0,
@@ -6225,7 +6225,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-06T00:00:00.000Z",
+      "Date":"2020-10-06T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":3600.0,
       "Cases Imported":10.0,
@@ -6250,7 +6250,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-07T00:00:00.000Z",
+      "Date":"2020-10-07T00:00:00.000Z",
       "Cases":15.0,
       "Cases Cum":3615.0,
       "Cases Imported":15.0,
@@ -6275,7 +6275,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-08T00:00:00.000Z",
+      "Date":"2020-10-08T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3622.0,
       "Cases Imported":7.0,
@@ -6300,7 +6300,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-09T00:00:00.000Z",
+      "Date":"2020-10-09T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3628.0,
       "Cases Imported":6.0,
@@ -6325,7 +6325,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-10T00:00:00.000Z",
+      "Date":"2020-10-10T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6350,7 +6350,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-11T00:00:00.000Z",
+      "Date":"2020-10-11T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6375,7 +6375,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-12T00:00:00.000Z",
+      "Date":"2020-10-12T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6400,7 +6400,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-13T00:00:00.000Z",
+      "Date":"2020-10-13T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6425,7 +6425,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-14T00:00:00.000Z",
+      "Date":"2020-10-14T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6450,7 +6450,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-15T00:00:00.000Z",
+      "Date":"2020-10-15T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6475,7 +6475,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-16T00:00:00.000Z",
+      "Date":"2020-10-16T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":null,
       "Cases Imported":6.125,
@@ -6500,7 +6500,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-17T00:00:00.000Z",
+      "Date":"2020-10-17T00:00:00.000Z",
       "Cases":6.375,
       "Cases Cum":3679.0,
       "Cases Imported":6.125,
@@ -6525,7 +6525,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-18T00:00:00.000Z",
+      "Date":"2020-10-18T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3686.0,
       "Cases Imported":4.0,
@@ -6550,7 +6550,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-19T00:00:00.000Z",
+      "Date":"2020-10-19T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3691.0,
       "Cases Imported":5.0,
@@ -6575,7 +6575,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-20T00:00:00.000Z",
+      "Date":"2020-10-20T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":3700.0,
       "Cases Imported":9.0,
@@ -6600,7 +6600,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-21T00:00:00.000Z",
+      "Date":"2020-10-21T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":3709.0,
       "Cases Imported":9.0,
@@ -6625,7 +6625,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-22T00:00:00.000Z",
+      "Date":"2020-10-22T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":3719.0,
       "Cases Imported":10.0,
@@ -6650,7 +6650,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-23T00:00:00.000Z",
+      "Date":"2020-10-23T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3727.0,
       "Cases Imported":8.0,
@@ -6675,7 +6675,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-24T00:00:00.000Z",
+      "Date":"2020-10-24T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3731.0,
       "Cases Imported":3.0,
@@ -6700,7 +6700,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-25T00:00:00.000Z",
+      "Date":"2020-10-25T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3736.0,
       "Cases Imported":5.0,
@@ -6725,7 +6725,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-26T00:00:00.000Z",
+      "Date":"2020-10-26T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3743.0,
       "Cases Imported":7.0,
@@ -6750,7 +6750,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-27T00:00:00.000Z",
+      "Date":"2020-10-27T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3746.0,
       "Cases Imported":3.0,
@@ -6775,7 +6775,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-28T00:00:00.000Z",
+      "Date":"2020-10-28T00:00:00.000Z",
       "Cases":13.0,
       "Cases Cum":3759.0,
       "Cases Imported":13.0,
@@ -6800,7 +6800,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-29T00:00:00.000Z",
+      "Date":"2020-10-29T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3763.0,
       "Cases Imported":4.0,
@@ -6825,7 +6825,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-30T00:00:00.000Z",
+      "Date":"2020-10-30T00:00:00.000Z",
       "Cases":12.0,
       "Cases Cum":3775.0,
       "Cases Imported":12.0,
@@ -6850,7 +6850,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-10-31T00:00:00.000Z",
+      "Date":"2020-10-31T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3780.0,
       "Cases Imported":5.0,
@@ -6875,7 +6875,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-01T00:00:00.000Z",
+      "Date":"2020-11-01T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3784.0,
       "Cases Imported":4.0,
@@ -6900,7 +6900,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-02T00:00:00.000Z",
+      "Date":"2020-11-02T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3787.0,
       "Cases Imported":3.0,
@@ -6925,7 +6925,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-03T00:00:00.000Z",
+      "Date":"2020-11-03T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":3797.0,
       "Cases Imported":10.0,
@@ -6950,7 +6950,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-04T00:00:00.000Z",
+      "Date":"2020-11-04T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3804.0,
       "Cases Imported":6.5,
@@ -6975,7 +6975,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-05T00:00:00.000Z",
+      "Date":"2020-11-05T00:00:00.000Z",
       "Cases":6.0,
       "Cases Cum":3810.0,
       "Cases Imported":6.0,
@@ -7000,7 +7000,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-06T00:00:00.000Z",
+      "Date":"2020-11-06T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3818.0,
       "Cases Imported":8.0,
@@ -7025,7 +7025,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-07T00:00:00.000Z",
+      "Date":"2020-11-07T00:00:00.000Z",
       "Cases":12.0,
       "Cases Cum":3830.0,
       "Cases Imported":11.0,
@@ -7050,7 +7050,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-08T00:00:00.000Z",
+      "Date":"2020-11-08T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3837.0,
       "Cases Imported":7.0,
@@ -7075,7 +7075,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-09T00:00:00.000Z",
+      "Date":"2020-11-09T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3840.0,
       "Cases Imported":3.0,
@@ -7100,7 +7100,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-10T00:00:00.000Z",
+      "Date":"2020-11-10T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3844.0,
       "Cases Imported":3.0,
@@ -7125,7 +7125,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-11T00:00:00.000Z",
+      "Date":"2020-11-11T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3847.0,
       "Cases Imported":3.0,
@@ -7150,7 +7150,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-12T00:00:00.000Z",
+      "Date":"2020-11-12T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3852.0,
       "Cases Imported":5.0,
@@ -7175,7 +7175,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-13T00:00:00.000Z",
+      "Date":"2020-11-13T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":null,
       "Cases Imported":7.0,
@@ -7200,7 +7200,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-14T00:00:00.000Z",
+      "Date":"2020-11-14T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3866.0,
       "Cases Imported":5.0,
@@ -7225,7 +7225,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-15T00:00:00.000Z",
+      "Date":"2020-11-15T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3874.0,
       "Cases Imported":8.0,
@@ -7250,7 +7250,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-16T00:00:00.000Z",
+      "Date":"2020-11-16T00:00:00.000Z",
       "Cases":1.0,
       "Cases Cum":3875.0,
       "Cases Imported":1.0,
@@ -7275,7 +7275,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-17T00:00:00.000Z",
+      "Date":"2020-11-17T00:00:00.000Z",
       "Cases":3.0,
       "Cases Cum":3878.0,
       "Cases Imported":3.0,
@@ -7300,7 +7300,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-18T00:00:00.000Z",
+      "Date":"2020-11-18T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3880.0,
       "Cases Imported":2.0,
@@ -7325,7 +7325,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-19T00:00:00.000Z",
+      "Date":"2020-11-19T00:00:00.000Z",
       "Cases":8.0,
       "Cases Cum":3888.0,
       "Cases Imported":8.0,
@@ -7350,7 +7350,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-20T00:00:00.000Z",
+      "Date":"2020-11-20T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3892.0,
       "Cases Imported":4.0,
@@ -7375,7 +7375,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-21T00:00:00.000Z",
+      "Date":"2020-11-21T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":3902.0,
       "Cases Imported":10.0,
@@ -7400,7 +7400,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-22T00:00:00.000Z",
+      "Date":"2020-11-22T00:00:00.000Z",
       "Cases":11.0,
       "Cases Cum":3913.0,
       "Cases Imported":10.0,
@@ -7425,7 +7425,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-23T00:00:00.000Z",
+      "Date":"2020-11-23T00:00:00.000Z",
       "Cases":7.0,
       "Cases Cum":3920.0,
       "Cases Imported":7.0,
@@ -7450,7 +7450,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-24T00:00:00.000Z",
+      "Date":"2020-11-24T00:00:00.000Z",
       "Cases":2.0,
       "Cases Cum":3922.0,
       "Cases Imported":2.0,
@@ -7475,7 +7475,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-25T00:00:00.000Z",
+      "Date":"2020-11-25T00:00:00.000Z",
       "Cases":4.0,
       "Cases Cum":3926.0,
       "Cases Imported":4.0,
@@ -7500,7 +7500,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-26T00:00:00.000Z",
+      "Date":"2020-11-26T00:00:00.000Z",
       "Cases":16.0,
       "Cases Cum":3942.0,
       "Cases Imported":16.0,
@@ -7525,7 +7525,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-27T00:00:00.000Z",
+      "Date":"2020-11-27T00:00:00.000Z",
       "Cases":19.0,
       "Cases Cum":3961.0,
       "Cases Imported":19.0,
@@ -7550,7 +7550,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-28T00:00:00.000Z",
+      "Date":"2020-11-28T00:00:00.000Z",
       "Cases":5.0,
       "Cases Cum":3966.0,
       "Cases Imported":5.0,
@@ -7575,7 +7575,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-29T00:00:00.000Z",
+      "Date":"2020-11-29T00:00:00.000Z",
       "Cases":11.0,
       "Cases Cum":3977.0,
       "Cases Imported":11.0,
@@ -7600,7 +7600,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-11-30T00:00:00.000Z",
+      "Date":"2020-11-30T00:00:00.000Z",
       "Cases":21.0,
       "Cases Cum":3998.0,
       "Cases Imported":21.0,
@@ -7625,7 +7625,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-01T00:00:00.000Z",
+      "Date":"2020-12-01T00:00:00.000Z",
       "Cases":10.0,
       "Cases Cum":4008.0,
       "Cases Imported":10.0,
@@ -7650,7 +7650,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-02T00:00:00.000Z",
+      "Date":"2020-12-02T00:00:00.000Z",
       "Cases":18.0,
       "Cases Cum":4026.0,
       "Cases Imported":18.0,
@@ -7675,7 +7675,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-03T00:00:00.000Z",
+      "Date":"2020-12-03T00:00:00.000Z",
       "Cases":13.0,
       "Cases Cum":4039.0,
       "Cases Imported":13.0,
@@ -7700,7 +7700,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-04T00:00:00.000Z",
+      "Date":"2020-12-04T00:00:00.000Z",
       "Cases":14.0,
       "Cases Cum":4053.0,
       "Cases Imported":13.0,
@@ -7725,7 +7725,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-05T00:00:00.000Z",
+      "Date":"2020-12-05T00:00:00.000Z",
       "Cases":19.0,
       "Cases Cum":4072.0,
       "Cases Imported":17.0,
@@ -7750,7 +7750,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-06T00:00:00.000Z",
+      "Date":"2020-12-06T00:00:00.000Z",
       "Cases":14.0,
       "Cases Cum":4086.0,
       "Cases Imported":12.0,
@@ -7775,7 +7775,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-07T00:00:00.000Z",
+      "Date":"2020-12-07T00:00:00.000Z",
       "Cases":21.0,
       "Cases Cum":4107.0,
       "Cases Imported":21.0,
@@ -7800,7 +7800,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-08T00:00:00.000Z",
+      "Date":"2020-12-08T00:00:00.000Z",
       "Cases":19.0,
       "Cases Cum":4126.0,
       "Cases Imported":15.0,
@@ -7825,7 +7825,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-09T00:00:00.000Z",
+      "Date":"2020-12-09T00:00:00.000Z",
       "Cases":25.0,
       "Cases Cum":4151.0,
       "Cases Imported":25.0,
@@ -7850,7 +7850,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-10T00:00:00.000Z",
+      "Date":"2020-12-10T00:00:00.000Z",
       "Cases":18.0,
       "Cases Cum":4169.0,
       "Cases Imported":17.0,
@@ -7875,7 +7875,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-11T00:00:00.000Z",
+      "Date":"2020-12-11T00:00:00.000Z",
       "Cases":11.0,
       "Cases Cum":4180.0,
       "Cases Imported":11.0,
@@ -7900,7 +7900,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-12T00:00:00.000Z",
+      "Date":"2020-12-12T00:00:00.000Z",
       "Cases":12.0,
       "Cases Cum":4192.0,
       "Cases Imported":12.0,
@@ -7925,7 +7925,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-13T00:00:00.000Z",
+      "Date":"2020-12-13T00:00:00.000Z",
       "Cases":17.0,
       "Cases Cum":4209.0,
       "Cases Imported":17.0,
@@ -7950,7 +7950,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-14T00:00:00.000Z",
+      "Date":"2020-12-14T00:00:00.000Z",
       "Cases":28.0,
       "Cases Cum":4237.0,
       "Cases Imported":27.0,
@@ -7975,7 +7975,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-15T00:00:00.000Z",
+      "Date":"2020-12-15T00:00:00.000Z",
       "Cases":9.0,
       "Cases Cum":4246.0,
       "Cases Imported":9.0,
@@ -8000,7 +8000,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-16T00:00:00.000Z",
+      "Date":"2020-12-16T00:00:00.000Z",
       "Cases":15.0,
       "Cases Cum":4261.0,
       "Cases Imported":15.0,
@@ -8025,7 +8025,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-17T00:00:00.000Z",
+      "Date":"2020-12-17T00:00:00.000Z",
       "Cases":20.0,
       "Cases Cum":4281.0,
       "Cases Imported":20.0,
@@ -8050,7 +8050,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-18T00:00:00.000Z",
+      "Date":"2020-12-18T00:00:00.000Z",
       "Cases":16.0,
       "Cases Cum":4297.0,
       "Cases Imported":15.0,
@@ -8075,7 +8075,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-19T00:00:00.000Z",
+      "Date":"2020-12-19T00:00:00.000Z",
       "Cases":34.0,
       "Cases Cum":4331.0,
       "Cases Imported":22.0,
@@ -8100,7 +8100,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-20T00:00:00.000Z",
+      "Date":"2020-12-20T00:00:00.000Z",
       "Cases":299.6,
       "Cases Cum":null,
       "Cases Imported":15.8,
@@ -8125,7 +8125,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-21T00:00:00.000Z",
+      "Date":"2020-12-21T00:00:00.000Z",
       "Cases":299.6,
       "Cases Cum":null,
       "Cases Imported":15.8,
@@ -8150,7 +8150,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-22T00:00:00.000Z",
+      "Date":"2020-12-22T00:00:00.000Z",
       "Cases":299.6,
       "Cases Cum":null,
       "Cases Imported":15.8,
@@ -8175,7 +8175,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-23T00:00:00.000Z",
+      "Date":"2020-12-23T00:00:00.000Z",
       "Cases":299.6,
       "Cases Cum":null,
       "Cases Imported":15.8,
@@ -8200,7 +8200,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-24T00:00:00.000Z",
+      "Date":"2020-12-24T00:00:00.000Z",
       "Cases":67.0,
       "Cases Cum":5829.0,
       "Cases Imported":9.0,
@@ -8225,7 +8225,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-25T00:00:00.000Z",
+      "Date":"2020-12-25T00:00:00.000Z",
       "Cases":81.0,
       "Cases Cum":5910.0,
       "Cases Imported":9.0,
@@ -8250,7 +8250,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-26T00:00:00.000Z",
+      "Date":"2020-12-26T00:00:00.000Z",
       "Cases":110.0,
       "Cases Cum":6020.0,
       "Cases Imported":16.0,
@@ -8275,7 +8275,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-27T00:00:00.000Z",
+      "Date":"2020-12-27T00:00:00.000Z",
       "Cases":121.0,
       "Cases Cum":6141.0,
       "Cases Imported":9.0,
@@ -8300,7 +8300,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-28T00:00:00.000Z",
+      "Date":"2020-12-28T00:00:00.000Z",
       "Cases":144.0,
       "Cases Cum":6285.0,
       "Cases Imported":15.0,
@@ -8325,7 +8325,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-29T00:00:00.000Z",
+      "Date":"2020-12-29T00:00:00.000Z",
       "Cases":155.0,
       "Cases Cum":6440.0,
       "Cases Imported":10.0,
@@ -8350,7 +8350,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-30T00:00:00.000Z",
+      "Date":"2020-12-30T00:00:00.000Z",
       "Cases":250.0,
       "Cases Cum":6690.0,
       "Cases Imported":9.0,
@@ -8375,7 +8375,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2020-12-31T00:00:00.000Z",
+      "Date":"2020-12-31T00:00:00.000Z",
       "Cases":194.0,
       "Cases Cum":6884.0,
       "Cases Imported":13.0,
@@ -8400,7 +8400,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-01T00:00:00.000Z",
+      "Date":"2021-01-01T00:00:00.000Z",
       "Cases":279.0,
       "Cases Cum":7163.0,
       "Cases Imported":6.0,
@@ -8425,7 +8425,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-02T00:00:00.000Z",
+      "Date":"2021-01-02T00:00:00.000Z",
       "Cases":216.0,
       "Cases Cum":7379.0,
       "Cases Imported":2.0,
@@ -8450,7 +8450,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-03T00:00:00.000Z",
+      "Date":"2021-01-03T00:00:00.000Z",
       "Cases":315.0,
       "Cases Cum":7694.0,
       "Cases Imported":21.0,
@@ -8475,7 +8475,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-04T00:00:00.000Z",
+      "Date":"2021-01-04T00:00:00.000Z",
       "Cases":745.0,
       "Cases Cum":8439.0,
       "Cases Imported":16.0,
@@ -8500,7 +8500,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-05T00:00:00.000Z",
+      "Date":"2021-01-05T00:00:00.000Z",
       "Cases":527.0,
       "Cases Cum":8966.0,
       "Cases Imported":6.0,
@@ -8525,7 +8525,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-06T00:00:00.000Z",
+      "Date":"2021-01-06T00:00:00.000Z",
       "Cases":365.0,
       "Cases Cum":9331.0,
       "Cases Imported":16.0,
@@ -8550,7 +8550,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-07T00:00:00.000Z",
+      "Date":"2021-01-07T00:00:00.000Z",
       "Cases":305.0,
       "Cases Cum":9636.0,
       "Cases Imported":3.0,
@@ -8575,7 +8575,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-08T00:00:00.000Z",
+      "Date":"2021-01-08T00:00:00.000Z",
       "Cases":205.0,
       "Cases Cum":9841.0,
       "Cases Imported":16.0,
@@ -8600,7 +8600,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-09T00:00:00.000Z",
+      "Date":"2021-01-09T00:00:00.000Z",
       "Cases":212.0,
       "Cases Cum":10053.0,
       "Cases Imported":19.0,
@@ -8625,7 +8625,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-10T00:00:00.000Z",
+      "Date":"2021-01-10T00:00:00.000Z",
       "Cases":245.0,
       "Cases Cum":10298.0,
       "Cases Imported":21.0,
@@ -8650,7 +8650,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-11T00:00:00.000Z",
+      "Date":"2021-01-11T00:00:00.000Z",
       "Cases":249.0,
       "Cases Cum":10547.0,
       "Cases Imported":25.0,
@@ -8675,7 +8675,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-12T00:00:00.000Z",
+      "Date":"2021-01-12T00:00:00.000Z",
       "Cases":287.0,
       "Cases Cum":10834.0,
       "Cases Imported":9.0,
@@ -8700,7 +8700,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-13T00:00:00.000Z",
+      "Date":"2021-01-13T00:00:00.000Z",
       "Cases":157.0,
       "Cases Cum":10991.0,
       "Cases Imported":25.0,
@@ -8725,7 +8725,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-14T00:00:00.000Z",
+      "Date":"2021-01-14T00:00:00.000Z",
       "Cases":271.0,
       "Cases Cum":11262.0,
       "Cases Imported":12.0,
@@ -8750,7 +8750,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-15T00:00:00.000Z",
+      "Date":"2021-01-15T00:00:00.000Z",
       "Cases":188.0,
       "Cases Cum":11450.0,
       "Cases Imported":34.0,
@@ -8775,7 +8775,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-16T00:00:00.000Z",
+      "Date":"2021-01-16T00:00:00.000Z",
       "Cases":230.0,
       "Cases Cum":11680.0,
       "Cases Imported":21.0,
@@ -8800,7 +8800,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-17T00:00:00.000Z",
+      "Date":"2021-01-17T00:00:00.000Z",
       "Cases":374.0,
       "Cases Cum":12054.0,
       "Cases Imported":10.0,
@@ -8825,7 +8825,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-18T00:00:00.000Z",
+      "Date":"2021-01-18T00:00:00.000Z",
       "Cases":369.0,
       "Cases Cum":12423.0,
       "Cases Imported":12.0,
@@ -8850,7 +8850,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-19T00:00:00.000Z",
+      "Date":"2021-01-19T00:00:00.000Z",
       "Cases":171.0,
       "Cases Cum":12594.0,
       "Cases Imported":13.0,
@@ -8875,7 +8875,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-20T00:00:00.000Z",
+      "Date":"2021-01-20T00:00:00.000Z",
       "Cases":59.0,
       "Cases Cum":12653.0,
       "Cases Imported":8.0,
@@ -8900,7 +8900,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-21T00:00:00.000Z",
+      "Date":"2021-01-21T00:00:00.000Z",
       "Cases":142.0,
       "Cases Cum":12795.0,
       "Cases Imported":17.0,
@@ -8925,7 +8925,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-22T00:00:00.000Z",
+      "Date":"2021-01-22T00:00:00.000Z",
       "Cases":309.0,
       "Cases Cum":13104.0,
       "Cases Imported":12.0,
@@ -8950,7 +8950,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-23T00:00:00.000Z",
+      "Date":"2021-01-23T00:00:00.000Z",
       "Cases":198.0,
       "Cases Cum":13302.0,
       "Cases Imported":18.0,
@@ -8975,7 +8975,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-24T00:00:00.000Z",
+      "Date":"2021-01-24T00:00:00.000Z",
       "Cases":198.0,
       "Cases Cum":13500.0,
       "Cases Imported":7.0,
@@ -9000,7 +9000,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-25T00:00:00.000Z",
+      "Date":"2021-01-25T00:00:00.000Z",
       "Cases":187.0,
       "Cases Cum":13687.0,
       "Cases Imported":10.0,
@@ -9025,7 +9025,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-26T00:00:00.000Z",
+      "Date":"2021-01-26T00:00:00.000Z",
       "Cases":959.0,
       "Cases Cum":14646.0,
       "Cases Imported":22.0,
@@ -9050,7 +9050,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-27T00:00:00.000Z",
+      "Date":"2021-01-27T00:00:00.000Z",
       "Cases":819.0,
       "Cases Cum":15465.0,
       "Cases Imported":22.0,
@@ -9075,7 +9075,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-28T00:00:00.000Z",
+      "Date":"2021-01-28T00:00:00.000Z",
       "Cases":756.0,
       "Cases Cum":16221.0,
       "Cases Imported":10.0,
@@ -9100,7 +9100,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-29T00:00:00.000Z",
+      "Date":"2021-01-29T00:00:00.000Z",
       "Cases":802.0,
       "Cases Cum":17023.0,
       "Cases Imported":21.0,
@@ -9125,7 +9125,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-30T00:00:00.000Z",
+      "Date":"2021-01-30T00:00:00.000Z",
       "Cases":930.0,
       "Cases Cum":17953.0,
       "Cases Imported":14.0,
@@ -9150,7 +9150,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-01-31T00:00:00.000Z",
+      "Date":"2021-01-31T00:00:00.000Z",
       "Cases":829.0,
       "Cases Cum":18782.0,
       "Cases Imported":7.0,
@@ -9175,7 +9175,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-01T00:00:00.000Z",
+      "Date":"2021-02-01T00:00:00.000Z",
       "Cases":836.0,
       "Cases Cum":19618.0,
       "Cases Imported":4.0,
@@ -9200,7 +9200,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-02T00:00:00.000Z",
+      "Date":"2021-02-02T00:00:00.000Z",
       "Cases":836.0,
       "Cases Cum":20454.0,
       "Cases Imported":17.0,
@@ -9225,7 +9225,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-03T00:00:00.000Z",
+      "Date":"2021-02-03T00:00:00.000Z",
       "Cases":795.0,
       "Cases Cum":21249.0,
       "Cases Imported":12.0,
@@ -9250,7 +9250,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-04T00:00:00.000Z",
+      "Date":"2021-02-04T00:00:00.000Z",
       "Cases":809.0,
       "Cases Cum":22058.0,
       "Cases Imported":13.0,
@@ -9275,7 +9275,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-05T00:00:00.000Z",
+      "Date":"2021-02-05T00:00:00.000Z",
       "Cases":586.0,
       "Cases Cum":22644.0,
       "Cases Imported":13.0,
@@ -9300,7 +9300,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-06T00:00:00.000Z",
+      "Date":"2021-02-06T00:00:00.000Z",
       "Cases":490.0,
       "Cases Cum":23134.0,
       "Cases Imported":11.0,
@@ -9325,7 +9325,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-07T00:00:00.000Z",
+      "Date":"2021-02-07T00:00:00.000Z",
       "Cases":237.0,
       "Cases Cum":23371.0,
       "Cases Imported":12.0,
@@ -9350,7 +9350,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-08T00:00:00.000Z",
+      "Date":"2021-02-08T00:00:00.000Z",
       "Cases":186.0,
       "Cases Cum":23557.0,
       "Cases Imported":10.0,
@@ -9375,7 +9375,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-09T00:00:00.000Z",
+      "Date":"2021-02-09T00:00:00.000Z",
       "Cases":189.0,
       "Cases Cum":23746.0,
       "Cases Imported":10.0,
@@ -9400,7 +9400,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-10T00:00:00.000Z",
+      "Date":"2021-02-10T00:00:00.000Z",
       "Cases":157.0,
       "Cases Cum":23903.0,
       "Cases Imported":13.0,
@@ -9425,7 +9425,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-11T00:00:00.000Z",
+      "Date":"2021-02-11T00:00:00.000Z",
       "Cases":201.0,
       "Cases Cum":24104.0,
       "Cases Imported":16.0,
@@ -9450,7 +9450,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-12T00:00:00.000Z",
+      "Date":"2021-02-12T00:00:00.000Z",
       "Cases":175.0,
       "Cases Cum":24279.0,
       "Cases Imported":8.0,
@@ -9475,7 +9475,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-13T00:00:00.000Z",
+      "Date":"2021-02-13T00:00:00.000Z",
       "Cases":126.0,
       "Cases Cum":24405.0,
       "Cases Imported":10.0,
@@ -9500,7 +9500,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-14T00:00:00.000Z",
+      "Date":"2021-02-14T00:00:00.000Z",
       "Cases":166.0,
       "Cases Cum":24571.0,
       "Cases Imported":28.0,
@@ -9525,7 +9525,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-15T00:00:00.000Z",
+      "Date":"2021-02-15T00:00:00.000Z",
       "Cases":143.0,
       "Cases Cum":24714.0,
       "Cases Imported":11.0,
@@ -9550,7 +9550,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-16T00:00:00.000Z",
+      "Date":"2021-02-16T00:00:00.000Z",
       "Cases":72.0,
       "Cases Cum":24786.0,
       "Cases Imported":3.0,
@@ -9575,7 +9575,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-17T00:00:00.000Z",
+      "Date":"2021-02-17T00:00:00.000Z",
       "Cases":175.0,
       "Cases Cum":24961.0,
       "Cases Imported":7.0,
@@ -9600,7 +9600,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-18T00:00:00.000Z",
+      "Date":"2021-02-18T00:00:00.000Z",
       "Cases":150.0,
       "Cases Cum":25111.0,
       "Cases Imported":8.0,
@@ -9625,7 +9625,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-19T00:00:00.000Z",
+      "Date":"2021-02-19T00:00:00.000Z",
       "Cases":130.0,
       "Cases Cum":25241.0,
       "Cases Imported":14.0,
@@ -9650,7 +9650,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-20T00:00:00.000Z",
+      "Date":"2021-02-20T00:00:00.000Z",
       "Cases":82.0,
       "Cases Cum":25323.0,
       "Cases Imported":11.0,
@@ -9675,7 +9675,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-21T00:00:00.000Z",
+      "Date":"2021-02-21T00:00:00.000Z",
       "Cases":92.0,
       "Cases Cum":25415.0,
       "Cases Imported":6.0,
@@ -9700,7 +9700,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-22T00:00:00.000Z",
+      "Date":"2021-02-22T00:00:00.000Z",
       "Cases":89.0,
       "Cases Cum":25504.0,
       "Cases Imported":16.0,
@@ -9725,7 +9725,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-23T00:00:00.000Z",
+      "Date":"2021-02-23T00:00:00.000Z",
       "Cases":95.0,
       "Cases Cum":25599.0,
       "Cases Imported":2.0,
@@ -9750,7 +9750,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-24T00:00:00.000Z",
+      "Date":"2021-02-24T00:00:00.000Z",
       "Cases":93.0,
       "Cases Cum":25692.0,
       "Cases Imported":22.0,
@@ -9775,7 +9775,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-25T00:00:00.000Z",
+      "Date":"2021-02-25T00:00:00.000Z",
       "Cases":72.0,
       "Cases Cum":25764.0,
       "Cases Imported":9.0,
@@ -9800,7 +9800,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-26T00:00:00.000Z",
+      "Date":"2021-02-26T00:00:00.000Z",
       "Cases":45.0,
       "Cases Cum":25809.0,
       "Cases Imported":8.0,
@@ -9825,7 +9825,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-27T00:00:00.000Z",
+      "Date":"2021-02-27T00:00:00.000Z",
       "Cases":72.0,
       "Cases Cum":25881.0,
       "Cases Imported":9.0,
@@ -9850,7 +9850,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-02-28T00:00:00.000Z",
+      "Date":"2021-02-28T00:00:00.000Z",
       "Cases":70.0,
       "Cases Cum":25951.0,
       "Cases Imported":8.0,
@@ -9875,7 +9875,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-01T00:00:00.000Z",
+      "Date":"2021-03-01T00:00:00.000Z",
       "Cases":80.0,
       "Cases Cum":26031.0,
       "Cases Imported":16.0,
@@ -9900,7 +9900,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-02T00:00:00.000Z",
+      "Date":"2021-03-02T00:00:00.000Z",
       "Cases":42.0,
       "Cases Cum":26073.0,
       "Cases Imported":3.0,
@@ -9925,7 +9925,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-03T00:00:00.000Z",
+      "Date":"2021-03-03T00:00:00.000Z",
       "Cases":35.0,
       "Cases Cum":26108.0,
       "Cases Imported":10.0,
@@ -9950,7 +9950,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-04T00:00:00.000Z",
+      "Date":"2021-03-04T00:00:00.000Z",
       "Cases":54.0,
       "Cases Cum":26162.0,
       "Cases Imported":10.0,
@@ -9975,7 +9975,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-05T00:00:00.000Z",
+      "Date":"2021-03-05T00:00:00.000Z",
       "Cases":79.0,
       "Cases Cum":26241.0,
       "Cases Imported":14.0,
@@ -10000,7 +10000,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-06T00:00:00.000Z",
+      "Date":"2021-03-06T00:00:00.000Z",
       "Cases":64.0,
       "Cases Cum":26305.0,
       "Cases Imported":10.0,
@@ -10025,7 +10025,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-07T00:00:00.000Z",
+      "Date":"2021-03-07T00:00:00.000Z",
       "Cases":65.0,
       "Cases Cum":26370.0,
       "Cases Imported":5.0,
@@ -10050,7 +10050,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-08T00:00:00.000Z",
+      "Date":"2021-03-08T00:00:00.000Z",
       "Cases":71.0,
       "Cases Cum":26441.0,
       "Cases Imported":23.0,
@@ -10075,7 +10075,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-09T00:00:00.000Z",
+      "Date":"2021-03-09T00:00:00.000Z",
       "Cases":60.0,
       "Cases Cum":26501.0,
       "Cases Imported":17.0,
@@ -10100,7 +10100,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-10T00:00:00.000Z",
+      "Date":"2021-03-10T00:00:00.000Z",
       "Cases":39.0,
       "Cases Cum":26540.0,
       "Cases Imported":5.0,
@@ -10125,7 +10125,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-11T00:00:00.000Z",
+      "Date":"2021-03-11T00:00:00.000Z",
       "Cases":58.0,
       "Cases Cum":26598.0,
       "Cases Imported":5.0,
@@ -10150,7 +10150,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-12T00:00:00.000Z",
+      "Date":"2021-03-12T00:00:00.000Z",
       "Cases":81.0,
       "Cases Cum":26679.0,
       "Cases Imported":14.0,
@@ -10175,7 +10175,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-13T00:00:00.000Z",
+      "Date":"2021-03-13T00:00:00.000Z",
       "Cases":78.0,
       "Cases Cum":26757.0,
       "Cases Imported":11.0,
@@ -10200,7 +10200,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-14T00:00:00.000Z",
+      "Date":"2021-03-14T00:00:00.000Z",
       "Cases":170.0,
       "Cases Cum":26927.0,
       "Cases Imported":14.0,
@@ -10225,7 +10225,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-15T00:00:00.000Z",
+      "Date":"2021-03-15T00:00:00.000Z",
       "Cases":78.0,
       "Cases Cum":27005.0,
       "Cases Imported":4.0,
@@ -10250,7 +10250,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-16T00:00:00.000Z",
+      "Date":"2021-03-16T00:00:00.000Z",
       "Cases":149.0,
       "Cases Cum":27154.0,
       "Cases Imported":5.0,
@@ -10275,7 +10275,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-17T00:00:00.000Z",
+      "Date":"2021-03-17T00:00:00.000Z",
       "Cases":248.0,
       "Cases Cum":27402.0,
       "Cases Imported":6.0,
@@ -10300,7 +10300,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-18T00:00:00.000Z",
+      "Date":"2021-03-18T00:00:00.000Z",
       "Cases":92.0,
       "Cases Cum":27494.0,
       "Cases Imported":14.0,
@@ -10325,7 +10325,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-19T00:00:00.000Z",
+      "Date":"2021-03-19T00:00:00.000Z",
       "Cases":100.0,
       "Cases Cum":27594.0,
       "Cases Imported":4.0,
@@ -10350,7 +10350,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-20T00:00:00.000Z",
+      "Date":"2021-03-20T00:00:00.000Z",
       "Cases":119.0,
       "Cases Cum":27713.0,
       "Cases Imported":7.0,
@@ -10375,7 +10375,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-21T00:00:00.000Z",
+      "Date":"2021-03-21T00:00:00.000Z",
       "Cases":90.0,
       "Cases Cum":27803.0,
       "Cases Imported":9.0,
@@ -10400,7 +10400,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-22T00:00:00.000Z",
+      "Date":"2021-03-22T00:00:00.000Z",
       "Cases":73.0,
       "Cases Cum":27876.0,
       "Cases Imported":7.0,
@@ -10425,7 +10425,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-23T00:00:00.000Z",
+      "Date":"2021-03-23T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":null,
       "Cases Imported":0.0,
@@ -10450,7 +10450,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-24T00:00:00.000Z",
+      "Date":"2021-03-24T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":null,
       "Cases Imported":0.0,
@@ -10475,7 +10475,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-25T00:00:00.000Z",
+      "Date":"2021-03-25T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":null,
       "Cases Imported":0.0,
@@ -10500,7 +10500,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-26T00:00:00.000Z",
+      "Date":"2021-03-26T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":null,
       "Cases Imported":0.0,
@@ -10525,7 +10525,7 @@
       "Tested Quarantine Cum":null
    },
    {
-      "index":"2021-03-27T00:00:00.000Z",
+      "Date":"2021-03-27T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":null,
       "Cases Imported":0.0,
@@ -10550,7 +10550,7 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "index":"2021-03-28T00:00:00.000Z",
+      "Date":"2021-03-28T00:00:00.000Z",
       "Cases":0.0,
       "Cases Cum":null,
       "Cases Imported":0.0,
