@@ -1,4 +1,4 @@
-Date,Cases,Cases Cum,Cases Imported,Cases Imported Cum,Cases In Quarantine,Cases In Quarantine Cum,Cases Local Transmision,Cases Local Transmision Cum,Cases Outside Quarantine,Cases Outside Quarantine Cum,Cases Proactive,Cases Proactive Cum,Tested,Tested Cum,Tested Not PUI,Tested Not PUI Cum,Tested PUI,Tested PUI Cum,Tested Proactive,Tested Proactive Cum,Tested Quarantine,Tested Quarantine Cum
+Date,Cases,Cases Cum,Cases Imported,Cases Imported Cum,Cases In Quarantine,Cases In Quarantine Cum,Cases Local Transmission,Cases Local Transmission Cum,Cases Outside Quarantine,Cases Outside Quarantine Cum,Cases Proactive,Cases Proactive Cum,Tested,Tested Cum,Tested Not PUI,Tested Not PUI Cum,Tested PUI,Tested PUI Cum,Tested Proactive,Tested Proactive Cum,Tested Quarantine,Tested Quarantine Cum
 2020-01-31,,19.0,,,,,,,,,,,,,,,,344.0,,,,
 2020-02-01,0.0,19.0,,,,,,,,,,,,,,,38.0,382.0,,,,
 2020-02-02,0.0,19.0,,,,,,,,,,,,,,,103.0,485.0,,,,
