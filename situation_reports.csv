@@ -1,4 +1,4 @@
-Date,Cases,Cases Cum,Cases Imported,Cases Imported Cum,Cases In Quarantine,Cases In Quarantine Cum,Cases Local Transmision,Cases Local Transmision Cum,Cases Outside Quarantine,Cases Outside Quarantine Cum,Cases Proactive,Cases Proactive Cum,Tested,Tested Cum,Tested Not PUI,Tested Not PUI Cum,Tested PUI,Tested PUI Cum,Tested Proactive,Tested Proactive Cum,Tested Quarantine,Tested Quarantine Cum
+Date,Cases,Cases Cum,Cases Imported,Cases Imported Cum,Cases In Quarantine,Cases In Quarantine Cum,Cases Local Transmission,Cases Local Transmission Cum,Cases Outside Quarantine,Cases Outside Quarantine Cum,Cases Proactive,Cases Proactive Cum,Tested,Tested Cum,Tested Not PUI,Tested Not PUI Cum,Tested PUI,Tested PUI Cum,Tested Proactive,Tested Proactive Cum,Tested Quarantine,Tested Quarantine Cum
 2020-01-31,,19.0,,,,,,,,,,,,,,,,344.0,,,,
 2020-02-01,0.0,19.0,,,,,,,,,,,,,,,38.0,382.0,,,,
 2020-02-02,0.0,19.0,,,,,,,,,,,,,,,103.0,485.0,,,,
@@ -428,3 +428,4 @@ Date,Cases,Cases Cum,Cases Imported,Cases Imported Cum,Cases In Quarantine,Cases
 2021-04-01,26.0,28889.0,5.0,3102.0,5.0,2473.0,21.0,25787.0,0.0,629.0,8.0,16070.0,4428.0,1704269.0,0.0,329900.0,4428.0,1276859.0,0.0,15834.0,0.0,81676.0
 2021-04-02,58.0,28947.0,13.0,3115.0,13.0,2486.0,45.0,25832.0,0.0,629.0,3.0,16073.0,5665.0,1709934.0,0.0,329900.0,5665.0,1282524.0,0.0,15834.0,0.0,81676.0
 2021-04-03,,,,,,,,,,,,,2920.0,1712854.0,0.0,329900.0,2920.0,1285444.0,0.0,15834.0,0.0,81676.0
+2021-04-04,,,,,,,,,,,,,2863.0,1715717.0,0.0,329900.0,2863.0,1288307.0,0.0,15834.0,0.0,81676.0
