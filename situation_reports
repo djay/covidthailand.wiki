@@ -10748,5 +10748,30 @@
       "Tested Proactive Cum":15834.0,
       "Tested Quarantine":0.0,
       "Tested Quarantine Cum":81676.0
+   },
+   {
+      "Date":"2021-04-05T00:00:00.000Z",
+      "Cases":null,
+      "Cases Cum":null,
+      "Cases Imported":null,
+      "Cases Imported Cum":null,
+      "Cases In Quarantine":null,
+      "Cases In Quarantine Cum":null,
+      "Cases Local Transmission":null,
+      "Cases Local Transmission Cum":null,
+      "Cases Outside Quarantine":null,
+      "Cases Outside Quarantine Cum":null,
+      "Cases Proactive":null,
+      "Cases Proactive Cum":null,
+      "Tested":4081.0,
+      "Tested Cum":1719798.0,
+      "Tested Not PUI":0.0,
+      "Tested Not PUI Cum":329900.0,
+      "Tested PUI":4081.0,
+      "Tested PUI Cum":1292388.0,
+      "Tested Proactive":0.0,
+      "Tested Proactive Cum":15834.0,
+      "Tested Quarantine":0.0,
+      "Tested Quarantine Cum":81676.0
    }
 ]
