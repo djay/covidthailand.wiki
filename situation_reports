@@ -10938,15 +10938,15 @@
       "Cases Outside Quarantine Cum":null,
       "Cases Proactive":null,
       "Cases Proactive Cum":null,
-      "Tested":null,
-      "Tested Cum":null,
-      "Tested Not PUI":null,
-      "Tested Not PUI Cum":null,
+      "Tested":14094.0,
+      "Tested Cum":1780224.0,
+      "Tested Not PUI":0.0,
+      "Tested Not PUI Cum":329900.0,
       "Tested PUI":14094.0,
       "Tested PUI Cum":1352814.0,
-      "Tested Proactive":null,
-      "Tested Proactive Cum":null,
-      "Tested Quarantine":null,
-      "Tested Quarantine Cum":null
+      "Tested Proactive":0.0,
+      "Tested Proactive Cum":15834.0,
+      "Tested Quarantine":0.0,
+      "Tested Quarantine Cum":81676.0
    }
 ]
