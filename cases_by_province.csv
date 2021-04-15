@@ -5828,6 +5828,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-12,Udon Thani,10.0,,,8.0
 2021-04-12,Uthai Thani,0.0,,,3.0
 2021-04-12,Uttaradit,0.0,,,2.0
+2021-04-12,Yala,0.0,,,12.0
 2021-04-12,Yasothon,1.0,,,10.0
 2021-04-13,Amnat Charoen,0.0,,,10.0
 2021-04-13,Ang Thong,0.0,,,4.0
@@ -5901,6 +5902,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-13,Udon Thani,0.0,,,8.0
 2021-04-13,Uthai Thani,0.0,,,3.0
 2021-04-13,Uttaradit,0.0,,,2.0
+2021-04-13,Yala,0.0,,,12.0
 2021-04-13,Yasothon,1.0,,,10.0
 2021-04-14,Amnat Charoen,0.0,,,10.0
 2021-04-14,Ang Thong,0.0,,,4.0
@@ -5974,4 +5976,79 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-14,Udon Thani,32.0,,,8.0
 2021-04-14,Uthai Thani,0.0,,,3.0
 2021-04-14,Uttaradit,1.0,,,2.0
+2021-04-14,Yala,0.0,,,12.0
 2021-04-14,Yasothon,0.0,,,10.0
+2021-04-15,Amnat Charoen,3.0,,,10.0
+2021-04-15,Ang Thong,1.0,,,4.0
+2021-04-15,Bangkok,409.0,,,13.0
+2021-04-15,Bueng Kan,1.0,,,8.0
+2021-04-15,Buriram,8.0,,,9.0
+2021-04-15,Chachoengsao,7.0,,,6.0
+2021-04-15,Chai Nat,0.0,,,3.0
+2021-04-15,Chaiyaphum,3.0,,,9.0
+2021-04-15,Chanthaburi,6.0,,,6.0
+2021-04-15,Chiang Mai,278.0,,,1.0
+2021-04-15,Chiang Rai,0.0,,,1.0
+2021-04-15,Chonburi,98.0,,,6.0
+2021-04-15,Chumphon,7.0,,,11.0
+2021-04-15,Kalasin,6.0,,,7.0
+2021-04-15,Kamphaeng Phet,1.0,,,3.0
+2021-04-15,Kanchanaburi,5.0,,,5.0
+2021-04-15,Khon Kaen,18.0,,,7.0
+2021-04-15,Krabi,5.0,,,11.0
+2021-04-15,Lampang,0.0,,,1.0
+2021-04-15,Lamphun,30.0,,,1.0
+2021-04-15,Loei,1.0,,,8.0
+2021-04-15,Lopburi,6.0,,,4.0
+2021-04-15,Mae Hong Son,6.0,,,1.0
+2021-04-15,Maha Sarakham,4.0,,,7.0
+2021-04-15,Mukdahan,1.0,,,8.0
+2021-04-15,Nakhon Nayok,2.0,,,4.0
+2021-04-15,Nakhon Pathom,17.0,,,5.0
+2021-04-15,Nakhon Phanom,10.0,,,8.0
+2021-04-15,Nakhon Ratchasima,0.0,,,9.0
+2021-04-15,Nakhon Sawan,36.0,,,3.0
+2021-04-15,Nakhon Si Thammarat,1.0,,,11.0
+2021-04-15,Nan,0.0,,,1.0
+2021-04-15,Narathiwat,19.0,,,12.0
+2021-04-15,Nong Bua Lamphu,4.0,,,8.0
+2021-04-15,Nong Khai,0.0,,,8.0
+2021-04-15,Nonthaburi,36.0,,,4.0
+2021-04-15,Pathum Thani,38.0,,,4.0
+2021-04-15,Pattani,0.0,,,12.0
+2021-04-15,Phang Nga,2.0,,,11.0
+2021-04-15,Phatthalung,0.0,,,12.0
+2021-04-15,Phayao,0.0,,,1.0
+2021-04-15,Phetchabun,5.0,,,2.0
+2021-04-15,Phichit,0.0,,,3.0
+2021-04-15,Phitsanulok,35.0,,,2.0
+2021-04-15,Phra Nakhon Si Ayutthaya,25.0,,,4.0
+2021-04-15,Phrae,0.0,,,1.0
+2021-04-15,Phuket,14.0,,,11.0
+2021-04-15,Prachinburi,5.0,,,6.0
+2021-04-15,Prachuap Khiri Khan,98.0,,,5.0
+2021-04-15,Ratchaburi,13.0,,,5.0
+2021-04-15,Rayong,23.0,,,6.0
+2021-04-15,Roi Et,2.0,,,7.0
+2021-04-15,Sa Kaeo,17.0,,,6.0
+2021-04-15,Sakon Nakhon,2.0,,,8.0
+2021-04-15,Samut Prakan,24.0,,,6.0
+2021-04-15,Samut Sakhon,46.0,,,5.0
+2021-04-15,Samut Songkhram,2.0,,,5.0
+2021-04-15,Saraburi,7.0,,,4.0
+2021-04-15,Sing Buri,4.0,,,4.0
+2021-04-15,Sisaket,0.0,,,10.0
+2021-04-15,Songkhla,18.0,,,12.0
+2021-04-15,Sukhothai,2.0,,,2.0
+2021-04-15,Suphan Buri,21.0,,,5.0
+2021-04-15,Surat Thani,13.0,,,11.0
+2021-04-15,Surin,4.0,,,9.0
+2021-04-15,Tak,5.0,,,2.0
+2021-04-15,Trang,1.0,,,12.0
+2021-04-15,Trat,1.0,,,6.0
+2021-04-15,Ubon Ratchathani,29.0,,,10.0
+2021-04-15,Udon Thani,17.0,,,8.0
+2021-04-15,Uthai Thani,0.0,,,3.0
+2021-04-15,Uttaradit,5.0,,,2.0
+2021-04-15,Yala,2.0,,,12.0
+2021-04-15,Yasothon,2.0,,,10.0
