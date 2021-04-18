@@ -1,4 +1,27 @@
 Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
+2021-01-09,Ang Thong,18.0,,,4.0
+2021-01-09,Bangkok,31.0,,,13.0
+2021-01-09,Chai Nat,0.0,,,3.0
+2021-01-09,Chaiyaphum,0.0,,,9.0
+2021-01-09,Chanthaburi,3.0,,,6.0
+2021-01-09,Chonburi,40.0,,,6.0
+2021-01-09,Krabi,0.0,,,11.0
+2021-01-09,Loei,1.0,,,8.0
+2021-01-09,Nakhon Pathom,1.0,,,5.0
+2021-01-09,Nakhon Ratchasima,0.0,,,9.0
+2021-01-09,Nonthaburi,4.0,,,4.0
+2021-01-09,Pathum Thani,1.0,,,4.0
+2021-01-09,Phetchabun,0.0,,,2.0
+2021-01-09,Phichit,0.0,,,3.0
+2021-01-09,Phra Nakhon Si Ayutthaya,6.0,,,4.0
+2021-01-09,Prachinburi,1.0,,,6.0
+2021-01-09,Ratchaburi,1.0,,,5.0
+2021-01-09,Rayong,2.0,,,6.0
+2021-01-09,Samut Prakan,29.0,,,6.0
+2021-01-09,Samut Sakhon,46.0,,,5.0
+2021-01-09,Samut Songkhram,0.0,,,5.0
+2021-01-09,Suphan Buri,0.0,,,5.0
+2021-01-09,Trat,1.0,,,6.0
 2021-01-10,Ang Thong,2.0,,,4.0
 2021-01-10,Bangkok,22.0,,,13.0
 2021-01-10,Chai Nat,0.0,,,3.0
@@ -22,29 +45,65 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-01-10,Samut Songkhram,1.0,,,5.0
 2021-01-10,Suphan Buri,1.0,,,5.0
 2021-01-10,Trat,0.0,,,6.0
+2021-01-11,Amnat Charoen,0.0,,,10.0
 2021-01-11,Ang Thong,19.0,,,4.0
 2021-01-11,Bangkok,37.0,,,13.0
+2021-01-11,Buriram,0.0,,,9.0
+2021-01-11,Chachoengsao,0.0,,,6.0
 2021-01-11,Chai Nat,0.0,,,3.0
 2021-01-11,Chaiyaphum,0.0,,,9.0
 2021-01-11,Chanthaburi,2.0,,,6.0
+2021-01-11,Chiang Mai,2.0,,,1.0
 2021-01-11,Chonburi,20.0,,,6.0
+2021-01-11,Kamphaeng Phet,0.0,,,3.0
+2021-01-11,Kanchanaburi,1.0,,,5.0
+2021-01-11,Khon Kaen,0.0,,,7.0
 2021-01-11,Krabi,0.0,,,11.0
+2021-01-11,Lampang,0.0,,,1.0
+2021-01-11,Lamphun,0.0,,,1.0
 2021-01-11,Loei,0.0,,,8.0
+2021-01-11,Lopburi,0.0,,,4.0
+2021-01-11,Maha Sarakham,0.0,,,7.0
+2021-01-11,Nakhon Nayok,0.0,,,4.0
 2021-01-11,Nakhon Pathom,0.0,,,5.0
 2021-01-11,Nakhon Ratchasima,0.0,,,9.0
+2021-01-11,Nakhon Sawan,1.0,,,3.0
+2021-01-11,Nakhon Si Thammarat,0.0,,,11.0
+2021-01-11,Nan,0.0,,,1.0
+2021-01-11,Narathiwat,0.0,,,12.0
+2021-01-11,Nong Bua Lamphu,0.0,,,8.0
+2021-01-11,Nong Khai,0.0,,,8.0
 2021-01-11,Nonthaburi,36.0,,,4.0
 2021-01-11,Pathum Thani,1.0,,,4.0
 2021-01-11,Phetchabun,0.0,,,2.0
 2021-01-11,Phichit,0.0,,,3.0
+2021-01-11,Phitsanulok,0.0,,,2.0
 2021-01-11,Phra Nakhon Si Ayutthaya,3.0,,,4.0
+2021-01-11,Phuket,0.0,,,11.0
 2021-01-11,Prachinburi,0.0,,,6.0
+2021-01-11,Prachuap Khiri Khan,0.0,,,5.0
+2021-01-11,Ranong,0.0,,,11.0
 2021-01-11,Ratchaburi,0.0,,,5.0
 2021-01-11,Rayong,11.0,,,6.0
+2021-01-11,Roi Et,0.0,,,7.0
+2021-01-11,Sa Kaeo,0.0,,,6.0
 2021-01-11,Samut Prakan,8.0,,,6.0
 2021-01-11,Samut Sakhon,80.0,,,5.0
 2021-01-11,Samut Songkhram,0.0,,,5.0
+2021-01-11,Saraburi,0.0,,,4.0
+2021-01-11,Satun,0.0,,,12.0
+2021-01-11,Sing Buri,2.0,,,4.0
+2021-01-11,Songkhla,0.0,,,12.0
+2021-01-11,Sukhothai,0.0,,,2.0
 2021-01-11,Suphan Buri,0.0,,,5.0
+2021-01-11,Surat Thani,0.0,,,11.0
+2021-01-11,Surin,0.0,,,9.0
+2021-01-11,Tak,0.0,,,2.0
+2021-01-11,Trang,0.0,,,12.0
 2021-01-11,Trat,0.0,,,6.0
+2021-01-11,Ubon Ratchathani,1.0,,,10.0
+2021-01-11,Udon Thani,0.0,,,8.0
+2021-01-11,Uttaradit,0.0,,,2.0
 2021-01-12,Amnat Charoen,0.0,,,10.0
 2021-01-12,Ang Thong,8.0,,,4.0
 2021-01-12,Bangkok,32.0,,,13.0
@@ -134,6 +193,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-01-13,Nong Khai,1.0,,,8.0
 2021-01-13,Nonthaburi,2.0,,,4.0
 2021-01-13,Pathum Thani,15.0,,,4.0
+2021-01-13,Phatthalung,0.0,,,12.0
 2021-01-13,Phetchabun,0.0,,,2.0
 2021-01-13,Phichit,0.0,,,3.0
 2021-01-13,Phitsanulok,1.0,,,2.0
@@ -304,6 +364,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-01-16,Maha Sarakham,0.0,,,7.0
 2021-01-16,Nakhon Nayok,0.0,,,4.0
 2021-01-16,Nakhon Pathom,0.0,,,5.0
+2021-01-16,Nakhon Phanom,0.0,,,8.0
 2021-01-16,Nakhon Ratchasima,0.0,,,9.0
 2021-01-16,Nakhon Sawan,0.0,,,3.0
 2021-01-16,Nakhon Si Thammarat,0.0,,,11.0
@@ -352,6 +413,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-01-17,Chaiyaphum,0.0,,,9.0
 2021-01-17,Chanthaburi,0.0,,,6.0
 2021-01-17,Chiang Mai,0.0,,,1.0
+2021-01-17,Chiang Rai,0.0,,,1.0
 2021-01-17,Chonburi,1.0,,,6.0
 2021-01-17,Kamphaeng Phet,0.0,,,3.0
 2021-01-17,Kanchanaburi,0.0,,,5.0
@@ -730,6 +792,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-01-23,Khon Kaen,0.0,,,7.0
 2021-01-23,Krabi,0.0,,,11.0
 2021-01-23,Lampang,0.0,,,1.0
+2021-01-23,Lamphun,0.0,,,1.0
 2021-01-23,Loei,0.0,,,8.0
 2021-01-23,Lopburi,0.0,,,4.0
 2021-01-23,Maha Sarakham,0.0,,,7.0
@@ -1269,6 +1332,67 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-01-31,Ubon Ratchathani,0.0,,,10.0
 2021-01-31,Udon Thani,0.0,,,8.0
 2021-01-31,Uttaradit,0.0,,,2.0
+2021-02-01,Amnat Charoen,0.0,,,10.0
+2021-02-01,Ang Thong,0.0,,,4.0
+2021-02-01,Bangkok,10.0,,,13.0
+2021-02-01,Buriram,0.0,,,9.0
+2021-02-01,Chachoengsao,0.0,,,6.0
+2021-02-01,Chai Nat,0.0,,,3.0
+2021-02-01,Chaiyaphum,0.0,,,9.0
+2021-02-01,Chanthaburi,0.0,,,6.0
+2021-02-01,Chiang Mai,0.0,,,1.0
+2021-02-01,Chiang Rai,0.0,,,1.0
+2021-02-01,Chonburi,0.0,,,6.0
+2021-02-01,Kanchanaburi,0.0,,,5.0
+2021-02-01,Khon Kaen,0.0,,,7.0
+2021-02-01,Krabi,0.0,,,11.0
+2021-02-01,Lampang,0.0,,,1.0
+2021-02-01,Lamphun,0.0,,,1.0
+2021-02-01,Loei,0.0,,,8.0
+2021-02-01,Lopburi,0.0,,,4.0
+2021-02-01,Maha Sarakham,6.0,,,7.0
+2021-02-01,Nakhon Nayok,0.0,,,4.0
+2021-02-01,Nakhon Pathom,0.0,,,5.0
+2021-02-01,Nakhon Phanom,0.0,,,8.0
+2021-02-01,Nakhon Ratchasima,0.0,,,9.0
+2021-02-01,Nakhon Sawan,0.0,,,3.0
+2021-02-01,Nakhon Si Thammarat,0.0,,,11.0
+2021-02-01,Nan,0.0,,,1.0
+2021-02-01,Narathiwat,0.0,,,12.0
+2021-02-01,Nong Bua Lamphu,0.0,,,8.0
+2021-02-01,Nong Khai,0.0,,,8.0
+2021-02-01,Nonthaburi,0.0,,,4.0
+2021-02-01,Pathum Thani,0.0,,,4.0
+2021-02-01,Phatthalung,0.0,,,12.0
+2021-02-01,Phetchabun,0.0,,,2.0
+2021-02-01,Phichit,0.0,,,3.0
+2021-02-01,Phitsanulok,0.0,,,2.0
+2021-02-01,Phra Nakhon Si Ayutthaya,0.0,,,4.0
+2021-02-01,Phuket,0.0,,,11.0
+2021-02-01,Prachinburi,0.0,,,6.0
+2021-02-01,Prachuap Khiri Khan,0.0,,,5.0
+2021-02-01,Ranong,0.0,,,11.0
+2021-02-01,Ratchaburi,2.0,,,5.0
+2021-02-01,Rayong,0.0,,,6.0
+2021-02-01,Roi Et,0.0,,,7.0
+2021-02-01,Sa Kaeo,0.0,,,6.0
+2021-02-01,Samut Prakan,0.0,,,6.0
+2021-02-01,Samut Sakhon,814.0,,,5.0
+2021-02-01,Samut Songkhram,0.0,,,5.0
+2021-02-01,Saraburi,0.0,,,4.0
+2021-02-01,Satun,0.0,,,12.0
+2021-02-01,Sing Buri,0.0,,,4.0
+2021-02-01,Songkhla,0.0,,,12.0
+2021-02-01,Sukhothai,0.0,,,2.0
+2021-02-01,Suphan Buri,0.0,,,5.0
+2021-02-01,Surat Thani,0.0,,,11.0
+2021-02-01,Surin,0.0,,,9.0
+2021-02-01,Tak,0.0,,,2.0
+2021-02-01,Trang,0.0,,,12.0
+2021-02-01,Trat,0.0,,,6.0
+2021-02-01,Ubon Ratchathani,0.0,,,10.0
+2021-02-01,Udon Thani,0.0,,,8.0
+2021-02-01,Uttaradit,0.0,,,2.0
 2021-02-02,Amnat Charoen,0.0,,,10.0
 2021-02-02,Ang Thong,0.0,,,4.0
 2021-02-02,Bangkok,29.0,,,13.0
@@ -1463,6 +1587,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-02-05,Chiang Mai,0.0,,,1.0
 2021-02-05,Chiang Rai,0.0,,,1.0
 2021-02-05,Chonburi,0.0,,,6.0
+2021-02-05,Kamphaeng Phet,0.0,,,3.0
 2021-02-05,Kanchanaburi,0.0,,,5.0
 2021-02-05,Khon Kaen,0.0,,,7.0
 2021-02-05,Krabi,0.0,,,11.0
@@ -2405,6 +2530,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-02-20,Pathum Thani,25.0,,,4.0
 2021-02-20,Phatthalung,0.0,,,12.0
 2021-02-20,Phetchabun,0.0,,,2.0
+2021-02-20,Phetchaburi,0.0,,,5.0
 2021-02-20,Phichit,0.0,,,3.0
 2021-02-20,Phitsanulok,0.0,,,2.0
 2021-02-20,Phra Nakhon Si Ayutthaya,0.0,,,4.0
@@ -2816,6 +2942,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-02-27,Chiang Mai,0.0,,,1.0
 2021-02-27,Chiang Rai,0.0,,,1.0
 2021-02-27,Chonburi,0.0,,,6.0
+2021-02-27,Kamphaeng Phet,0.0,,,3.0
 2021-02-27,Kanchanaburi,0.0,,,5.0
 2021-02-27,Khon Kaen,0.0,,,7.0
 2021-02-27,Krabi,0.0,,,11.0
@@ -3215,6 +3342,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-05,Pathum Thani,8.0,,,4.0
 2021-03-05,Phatthalung,0.0,,,12.0
 2021-03-05,Phetchabun,0.0,,,2.0
+2021-03-05,Phetchaburi,0.0,,,5.0
 2021-03-05,Phichit,0.0,,,3.0
 2021-03-05,Phitsanulok,0.0,,,2.0
 2021-03-05,Phra Nakhon Si Ayutthaya,0.0,,,4.0
@@ -3347,6 +3475,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-07,Phra Nakhon Si Ayutthaya,1.0,,,4.0
 2021-03-07,Phuket,0.0,,,11.0
 2021-03-07,Prachinburi,0.0,,,6.0
+2021-03-07,Prachuap Khiri Khan,0.0,,,5.0
 2021-03-07,Ranong,0.0,,,11.0
 2021-03-07,Ratchaburi,0.0,,,5.0
 2021-03-07,Rayong,0.0,,,6.0
@@ -3743,6 +3872,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-13,Saraburi,0.0,,,4.0
 2021-03-13,Satun,0.0,,,12.0
 2021-03-13,Sing Buri,0.0,,,4.0
+2021-03-13,Sisaket,0.0,,,10.0
 2021-03-13,Songkhla,0.0,,,12.0
 2021-03-13,Sukhothai,0.0,,,2.0
 2021-03-13,Suphan Buri,0.0,,,5.0
@@ -3775,6 +3905,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-14,Loei,0.0,,,8.0
 2021-03-14,Lopburi,0.0,,,4.0
 2021-03-14,Maha Sarakham,0.0,,,7.0
+2021-03-14,Mukdahan,0.0,,,8.0
 2021-03-14,Nakhon Nayok,0.0,,,4.0
 2021-03-14,Nakhon Pathom,9.0,,3.0,5.0
 2021-03-14,Nakhon Phanom,0.0,,,8.0
@@ -3952,6 +4083,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-16,Ubon Ratchathani,0.0,,,10.0
 2021-03-16,Udon Thani,0.0,,,8.0
 2021-03-16,Uttaradit,0.0,,,2.0
+2021-03-16,Yasothon,0.0,,,10.0
 2021-03-17,All,,163.0,79.0,
 2021-03-17,Amnat Charoen,0.0,,,10.0
 2021-03-17,Ang Thong,0.0,,,4.0
@@ -4127,7 +4259,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-19,Pathum Thani,5.0,3.0,2.0,4.0
 2021-03-19,Phatthalung,0.0,,,12.0
 2021-03-19,Phetchabun,0.0,,,2.0
-2021-03-19,Phetchaburi,,2.0,8.0,5.0
+2021-03-19,Phetchaburi,10.0,2.0,8.0,5.0
 2021-03-19,Phichit,0.0,,,3.0
 2021-03-19,Phitsanulok,0.0,,,2.0
 2021-03-19,Phra Nakhon Si Ayutthaya,2.0,,,4.0
@@ -4507,6 +4639,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-25,Chiang Mai,0.0,,,1.0
 2021-03-25,Chiang Rai,0.0,,,1.0
 2021-03-25,Chonburi,0.0,,,6.0
+2021-03-25,Kalasin,0.0,,,7.0
 2021-03-25,Kamphaeng Phet,0.0,,,3.0
 2021-03-25,Kanchanaburi,0.0,,,5.0
 2021-03-25,Khon Kaen,0.0,,,7.0
@@ -4599,6 +4732,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-03-26,Pathum Thani,1.0,1.0,,4.0
 2021-03-26,Phatthalung,0.0,,,12.0
 2021-03-26,Phetchabun,0.0,,,2.0
+2021-03-26,Phetchaburi,0.0,,,5.0
 2021-03-26,Phichit,0.0,,,3.0
 2021-03-26,Phitsanulok,0.0,,,2.0
 2021-03-26,Phra Nakhon Si Ayutthaya,0.0,,,4.0
@@ -4981,6 +5115,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-01,Chiang Mai,0.0,,,1.0
 2021-04-01,Chiang Rai,0.0,,,1.0
 2021-04-01,Chonburi,0.0,,,6.0
+2021-04-01,Chumphon,0.0,,,11.0
 2021-04-01,Kalasin,0.0,,,7.0
 2021-04-01,Kamphaeng Phet,0.0,,,3.0
 2021-04-01,Kanchanaburi,0.0,,,5.0
@@ -5352,10 +5487,12 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-06,Nonthaburi,1.0,,1.0,4.0
 2021-04-06,Pathum Thani,2.0,,2.0,4.0
 2021-04-06,Phatthalung,0.0,,,12.0
+2021-04-06,Phayao,0.0,,,1.0
 2021-04-06,Phetchabun,0.0,,,2.0
 2021-04-06,Phichit,0.0,,,3.0
 2021-04-06,Phitsanulok,0.0,,,2.0
 2021-04-06,Phra Nakhon Si Ayutthaya,1.0,,1.0,4.0
+2021-04-06,Phrae,0.0,,,1.0
 2021-04-06,Phuket,0.0,,,11.0
 2021-04-06,Prachinburi,1.0,,1.0,6.0
 2021-04-06,Prachuap Khiri Khan,0.0,,,5.0
@@ -5364,6 +5501,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-06,Rayong,0.0,,,6.0
 2021-04-06,Roi Et,0.0,,,7.0
 2021-04-06,Sa Kaeo,2.0,2.0,,6.0
+2021-04-06,Sakon Nakhon,0.0,,,8.0
 2021-04-06,Samut Prakan,20.0,1.0,19.0,6.0
 2021-04-06,Samut Sakhon,7.0,,7.0,5.0
 2021-04-06,Samut Songkhram,0.0,,,5.0
@@ -5381,6 +5519,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-06,Trat,0.0,,,6.0
 2021-04-06,Ubon Ratchathani,0.0,,,10.0
 2021-04-06,Udon Thani,0.0,,,8.0
+2021-04-06,Uthai Thani,0.0,,,3.0
 2021-04-06,Uttaradit,0.0,,,2.0
 2021-04-06,Yasothon,0.0,,,10.0
 2021-04-07,All,,153.0,174.0,
@@ -5388,6 +5527,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-07,Ang Thong,0.0,,,4.0
 2021-04-07,Ayutthaya,,,1.0,4.0
 2021-04-07,Bangkok,216.0,133.0,83.0,13.0
+2021-04-07,Bueng Kan,0.0,,,8.0
 2021-04-07,Buriram,0.0,,,9.0
 2021-04-07,Chachoengsao,0.0,,,6.0
 2021-04-07,Chai Nat,0.0,,,3.0
@@ -5406,6 +5546,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-07,Lamphun,0.0,,,1.0
 2021-04-07,Loei,0.0,,,8.0
 2021-04-07,Lopburi,0.0,,,4.0
+2021-04-07,Mae Hong Son,0.0,,,1.0
 2021-04-07,Maha Sarakham,0.0,,,7.0
 2021-04-07,Mukdahan,0.0,,,8.0
 2021-04-07,Nakhon Nayok,0.0,,,4.0
@@ -5466,7 +5607,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-08,Buriram,2.0,,2.0,9.0
 2021-04-08,Chachoengsao,1.0,,1.0,6.0
 2021-04-08,Chai Nat,0.0,,,3.0
-2021-04-08,Chaiyaphum,2.0,,2.0,9.0
+2021-04-08,Chaiyaphum,0.0,,2.0,9.0
 2021-04-08,Chanthaburi,0.0,,,6.0
 2021-04-08,Chiang Mai,6.0,1.0,5.0,1.0
 2021-04-08,Chiang Rai,1.0,,1.0,1.0
@@ -5496,6 +5637,8 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-08,Nong Khai,0.0,,,8.0
 2021-04-08,Nonthaburi,18.0,,18.0,4.0
 2021-04-08,Pathum Thani,8.0,,8.0,4.0
+2021-04-08,Pattani,0.0,,,12.0
+2021-04-08,Phang Nga,0.0,,,11.0
 2021-04-08,Phatthalung,0.0,,,12.0
 2021-04-08,Phayao,0.0,,,1.0
 2021-04-08,Phetchabun,0.0,,,2.0
@@ -5508,7 +5651,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-08,Prachuap Khiri Khan,14.0,,14.0,5.0
 2021-04-08,Ranong,0.0,,,11.0
 2021-04-08,Ratchaburi,0.0,,,5.0
-2021-04-08,Rayong,1.0,,1.0,6.0
+2021-04-08,Rayong,0.0,,1.0,6.0
 2021-04-08,Roi Et,0.0,,,7.0
 2021-04-08,Sa Kaeo,14.0,,14.0,6.0
 2021-04-08,Sakon Nakhon,0.0,,,8.0
@@ -5755,6 +5898,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-11,Udon Thani,6.0,,,8.0
 2021-04-11,Uthai Thani,1.0,,,3.0
 2021-04-11,Uttaradit,3.0,,,2.0
+2021-04-11,Yala,0.0,,,12.0
 2021-04-11,Yasothon,1.0,,,10.0
 2021-04-12,Amnat Charoen,2.0,,,10.0
 2021-04-12,Ang Thong,4.0,,,4.0
@@ -5798,6 +5942,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-12,Phatthalung,0.0,,,12.0
 2021-04-12,Phayao,0.0,,,1.0
 2021-04-12,Phetchabun,1.0,,,2.0
+2021-04-12,Phetchaburi,13.0,,,5.0
 2021-04-12,Phichit,2.0,,,3.0
 2021-04-12,Phitsanulok,6.0,,,2.0
 2021-04-12,Phra Nakhon Si Ayutthaya,18.0,,,4.0
@@ -5805,6 +5950,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-12,Phuket,16.0,,,11.0
 2021-04-12,Prachinburi,6.0,,,6.0
 2021-04-12,Prachuap Khiri Khan,52.0,,,5.0
+2021-04-12,Ranong,0.0,,,11.0
 2021-04-12,Ratchaburi,7.0,,,5.0
 2021-04-12,Rayong,31.0,,,6.0
 2021-04-12,Roi Et,3.0,,,7.0
@@ -5814,6 +5960,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-12,Samut Sakhon,25.0,,,5.0
 2021-04-12,Samut Songkhram,0.0,,,5.0
 2021-04-12,Saraburi,4.0,,,4.0
+2021-04-12,Satun,0.0,,,12.0
 2021-04-12,Sing Buri,0.0,,,4.0
 2021-04-12,Sisaket,2.0,,,10.0
 2021-04-12,Songkhla,4.0,,,12.0
@@ -5942,7 +6089,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Health District Number
 2021-04-14,Narathiwat,8.0,,,12.0
 2021-04-14,Nong Bua Lamphu,3.0,,,8.0
 2021-04-14,Nong Khai,0.0,,,8.0
-2021-04-14,Nonthaburi,9.0,,,4.0
+2021-04-14,Nonthaburi,69.0,,,4.0
 2021-04-14,Pathum Thani,2.0,,,4.0
 2021-04-14,Pattani,3.0,,,12.0
 2021-04-14,Phang Nga,3.0,,,11.0
