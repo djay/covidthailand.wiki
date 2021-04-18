@@ -50,9 +50,11 @@ The PUI's follow the testing numbers reasonably well (except for April and Jan w
 
 # How many confirmed cases and positive tests?
 
-You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. From the situation reports you can also get a breakdown of cases.
+You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
 [[ cases.png ]] 
+
+From the situation reports you can also get a breakdown of cases that helps us understand what is going on
 
 [[ cases_types_all.png ]] 
 
