@@ -54,7 +54,7 @@ You'd think this number would be the easiest to get and understand but there see
 
 [[ cases.png ]] 
 
-[[ cases_types.png ]] 
+[[ cases_types_all.png ]] 
 
 ## April: Why so many more positive results than confirmed cases?
 
