@@ -1,20 +1,23 @@
-# Thailand covid testing numbers
 
-Numbers are taken from ddc.moph.go.th to try to answer a few questions.
+# Understanding Thailands Covid Positive Rate
+This is the rabbit hole I went down to answer the question, what is thailands positive rate and how much testing is actually happening. The end result is a [daily automated scrape of all the various sources of Covid data](https://github.com/djay/covidthailand) combined and downloadable for you convenience. 
 
-The graphs are updated at 22:00 UTC+7 each night (if this badge is Green [![CI](https://github.com/djay/covidthailand/actions/workflows/main.yml/badge.svg)](https://github.com/djay/covidthailand/actions/workflows/main.yml))
+My conclusions are
+- There isn't a 100% reliable positive rate that can be used
+- Testing number reported in situation reports is actually just the PUI number not tests.
+- Only PCR testing data is available and cases have been confirmed in the past without PCR tests. It's unclear if this will continue to be the case. There is however an argument that proactive testing shouldn't be included in a positive rate as its not random.
+- Positive rate should tell you if enough testing is happening but if the sick aren't equally likely to get tested then it becomes less of a useful measure.
+- Thailand 2nd wave occurred in part because of groups that were less likely to get tested (Migrant workers)
+- Not all provinces have the same positive rate, esp over time.
 
-
-# How much Covid testing is Thailand doing?
-
-This was the original question I wanted to answer. There was people saying there were few cases because there was little testing. This seemed unlikely because even if there was little free testing, private testing has been widely available and also due to universal health care the very sick would end up in hospital and most likely get tested. But still, better to see the real numbers.
+[[positivity_2.png]]
 
 ## PUI Counts
 
 I'd long suspected PUI counts is a good proxy for testing numbers. PUI stands for Person Under Investigation and represents someone MOPH has determined is a high risk of having Covid. There is a formal criteria which is available and is a mix of symptoms and who you have had contact with. 
 Then I started seeing Test numbers appear next to daily PUI numbers so I started by trying find an existing graph or data source for these daily reported numbers. MOPH apis don't report this. Just cases, deaths, hospitalisations and recoveries. Turns out that there is a daily situation report in PDF format with tables a cumulative PUI number among other data. There are Thai versions and English translations (delayed by a few days). I'm parsing both getting numbers back to April 2020. 
 
-[[ tests.png ]]
+[[tested_pui.png]]
 
 It turns out the "Tests" number in the situation reports is unlikely to mean "Tests Performed" but rather a measure of the number people tested including those who did not meet PUI criteria. This number is not very useful as it seems to just be the daily PUI number with a couple of dumps additional numbers mid year (possibly everyone privately tested up to that point). 
 
@@ -22,7 +25,7 @@ It turns out the "Tests" number in the situation reports is unlikely to mean "Te
 
 After this I discovered OurWorldInData was also graphing Thailand testing data. However at that time it was at least a month out of date.
 
-[![OurWorldInData Thailand Tests](blob:https://ourworldindata.org/3a031a53-b416-49e8-b11b-c78e4912b2d3)](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
+[Our World in Data Testing Graphs](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
 
 
 After talking to OurWorldInData about if they could use the PUI numbers instead to get more up to date testing data they said that MOPH had made available an XLSX on their site previously that had actual testing data and this is what they preferred to use.
@@ -31,9 +34,12 @@ Note they are using the XLSX data which is turns out is only the public testing 
 
 A few days later they let me know the XLSX data was available again and updated.
 
+
 ## MOPH Testing data
 
 Next I parsed the XLSX with testing data from the MOPH shared folder. It contains a Pos number (presumably Positive test results) and a Total number (presumably total number of tests performed. In also also numbers for data that didn't have an assigned date up until the 3rd April. In the tests graph above I've included this data by distributing it relative to existing data before the 3rd of April.
+
+[[ tests.png ]]
 
 Next I discovered there was additional testing information is a series of powerpoints (in both PPTX and PDF formats). This broke the tests down by health area and by private vs public. It also includes information of which hospitals performed the tests (not yet parsed). Due to missing files I ended up having to parse all these different formats.
 
@@ -61,17 +67,22 @@ During the second wave positive results and cases were closer up until early Feb
 There are few possibilities
 - Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
    - The MOPH testing data seems to only be for PCR tests
+   - There is news reports where the governor of Samut Sakhon refers to using blood tests to save money.
 - Antigen tests were used and these aren't included in the testing data
 - Pooled PCR tests with "group test" setup
    - for example https://www.smarterbetter.design/origamiassays
    - Would result in less positive test results than confirmed cases if test data strictly reported tests rather than people tested.
 - PCR tests were used but for some reason not included.
 
+At the moment my conclusion is that most likely antibody tests were used for large amounts of the proactive testing in SS.
+
 This means a few things
 - the positive rate isn't accurate for feb
 - if antibody tests were used this would be unusual to confirm a case without an additional PCR test
 - if antibody tests were used the confirmed cases are not correct. Historical cases could have occurred months earlier
 - if antigen tests were used and not verified using PCR then this could have been done to save money. The positive rate is still inaccurate.
+- There is an argument that proactive testing should be excluded from a positive rate for example, as a positive rate is meant to represent a random sampling to show what the likelihood of finding more if you tested more. Proactive testing isn't random. It's generally done when you know there is a cluster and are expecting to find lots of cases in a specific location. 
+- Our world in data exclude proactive testing for this reason
 
 # Is enough testing being done (Positive Rate)?
 
@@ -88,7 +99,6 @@ Since we aren't sure on the confirmed cases in April or the positive test data i
 
 
 Note OurWorldInData seems to be [using both the public and private testing date to determine their positive rate for thailand](https://ourworldindata.org/coronavirus/country/thailand?country=~THA#are-countries-testing-enough-to-monitor-their-outbreak) 
-They are using the same testing data so they also show a better positive rate for the second wave than it is in reality.
 
 [[ positivity.png ]]
 
