@@ -58,6 +58,11 @@ From the situation reports you can also get a breakdown of cases that helps us u
 
 [[ cases_types_all.png ]] 
 
+From the test data by area we can see which areas have more cases than public positive test results.
+
+[[ cases_from_positives_area.png ]] 
+
+
 ## April: Why so many more positive results than confirmed cases?
 
 In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
@@ -105,7 +110,6 @@ Note OurWorldInData seems to be [using both the public and private testing date 
 [[ positivity.png ]]
 
 
-
 # Where is the testing happening?
 
 During the second wave there was a worry from some that testing was only happening in SS and known clusters. I discovered a source for that data so I've aggregated this over time.
@@ -114,13 +118,13 @@ This data is taken from the weekly summary of testing across the various Thailan
 The data seems to match against the public testing data totals so it seems likely private tests are not included.
 For the labelling of the [Thailand health districts](https://en.wikipedia.org/wiki/Healthcare_in_Thailand#Health_Districts) I am unsure on District 13 found in the data as I couldn't find a definition for it. I've assumed its Bangkok but this could be wrong.
 
-[[ tests_area.png ]]
+[[ tests_area_daily.png ]]
 
 # Where are the cases/positive results
 
 I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place. It's possible some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
 
-[[ pos_area.png ]]
+[[ pos_area_daily.png ]]
 
 As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
 
@@ -129,5 +133,7 @@ As previously noted this seems to be missing positive results and tests from Feb
 Positive rate is calculated as pos/tests for each area and then scaled according to the total positive rate for that time period.
 
 As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
+
+[[ positivity_area_unstacked_2.png ]]
 
 [[ positivity_area.png ]]
