@@ -1,6 +1,6 @@
 [
    {
-      "Date":"2020-01-12T00:00:00.000Z",
+      "Date":"2020-01-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -54,7 +54,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-17T00:00:00.000Z",
+      "Date":"2020-01-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -108,7 +108,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-22T00:00:00.000Z",
+      "Date":"2020-01-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -162,7 +162,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-24T00:00:00.000Z",
+      "Date":"2020-01-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -216,7 +216,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-25T00:00:00.000Z",
+      "Date":"2020-01-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -270,7 +270,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-26T00:00:00.000Z",
+      "Date":"2020-01-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -324,7 +324,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-28T00:00:00.000Z",
+      "Date":"2020-01-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -378,7 +378,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-01-31T00:00:00.000Z",
+      "Date":"2020-01-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -432,7 +432,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-04T00:00:00.000Z",
+      "Date":"2020-02-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -486,7 +486,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-08T00:00:00.000Z",
+      "Date":"2020-02-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -540,7 +540,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-11T00:00:00.000Z",
+      "Date":"2020-02-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -594,7 +594,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-15T00:00:00.000Z",
+      "Date":"2020-02-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -648,7 +648,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-17T00:00:00.000Z",
+      "Date":"2020-02-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -702,7 +702,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-25T00:00:00.000Z",
+      "Date":"2020-02-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -756,7 +756,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-26T00:00:00.000Z",
+      "Date":"2020-02-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -810,7 +810,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-28T00:00:00.000Z",
+      "Date":"2020-02-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -864,7 +864,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-02-29T00:00:00.000Z",
+      "Date":"2020-02-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -918,7 +918,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-02T00:00:00.000Z",
+      "Date":"2020-03-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -972,7 +972,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-05T00:00:00.000Z",
+      "Date":"2020-03-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1026,7 +1026,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-06T00:00:00.000Z",
+      "Date":"2020-03-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1080,7 +1080,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-07T00:00:00.000Z",
+      "Date":"2020-03-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1134,7 +1134,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-10T00:00:00.000Z",
+      "Date":"2020-03-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1188,7 +1188,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-11T00:00:00.000Z",
+      "Date":"2020-03-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1242,7 +1242,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-12T00:00:00.000Z",
+      "Date":"2020-03-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1296,7 +1296,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-13T00:00:00.000Z",
+      "Date":"2020-03-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1350,7 +1350,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-14T00:00:00.000Z",
+      "Date":"2020-03-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1404,7 +1404,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-15T00:00:00.000Z",
+      "Date":"2020-03-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -1458,7 +1458,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-16T00:00:00.000Z",
+      "Date":"2020-03-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1512,7 +1512,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-17T00:00:00.000Z",
+      "Date":"2020-03-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -1566,7 +1566,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-18T00:00:00.000Z",
+      "Date":"2020-03-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -1620,7 +1620,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-19T00:00:00.000Z",
+      "Date":"2020-03-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -1674,7 +1674,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-20T00:00:00.000Z",
+      "Date":"2020-03-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -1728,7 +1728,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-21T00:00:00.000Z",
+      "Date":"2020-03-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -1782,7 +1782,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-22T00:00:00.000Z",
+      "Date":"2020-03-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":4.0,
@@ -1836,7 +1836,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-23T00:00:00.000Z",
+      "Date":"2020-03-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -1890,7 +1890,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-24T00:00:00.000Z",
+      "Date":"2020-03-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -1944,7 +1944,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-25T00:00:00.000Z",
+      "Date":"2020-03-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -1998,7 +1998,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-26T00:00:00.000Z",
+      "Date":"2020-03-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -2052,7 +2052,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-27T00:00:00.000Z",
+      "Date":"2020-03-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":5.0,
@@ -2106,7 +2106,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-28T00:00:00.000Z",
+      "Date":"2020-03-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":8.0,
@@ -2160,7 +2160,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-29T00:00:00.000Z",
+      "Date":"2020-03-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -2214,7 +2214,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-30T00:00:00.000Z",
+      "Date":"2020-03-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":12.0,
@@ -2268,7 +2268,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-03-31T00:00:00.000Z",
+      "Date":"2020-03-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -2322,7 +2322,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-01T00:00:00.000Z",
+      "Date":"2020-04-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -2376,7 +2376,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-02T00:00:00.000Z",
+      "Date":"2020-04-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":9.0,
@@ -2430,7 +2430,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-03T00:00:00.000Z",
+      "Date":"2020-04-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -2484,7 +2484,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-04T00:00:00.000Z",
+      "Date":"2020-04-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -2538,7 +2538,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-05T00:00:00.000Z",
+      "Date":"2020-04-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":5.0,
@@ -2592,7 +2592,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-06T00:00:00.000Z",
+      "Date":"2020-04-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -2646,7 +2646,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-07T00:00:00.000Z",
+      "Date":"2020-04-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -2700,7 +2700,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-08T00:00:00.000Z",
+      "Date":"2020-04-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -2754,7 +2754,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-09T00:00:00.000Z",
+      "Date":"2020-04-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -2808,7 +2808,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-10T00:00:00.000Z",
+      "Date":"2020-04-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -2862,7 +2862,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-11T00:00:00.000Z",
+      "Date":"2020-04-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -2916,7 +2916,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-12T00:00:00.000Z",
+      "Date":"2020-04-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -2970,7 +2970,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-13T00:00:00.000Z",
+      "Date":"2020-04-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3024,7 +3024,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-14T00:00:00.000Z",
+      "Date":"2020-04-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3078,7 +3078,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-15T00:00:00.000Z",
+      "Date":"2020-04-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3132,7 +3132,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-16T00:00:00.000Z",
+      "Date":"2020-04-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3186,7 +3186,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-17T00:00:00.000Z",
+      "Date":"2020-04-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3240,7 +3240,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-18T00:00:00.000Z",
+      "Date":"2020-04-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3294,7 +3294,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-19T00:00:00.000Z",
+      "Date":"2020-04-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3348,7 +3348,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-20T00:00:00.000Z",
+      "Date":"2020-04-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3402,7 +3402,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-21T00:00:00.000Z",
+      "Date":"2020-04-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3456,7 +3456,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-22T00:00:00.000Z",
+      "Date":"2020-04-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3510,7 +3510,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-23T00:00:00.000Z",
+      "Date":"2020-04-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3564,7 +3564,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-24T00:00:00.000Z",
+      "Date":"2020-04-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3618,7 +3618,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-25T00:00:00.000Z",
+      "Date":"2020-04-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3672,7 +3672,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-26T00:00:00.000Z",
+      "Date":"2020-04-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3726,7 +3726,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-27T00:00:00.000Z",
+      "Date":"2020-04-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3780,7 +3780,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-28T00:00:00.000Z",
+      "Date":"2020-04-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3834,7 +3834,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-29T00:00:00.000Z",
+      "Date":"2020-04-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3888,7 +3888,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-04-30T00:00:00.000Z",
+      "Date":"2020-04-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3942,7 +3942,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-01T00:00:00.000Z",
+      "Date":"2020-05-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -3996,7 +3996,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-02T00:00:00.000Z",
+      "Date":"2020-05-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4050,7 +4050,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-03T00:00:00.000Z",
+      "Date":"2020-05-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4104,7 +4104,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-04T00:00:00.000Z",
+      "Date":"2020-05-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4158,7 +4158,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-05T00:00:00.000Z",
+      "Date":"2020-05-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4212,7 +4212,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-06T00:00:00.000Z",
+      "Date":"2020-05-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4266,7 +4266,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-07T00:00:00.000Z",
+      "Date":"2020-05-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4320,7 +4320,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-08T00:00:00.000Z",
+      "Date":"2020-05-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4374,7 +4374,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-09T00:00:00.000Z",
+      "Date":"2020-05-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4428,7 +4428,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-10T00:00:00.000Z",
+      "Date":"2020-05-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4482,7 +4482,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-11T00:00:00.000Z",
+      "Date":"2020-05-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4536,7 +4536,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-12T00:00:00.000Z",
+      "Date":"2020-05-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4590,7 +4590,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-14T00:00:00.000Z",
+      "Date":"2020-05-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -4644,7 +4644,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-15T00:00:00.000Z",
+      "Date":"2020-05-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4698,7 +4698,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-17T00:00:00.000Z",
+      "Date":"2020-05-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4752,7 +4752,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-18T00:00:00.000Z",
+      "Date":"2020-05-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4806,7 +4806,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-19T00:00:00.000Z",
+      "Date":"2020-05-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4860,7 +4860,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-20T00:00:00.000Z",
+      "Date":"2020-05-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4914,7 +4914,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-21T00:00:00.000Z",
+      "Date":"2020-05-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -4968,7 +4968,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-23T00:00:00.000Z",
+      "Date":"2020-05-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5022,7 +5022,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-25T00:00:00.000Z",
+      "Date":"2020-05-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5076,7 +5076,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-26T00:00:00.000Z",
+      "Date":"2020-05-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5130,7 +5130,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-27T00:00:00.000Z",
+      "Date":"2020-05-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5184,7 +5184,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-28T00:00:00.000Z",
+      "Date":"2020-05-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5238,7 +5238,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-29T00:00:00.000Z",
+      "Date":"2020-05-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5292,7 +5292,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-30T00:00:00.000Z",
+      "Date":"2020-05-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5346,7 +5346,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-05-31T00:00:00.000Z",
+      "Date":"2020-05-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5400,7 +5400,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-01T00:00:00.000Z",
+      "Date":"2020-06-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5454,7 +5454,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-02T00:00:00.000Z",
+      "Date":"2020-06-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5508,7 +5508,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-03T00:00:00.000Z",
+      "Date":"2020-06-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5562,7 +5562,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-04T00:00:00.000Z",
+      "Date":"2020-06-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5616,7 +5616,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-05T00:00:00.000Z",
+      "Date":"2020-06-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5670,7 +5670,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-06T00:00:00.000Z",
+      "Date":"2020-06-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5724,7 +5724,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-07T00:00:00.000Z",
+      "Date":"2020-06-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5778,7 +5778,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-08T00:00:00.000Z",
+      "Date":"2020-06-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5832,7 +5832,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-09T00:00:00.000Z",
+      "Date":"2020-06-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5886,7 +5886,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-10T00:00:00.000Z",
+      "Date":"2020-06-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5940,7 +5940,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-12T00:00:00.000Z",
+      "Date":"2020-06-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -5994,7 +5994,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-13T00:00:00.000Z",
+      "Date":"2020-06-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6048,7 +6048,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-14T00:00:00.000Z",
+      "Date":"2020-06-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6102,7 +6102,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-18T00:00:00.000Z",
+      "Date":"2020-06-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6156,7 +6156,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-19T00:00:00.000Z",
+      "Date":"2020-06-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6210,7 +6210,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-20T00:00:00.000Z",
+      "Date":"2020-06-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6264,7 +6264,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-21T00:00:00.000Z",
+      "Date":"2020-06-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6318,7 +6318,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-22T00:00:00.000Z",
+      "Date":"2020-06-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6372,7 +6372,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-23T00:00:00.000Z",
+      "Date":"2020-06-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6426,7 +6426,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-24T00:00:00.000Z",
+      "Date":"2020-06-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6480,7 +6480,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-26T00:00:00.000Z",
+      "Date":"2020-06-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6534,7 +6534,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-29T00:00:00.000Z",
+      "Date":"2020-06-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6588,7 +6588,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-06-30T00:00:00.000Z",
+      "Date":"2020-06-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6642,7 +6642,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-02T00:00:00.000Z",
+      "Date":"2020-07-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6696,7 +6696,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-03T00:00:00.000Z",
+      "Date":"2020-07-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6750,7 +6750,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-04T00:00:00.000Z",
+      "Date":"2020-07-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6804,7 +6804,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-05T00:00:00.000Z",
+      "Date":"2020-07-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6858,7 +6858,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-06T00:00:00.000Z",
+      "Date":"2020-07-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6912,7 +6912,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-08T00:00:00.000Z",
+      "Date":"2020-07-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -6966,7 +6966,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-09T00:00:00.000Z",
+      "Date":"2020-07-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7020,7 +7020,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-11T00:00:00.000Z",
+      "Date":"2020-07-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7074,7 +7074,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-12T00:00:00.000Z",
+      "Date":"2020-07-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7128,7 +7128,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-13T00:00:00.000Z",
+      "Date":"2020-07-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7182,7 +7182,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-14T00:00:00.000Z",
+      "Date":"2020-07-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7236,7 +7236,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-15T00:00:00.000Z",
+      "Date":"2020-07-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7290,7 +7290,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-16T00:00:00.000Z",
+      "Date":"2020-07-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7344,7 +7344,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-17T00:00:00.000Z",
+      "Date":"2020-07-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7398,7 +7398,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-18T00:00:00.000Z",
+      "Date":"2020-07-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7452,7 +7452,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-19T00:00:00.000Z",
+      "Date":"2020-07-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7506,7 +7506,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-20T00:00:00.000Z",
+      "Date":"2020-07-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7560,7 +7560,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-21T00:00:00.000Z",
+      "Date":"2020-07-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7614,7 +7614,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-22T00:00:00.000Z",
+      "Date":"2020-07-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7668,7 +7668,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-23T00:00:00.000Z",
+      "Date":"2020-07-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7722,7 +7722,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-24T00:00:00.000Z",
+      "Date":"2020-07-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7776,7 +7776,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-25T00:00:00.000Z",
+      "Date":"2020-07-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7830,7 +7830,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-26T00:00:00.000Z",
+      "Date":"2020-07-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7884,7 +7884,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-27T00:00:00.000Z",
+      "Date":"2020-07-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7938,7 +7938,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-28T00:00:00.000Z",
+      "Date":"2020-07-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -7992,7 +7992,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-29T00:00:00.000Z",
+      "Date":"2020-07-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8046,7 +8046,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-30T00:00:00.000Z",
+      "Date":"2020-07-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8100,7 +8100,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-07-31T00:00:00.000Z",
+      "Date":"2020-07-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8154,7 +8154,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-01T00:00:00.000Z",
+      "Date":"2020-08-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8208,7 +8208,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-02T00:00:00.000Z",
+      "Date":"2020-08-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8262,7 +8262,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-03T00:00:00.000Z",
+      "Date":"2020-08-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8316,7 +8316,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-04T00:00:00.000Z",
+      "Date":"2020-08-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8370,7 +8370,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-05T00:00:00.000Z",
+      "Date":"2020-08-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8424,7 +8424,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-06T00:00:00.000Z",
+      "Date":"2020-08-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8478,7 +8478,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-07T00:00:00.000Z",
+      "Date":"2020-08-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8532,7 +8532,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-08T00:00:00.000Z",
+      "Date":"2020-08-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8586,7 +8586,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-09T00:00:00.000Z",
+      "Date":"2020-08-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8640,7 +8640,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-12T00:00:00.000Z",
+      "Date":"2020-08-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8694,7 +8694,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-13T00:00:00.000Z",
+      "Date":"2020-08-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8748,7 +8748,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-14T00:00:00.000Z",
+      "Date":"2020-08-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8802,7 +8802,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-16T00:00:00.000Z",
+      "Date":"2020-08-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8856,7 +8856,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-17T00:00:00.000Z",
+      "Date":"2020-08-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8910,7 +8910,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-18T00:00:00.000Z",
+      "Date":"2020-08-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -8964,7 +8964,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-19T00:00:00.000Z",
+      "Date":"2020-08-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9018,7 +9018,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-20T00:00:00.000Z",
+      "Date":"2020-08-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9072,7 +9072,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-21T00:00:00.000Z",
+      "Date":"2020-08-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9126,7 +9126,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-23T00:00:00.000Z",
+      "Date":"2020-08-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9180,7 +9180,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-24T00:00:00.000Z",
+      "Date":"2020-08-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9234,7 +9234,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-25T00:00:00.000Z",
+      "Date":"2020-08-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9288,7 +9288,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-26T00:00:00.000Z",
+      "Date":"2020-08-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9342,7 +9342,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-27T00:00:00.000Z",
+      "Date":"2020-08-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9396,7 +9396,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-28T00:00:00.000Z",
+      "Date":"2020-08-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9450,7 +9450,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-29T00:00:00.000Z",
+      "Date":"2020-08-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9504,7 +9504,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-08-31T00:00:00.000Z",
+      "Date":"2020-08-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9558,7 +9558,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-01T00:00:00.000Z",
+      "Date":"2020-09-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9612,7 +9612,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-02T00:00:00.000Z",
+      "Date":"2020-09-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9666,7 +9666,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-03T00:00:00.000Z",
+      "Date":"2020-09-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9720,7 +9720,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-04T00:00:00.000Z",
+      "Date":"2020-09-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9774,7 +9774,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-05T00:00:00.000Z",
+      "Date":"2020-09-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9828,7 +9828,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-06T00:00:00.000Z",
+      "Date":"2020-09-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9882,7 +9882,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-07T00:00:00.000Z",
+      "Date":"2020-09-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9936,7 +9936,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-08T00:00:00.000Z",
+      "Date":"2020-09-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -9990,7 +9990,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-09T00:00:00.000Z",
+      "Date":"2020-09-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10044,7 +10044,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-10T00:00:00.000Z",
+      "Date":"2020-09-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10098,7 +10098,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-11T00:00:00.000Z",
+      "Date":"2020-09-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10152,7 +10152,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-12T00:00:00.000Z",
+      "Date":"2020-09-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10206,7 +10206,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-13T00:00:00.000Z",
+      "Date":"2020-09-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10260,7 +10260,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-14T00:00:00.000Z",
+      "Date":"2020-09-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10314,7 +10314,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-15T00:00:00.000Z",
+      "Date":"2020-09-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10368,7 +10368,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-16T00:00:00.000Z",
+      "Date":"2020-09-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10422,7 +10422,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-18T00:00:00.000Z",
+      "Date":"2020-09-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10476,7 +10476,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-19T00:00:00.000Z",
+      "Date":"2020-09-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10530,7 +10530,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-20T00:00:00.000Z",
+      "Date":"2020-09-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10584,7 +10584,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-22T00:00:00.000Z",
+      "Date":"2020-09-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10638,7 +10638,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-23T00:00:00.000Z",
+      "Date":"2020-09-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10692,7 +10692,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-24T00:00:00.000Z",
+      "Date":"2020-09-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10746,7 +10746,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-25T00:00:00.000Z",
+      "Date":"2020-09-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10800,7 +10800,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-26T00:00:00.000Z",
+      "Date":"2020-09-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10854,7 +10854,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-27T00:00:00.000Z",
+      "Date":"2020-09-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10908,7 +10908,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-28T00:00:00.000Z",
+      "Date":"2020-09-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -10962,7 +10962,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-29T00:00:00.000Z",
+      "Date":"2020-09-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11016,7 +11016,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-09-30T00:00:00.000Z",
+      "Date":"2020-09-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11070,7 +11070,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-01T00:00:00.000Z",
+      "Date":"2020-10-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11124,7 +11124,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-02T00:00:00.000Z",
+      "Date":"2020-10-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11178,7 +11178,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-03T00:00:00.000Z",
+      "Date":"2020-10-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11232,7 +11232,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-04T00:00:00.000Z",
+      "Date":"2020-10-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11286,7 +11286,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-05T00:00:00.000Z",
+      "Date":"2020-10-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11340,7 +11340,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-06T00:00:00.000Z",
+      "Date":"2020-10-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11394,7 +11394,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-07T00:00:00.000Z",
+      "Date":"2020-10-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11448,7 +11448,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-08T00:00:00.000Z",
+      "Date":"2020-10-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11502,7 +11502,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-09T00:00:00.000Z",
+      "Date":"2020-10-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11556,7 +11556,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-10T00:00:00.000Z",
+      "Date":"2020-10-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11610,7 +11610,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-11T00:00:00.000Z",
+      "Date":"2020-10-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11664,7 +11664,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-12T00:00:00.000Z",
+      "Date":"2020-10-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11718,7 +11718,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-13T00:00:00.000Z",
+      "Date":"2020-10-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11772,7 +11772,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-14T00:00:00.000Z",
+      "Date":"2020-10-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11826,7 +11826,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-15T00:00:00.000Z",
+      "Date":"2020-10-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11880,7 +11880,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-16T00:00:00.000Z",
+      "Date":"2020-10-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11934,7 +11934,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-17T00:00:00.000Z",
+      "Date":"2020-10-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -11988,7 +11988,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-18T00:00:00.000Z",
+      "Date":"2020-10-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12042,7 +12042,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-19T00:00:00.000Z",
+      "Date":"2020-10-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12096,7 +12096,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-20T00:00:00.000Z",
+      "Date":"2020-10-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12150,7 +12150,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-21T00:00:00.000Z",
+      "Date":"2020-10-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12204,7 +12204,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-22T00:00:00.000Z",
+      "Date":"2020-10-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12258,7 +12258,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-23T00:00:00.000Z",
+      "Date":"2020-10-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12312,7 +12312,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-24T00:00:00.000Z",
+      "Date":"2020-10-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12366,7 +12366,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-25T00:00:00.000Z",
+      "Date":"2020-10-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12420,7 +12420,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-26T00:00:00.000Z",
+      "Date":"2020-10-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12474,7 +12474,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-27T00:00:00.000Z",
+      "Date":"2020-10-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12528,7 +12528,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-28T00:00:00.000Z",
+      "Date":"2020-10-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12582,7 +12582,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-29T00:00:00.000Z",
+      "Date":"2020-10-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12636,7 +12636,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-30T00:00:00.000Z",
+      "Date":"2020-10-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12690,7 +12690,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-10-31T00:00:00.000Z",
+      "Date":"2020-10-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12744,7 +12744,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-01T00:00:00.000Z",
+      "Date":"2020-11-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12798,7 +12798,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-02T00:00:00.000Z",
+      "Date":"2020-11-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12852,7 +12852,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-03T00:00:00.000Z",
+      "Date":"2020-11-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12906,7 +12906,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-04T00:00:00.000Z",
+      "Date":"2020-11-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -12960,7 +12960,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-05T00:00:00.000Z",
+      "Date":"2020-11-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13014,7 +13014,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-06T00:00:00.000Z",
+      "Date":"2020-11-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13068,7 +13068,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-07T00:00:00.000Z",
+      "Date":"2020-11-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13122,7 +13122,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-08T00:00:00.000Z",
+      "Date":"2020-11-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13176,7 +13176,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-09T00:00:00.000Z",
+      "Date":"2020-11-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13230,7 +13230,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-10T00:00:00.000Z",
+      "Date":"2020-11-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13284,7 +13284,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-11T00:00:00.000Z",
+      "Date":"2020-11-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13338,7 +13338,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-12T00:00:00.000Z",
+      "Date":"2020-11-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13392,7 +13392,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-13T00:00:00.000Z",
+      "Date":"2020-11-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13446,7 +13446,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-14T00:00:00.000Z",
+      "Date":"2020-11-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13500,7 +13500,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-15T00:00:00.000Z",
+      "Date":"2020-11-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13554,7 +13554,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-16T00:00:00.000Z",
+      "Date":"2020-11-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13608,7 +13608,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-17T00:00:00.000Z",
+      "Date":"2020-11-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13662,7 +13662,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-18T00:00:00.000Z",
+      "Date":"2020-11-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13716,7 +13716,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-19T00:00:00.000Z",
+      "Date":"2020-11-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13770,7 +13770,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-20T00:00:00.000Z",
+      "Date":"2020-11-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13824,7 +13824,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-21T00:00:00.000Z",
+      "Date":"2020-11-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13878,7 +13878,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-22T00:00:00.000Z",
+      "Date":"2020-11-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13932,7 +13932,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-23T00:00:00.000Z",
+      "Date":"2020-11-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -13986,7 +13986,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-24T00:00:00.000Z",
+      "Date":"2020-11-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14040,7 +14040,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-25T00:00:00.000Z",
+      "Date":"2020-11-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14094,7 +14094,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-26T00:00:00.000Z",
+      "Date":"2020-11-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14148,7 +14148,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-27T00:00:00.000Z",
+      "Date":"2020-11-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14202,7 +14202,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-28T00:00:00.000Z",
+      "Date":"2020-11-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -14256,7 +14256,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-29T00:00:00.000Z",
+      "Date":"2020-11-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14310,7 +14310,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-11-30T00:00:00.000Z",
+      "Date":"2020-11-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -14364,7 +14364,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-01T00:00:00.000Z",
+      "Date":"2020-12-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14418,7 +14418,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-02T00:00:00.000Z",
+      "Date":"2020-12-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -14472,7 +14472,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-03T00:00:00.000Z",
+      "Date":"2020-12-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":3.0,
@@ -14526,7 +14526,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-04T00:00:00.000Z",
+      "Date":"2020-12-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":4.0,
@@ -14580,7 +14580,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-05T00:00:00.000Z",
+      "Date":"2020-12-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":5.0,
@@ -14634,7 +14634,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-06T00:00:00.000Z",
+      "Date":"2020-12-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -14688,7 +14688,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-07T00:00:00.000Z",
+      "Date":"2020-12-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":9.0,
@@ -14742,7 +14742,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-08T00:00:00.000Z",
+      "Date":"2020-12-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":7.0,
@@ -14796,7 +14796,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-09T00:00:00.000Z",
+      "Date":"2020-12-09",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":7.0,
@@ -14850,7 +14850,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-10T00:00:00.000Z",
+      "Date":"2020-12-10",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -14904,7 +14904,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-11T00:00:00.000Z",
+      "Date":"2020-12-11",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":3.0,
@@ -14958,7 +14958,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-12T00:00:00.000Z",
+      "Date":"2020-12-12",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15012,7 +15012,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-13T00:00:00.000Z",
+      "Date":"2020-12-13",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":9.0,
@@ -15066,7 +15066,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-14T00:00:00.000Z",
+      "Date":"2020-12-14",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":6.0,
@@ -15120,7 +15120,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-15T00:00:00.000Z",
+      "Date":"2020-12-15",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15174,7 +15174,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-16T00:00:00.000Z",
+      "Date":"2020-12-16",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":3.0,
@@ -15228,7 +15228,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-17T00:00:00.000Z",
+      "Date":"2020-12-17",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15282,7 +15282,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-18T00:00:00.000Z",
+      "Date":"2020-12-18",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":4.0,
@@ -15336,7 +15336,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-19T00:00:00.000Z",
+      "Date":"2020-12-19",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15390,7 +15390,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-20T00:00:00.000Z",
+      "Date":"2020-12-20",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -15444,7 +15444,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-21T00:00:00.000Z",
+      "Date":"2020-12-21",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15498,7 +15498,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-22T00:00:00.000Z",
+      "Date":"2020-12-22",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15552,7 +15552,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-23T00:00:00.000Z",
+      "Date":"2020-12-23",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -15606,7 +15606,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-24T00:00:00.000Z",
+      "Date":"2020-12-24",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -15660,7 +15660,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-25T00:00:00.000Z",
+      "Date":"2020-12-25",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15714,7 +15714,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-26T00:00:00.000Z",
+      "Date":"2020-12-26",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15768,7 +15768,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-27T00:00:00.000Z",
+      "Date":"2020-12-27",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15822,7 +15822,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-28T00:00:00.000Z",
+      "Date":"2020-12-28",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15876,7 +15876,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-29T00:00:00.000Z",
+      "Date":"2020-12-29",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -15930,7 +15930,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-30T00:00:00.000Z",
+      "Date":"2020-12-30",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -15984,7 +15984,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2020-12-31T00:00:00.000Z",
+      "Date":"2020-12-31",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -16038,7 +16038,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-01T00:00:00.000Z",
+      "Date":"2021-01-01",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -16092,7 +16092,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-02T00:00:00.000Z",
+      "Date":"2021-01-02",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -16146,7 +16146,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-03T00:00:00.000Z",
+      "Date":"2021-01-03",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":4.0,
@@ -16200,7 +16200,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-04T00:00:00.000Z",
+      "Date":"2021-01-04",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":0.0,
@@ -16254,7 +16254,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-05T00:00:00.000Z",
+      "Date":"2021-01-05",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -16308,7 +16308,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-06T00:00:00.000Z",
+      "Date":"2021-01-06",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":1.0,
@@ -16362,7 +16362,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-07T00:00:00.000Z",
+      "Date":"2021-01-07",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":2.0,
@@ -16416,7 +16416,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-08T00:00:00.000Z",
+      "Date":"2021-01-08",
       "14.0":0.0,
       "Cases":null,
       "Cases Area 1":5.0,
@@ -16470,7 +16470,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-09T00:00:00.000Z",
+      "Date":"2021-01-09",
       "14.0":0.0,
       "Cases":185.0,
       "Cases Area 1":0.0,
@@ -16524,7 +16524,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-10T00:00:00.000Z",
+      "Date":"2021-01-10",
       "14.0":0.0,
       "Cases":207.0,
       "Cases Area 1":5.0,
@@ -16578,7 +16578,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-11T00:00:00.000Z",
+      "Date":"2021-01-11",
       "14.0":0.0,
       "Cases":224.0,
       "Cases Area 1":2.0,
@@ -16632,7 +16632,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-12T00:00:00.000Z",
+      "Date":"2021-01-12",
       "14.0":0.0,
       "Cases":278.0,
       "Cases Area 1":2.0,
@@ -16686,7 +16686,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-13T00:00:00.000Z",
+      "Date":"2021-01-13",
       "14.0":0.0,
       "Cases":128.0,
       "Cases Area 1":2.0,
@@ -16740,7 +16740,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-14T00:00:00.000Z",
+      "Date":"2021-01-14",
       "14.0":0.0,
       "Cases":260.0,
       "Cases Area 1":0.0,
@@ -16794,7 +16794,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-15T00:00:00.000Z",
+      "Date":"2021-01-15",
       "14.0":0.0,
       "Cases":154.0,
       "Cases Area 1":0.0,
@@ -16848,7 +16848,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-16T00:00:00.000Z",
+      "Date":"2021-01-16",
       "14.0":0.0,
       "Cases":209.0,
       "Cases Area 1":0.0,
@@ -16902,7 +16902,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-17T00:00:00.000Z",
+      "Date":"2021-01-17",
       "14.0":0.0,
       "Cases":364.0,
       "Cases Area 1":0.0,
@@ -16956,7 +16956,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-18T00:00:00.000Z",
+      "Date":"2021-01-18",
       "14.0":0.0,
       "Cases":357.0,
       "Cases Area 1":0.0,
@@ -17010,7 +17010,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-19T00:00:00.000Z",
+      "Date":"2021-01-19",
       "14.0":0.0,
       "Cases":158.0,
       "Cases Area 1":0.0,
@@ -17064,7 +17064,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-20T00:00:00.000Z",
+      "Date":"2021-01-20",
       "14.0":0.0,
       "Cases":51.0,
       "Cases Area 1":0.0,
@@ -17118,7 +17118,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-21T00:00:00.000Z",
+      "Date":"2021-01-21",
       "14.0":0.0,
       "Cases":125.0,
       "Cases Area 1":1.0,
@@ -17172,7 +17172,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-22T00:00:00.000Z",
+      "Date":"2021-01-22",
       "14.0":0.0,
       "Cases":295.0,
       "Cases Area 1":0.0,
@@ -17226,7 +17226,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-23T00:00:00.000Z",
+      "Date":"2021-01-23",
       "14.0":0.0,
       "Cases":180.0,
       "Cases Area 1":0.0,
@@ -17280,7 +17280,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-24T00:00:00.000Z",
+      "Date":"2021-01-24",
       "14.0":0.0,
       "Cases":191.0,
       "Cases Area 1":0.0,
@@ -17334,7 +17334,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-25T00:00:00.000Z",
+      "Date":"2021-01-25",
       "14.0":0.0,
       "Cases":177.0,
       "Cases Area 1":0.0,
@@ -17388,7 +17388,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-26T00:00:00.000Z",
+      "Date":"2021-01-26",
       "14.0":0.0,
       "Cases":937.0,
       "Cases Area 1":0.0,
@@ -17442,7 +17442,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-27T00:00:00.000Z",
+      "Date":"2021-01-27",
       "14.0":0.0,
       "Cases":807.0,
       "Cases Area 1":0.0,
@@ -17496,7 +17496,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-28T00:00:00.000Z",
+      "Date":"2021-01-28",
       "14.0":0.0,
       "Cases":746.0,
       "Cases Area 1":0.0,
@@ -17550,7 +17550,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-29T00:00:00.000Z",
+      "Date":"2021-01-29",
       "14.0":0.0,
       "Cases":781.0,
       "Cases Area 1":0.0,
@@ -17604,7 +17604,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-30T00:00:00.000Z",
+      "Date":"2021-01-30",
       "14.0":0.0,
       "Cases":916.0,
       "Cases Area 1":0.0,
@@ -17658,7 +17658,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-01-31T00:00:00.000Z",
+      "Date":"2021-01-31",
       "14.0":0.0,
       "Cases":822.0,
       "Cases Area 1":0.0,
@@ -17712,7 +17712,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-01T00:00:00.000Z",
+      "Date":"2021-02-01",
       "14.0":0.0,
       "Cases":832.0,
       "Cases Area 1":0.0,
@@ -17766,7 +17766,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-02T00:00:00.000Z",
+      "Date":"2021-02-02",
       "14.0":0.0,
       "Cases":819.0,
       "Cases Area 1":0.0,
@@ -17820,7 +17820,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-03T00:00:00.000Z",
+      "Date":"2021-02-03",
       "14.0":0.0,
       "Cases":783.0,
       "Cases Area 1":0.0,
@@ -17874,7 +17874,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-04T00:00:00.000Z",
+      "Date":"2021-02-04",
       "14.0":0.0,
       "Cases":796.0,
       "Cases Area 1":0.0,
@@ -17928,7 +17928,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-05T00:00:00.000Z",
+      "Date":"2021-02-05",
       "14.0":0.0,
       "Cases":570.0,
       "Cases Area 1":0.0,
@@ -17982,7 +17982,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-06T00:00:00.000Z",
+      "Date":"2021-02-06",
       "14.0":0.0,
       "Cases":478.0,
       "Cases Area 1":0.0,
@@ -18036,7 +18036,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-07T00:00:00.000Z",
+      "Date":"2021-02-07",
       "14.0":0.0,
       "Cases":225.0,
       "Cases Area 1":0.0,
@@ -18090,7 +18090,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-08T00:00:00.000Z",
+      "Date":"2021-02-08",
       "14.0":0.0,
       "Cases":175.0,
       "Cases Area 1":0.0,
@@ -18144,7 +18144,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-09T00:00:00.000Z",
+      "Date":"2021-02-09",
       "14.0":0.0,
       "Cases":176.0,
       "Cases Area 1":0.0,
@@ -18198,7 +18198,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-10T00:00:00.000Z",
+      "Date":"2021-02-10",
       "14.0":0.0,
       "Cases":144.0,
       "Cases Area 1":0.0,
@@ -18252,7 +18252,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-11T00:00:00.000Z",
+      "Date":"2021-02-11",
       "14.0":0.0,
       "Cases":185.0,
       "Cases Area 1":0.0,
@@ -18306,7 +18306,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-12T00:00:00.000Z",
+      "Date":"2021-02-12",
       "14.0":0.0,
       "Cases":163.0,
       "Cases Area 1":0.0,
@@ -18360,7 +18360,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-13T00:00:00.000Z",
+      "Date":"2021-02-13",
       "14.0":0.0,
       "Cases":114.0,
       "Cases Area 1":0.0,
@@ -18414,7 +18414,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-14T00:00:00.000Z",
+      "Date":"2021-02-14",
       "14.0":0.0,
       "Cases":138.0,
       "Cases Area 1":0.0,
@@ -18468,7 +18468,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-15T00:00:00.000Z",
+      "Date":"2021-02-15",
       "14.0":0.0,
       "Cases":131.0,
       "Cases Area 1":0.0,
@@ -18522,7 +18522,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-16T00:00:00.000Z",
+      "Date":"2021-02-16",
       "14.0":0.0,
       "Cases":69.0,
       "Cases Area 1":0.0,
@@ -18576,7 +18576,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-17T00:00:00.000Z",
+      "Date":"2021-02-17",
       "14.0":0.0,
       "Cases":168.0,
       "Cases Area 1":0.0,
@@ -18630,7 +18630,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-18T00:00:00.000Z",
+      "Date":"2021-02-18",
       "14.0":0.0,
       "Cases":142.0,
       "Cases Area 1":0.0,
@@ -18684,7 +18684,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-19T00:00:00.000Z",
+      "Date":"2021-02-19",
       "14.0":0.0,
       "Cases":116.0,
       "Cases Area 1":0.0,
@@ -18738,7 +18738,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-20T00:00:00.000Z",
+      "Date":"2021-02-20",
       "14.0":0.0,
       "Cases":71.0,
       "Cases Area 1":0.0,
@@ -18792,7 +18792,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-21T00:00:00.000Z",
+      "Date":"2021-02-21",
       "14.0":0.0,
       "Cases":86.0,
       "Cases Area 1":0.0,
@@ -18846,7 +18846,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-22T00:00:00.000Z",
+      "Date":"2021-02-22",
       "14.0":0.0,
       "Cases":73.0,
       "Cases Area 1":0.0,
@@ -18900,7 +18900,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-23T00:00:00.000Z",
+      "Date":"2021-02-23",
       "14.0":0.0,
       "Cases":93.0,
       "Cases Area 1":0.0,
@@ -18954,7 +18954,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-24T00:00:00.000Z",
+      "Date":"2021-02-24",
       "14.0":0.0,
       "Cases":71.0,
       "Cases Area 1":0.0,
@@ -19008,7 +19008,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-25T00:00:00.000Z",
+      "Date":"2021-02-25",
       "14.0":0.0,
       "Cases":63.0,
       "Cases Area 1":0.0,
@@ -19062,7 +19062,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-26T00:00:00.000Z",
+      "Date":"2021-02-26",
       "14.0":0.0,
       "Cases":37.0,
       "Cases Area 1":0.0,
@@ -19116,7 +19116,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-27T00:00:00.000Z",
+      "Date":"2021-02-27",
       "14.0":0.0,
       "Cases":63.0,
       "Cases Area 1":0.0,
@@ -19170,7 +19170,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-02-28T00:00:00.000Z",
+      "Date":"2021-02-28",
       "14.0":0.0,
       "Cases":62.0,
       "Cases Area 1":0.0,
@@ -19224,7 +19224,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-01T00:00:00.000Z",
+      "Date":"2021-03-01",
       "14.0":0.0,
       "Cases":64.0,
       "Cases Area 1":0.0,
@@ -19278,7 +19278,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-02T00:00:00.000Z",
+      "Date":"2021-03-02",
       "14.0":0.0,
       "Cases":39.0,
       "Cases Area 1":0.0,
@@ -19332,7 +19332,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-03T00:00:00.000Z",
+      "Date":"2021-03-03",
       "14.0":0.0,
       "Cases":24.0,
       "Cases Area 1":0.0,
@@ -19386,7 +19386,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-04T00:00:00.000Z",
+      "Date":"2021-03-04",
       "14.0":0.0,
       "Cases":44.0,
       "Cases Area 1":0.0,
@@ -19440,7 +19440,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-05T00:00:00.000Z",
+      "Date":"2021-03-05",
       "14.0":0.0,
       "Cases":65.0,
       "Cases Area 1":0.0,
@@ -19494,7 +19494,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-06T00:00:00.000Z",
+      "Date":"2021-03-06",
       "14.0":0.0,
       "Cases":54.0,
       "Cases Area 1":0.0,
@@ -19548,7 +19548,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-07T00:00:00.000Z",
+      "Date":"2021-03-07",
       "14.0":0.0,
       "Cases":60.0,
       "Cases Area 1":0.0,
@@ -19602,7 +19602,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-08T00:00:00.000Z",
+      "Date":"2021-03-08",
       "14.0":0.0,
       "Cases":48.0,
       "Cases Area 1":0.0,
@@ -19656,7 +19656,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-09T00:00:00.000Z",
+      "Date":"2021-03-09",
       "14.0":0.0,
       "Cases":43.0,
       "Cases Area 1":0.0,
@@ -19710,7 +19710,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-10T00:00:00.000Z",
+      "Date":"2021-03-10",
       "14.0":0.0,
       "Cases":34.0,
       "Cases Area 1":0.0,
@@ -19764,7 +19764,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-11T00:00:00.000Z",
+      "Date":"2021-03-11",
       "14.0":0.0,
       "Cases":53.0,
       "Cases Area 1":0.0,
@@ -19818,7 +19818,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-12T00:00:00.000Z",
+      "Date":"2021-03-12",
       "14.0":0.0,
       "Cases":67.0,
       "Cases Area 1":0.0,
@@ -19872,7 +19872,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-13T00:00:00.000Z",
+      "Date":"2021-03-13",
       "14.0":0.0,
       "Cases":67.0,
       "Cases Area 1":0.0,
@@ -19926,7 +19926,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-14T00:00:00.000Z",
+      "Date":"2021-03-14",
       "14.0":0.0,
       "Cases":156.0,
       "Cases Area 1":0.0,
@@ -19980,7 +19980,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-15T00:00:00.000Z",
+      "Date":"2021-03-15",
       "14.0":0.0,
       "Cases":74.0,
       "Cases Area 1":0.0,
@@ -20034,7 +20034,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-16T00:00:00.000Z",
+      "Date":"2021-03-16",
       "14.0":0.0,
       "Cases":144.0,
       "Cases Area 1":0.0,
@@ -20088,7 +20088,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-17T00:00:00.000Z",
+      "Date":"2021-03-17",
       "14.0":0.0,
       "Cases":241.0,
       "Cases Area 1":0.0,
@@ -20142,7 +20142,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-18T00:00:00.000Z",
+      "Date":"2021-03-18",
       "14.0":0.0,
       "Cases":78.0,
       "Cases Area 1":0.0,
@@ -20196,7 +20196,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-19T00:00:00.000Z",
+      "Date":"2021-03-19",
       "14.0":0.0,
       "Cases":96.0,
       "Cases Area 1":0.0,
@@ -20250,7 +20250,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-20T00:00:00.000Z",
+      "Date":"2021-03-20",
       "14.0":0.0,
       "Cases":112.0,
       "Cases Area 1":0.0,
@@ -20304,7 +20304,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-21T00:00:00.000Z",
+      "Date":"2021-03-21",
       "14.0":0.0,
       "Cases":81.0,
       "Cases Area 1":0.0,
@@ -20358,7 +20358,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-22T00:00:00.000Z",
+      "Date":"2021-03-22",
       "14.0":0.0,
       "Cases":66.0,
       "Cases Area 1":0.0,
@@ -20412,7 +20412,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-23T00:00:00.000Z",
+      "Date":"2021-03-23",
       "14.0":0.0,
       "Cases":383.0,
       "Cases Area 1":0.0,
@@ -20466,7 +20466,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-24T00:00:00.000Z",
+      "Date":"2021-03-24",
       "14.0":0.0,
       "Cases":61.0,
       "Cases Area 1":0.0,
@@ -20520,7 +20520,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-25T00:00:00.000Z",
+      "Date":"2021-03-25",
       "14.0":0.0,
       "Cases":92.0,
       "Cases Area 1":0.0,
@@ -20574,7 +20574,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-26T00:00:00.000Z",
+      "Date":"2021-03-26",
       "14.0":0.0,
       "Cases":128.0,
       "Cases Area 1":0.0,
@@ -20628,7 +20628,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-27T00:00:00.000Z",
+      "Date":"2021-03-27",
       "14.0":0.0,
       "Cases":73.0,
       "Cases Area 1":0.0,
@@ -20682,7 +20682,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-28T00:00:00.000Z",
+      "Date":"2021-03-28",
       "14.0":0.0,
       "Cases":58.0,
       "Cases Area 1":0.0,
@@ -20736,7 +20736,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-29T00:00:00.000Z",
+      "Date":"2021-03-29",
       "14.0":0.0,
       "Cases":28.0,
       "Cases Area 1":0.0,
@@ -20790,7 +20790,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-30T00:00:00.000Z",
+      "Date":"2021-03-30",
       "14.0":0.0,
       "Cases":27.0,
       "Cases Area 1":0.0,
@@ -20844,7 +20844,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-03-31T00:00:00.000Z",
+      "Date":"2021-03-31",
       "14.0":0.0,
       "Cases":24.0,
       "Cases Area 1":0.0,
@@ -20898,7 +20898,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-01T00:00:00.000Z",
+      "Date":"2021-04-01",
       "14.0":0.0,
       "Cases":21.0,
       "Cases Area 1":0.0,
@@ -20952,7 +20952,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-02T00:00:00.000Z",
+      "Date":"2021-04-02",
       "14.0":0.0,
       "Cases":45.0,
       "Cases Area 1":0.0,
@@ -21006,7 +21006,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-03T00:00:00.000Z",
+      "Date":"2021-04-03",
       "14.0":0.0,
       "Cases":69.0,
       "Cases Area 1":0.0,
@@ -21060,7 +21060,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-04T00:00:00.000Z",
+      "Date":"2021-04-04",
       "14.0":0.0,
       "Cases":87.0,
       "Cases Area 1":0.0,
@@ -21114,7 +21114,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-05T00:00:00.000Z",
+      "Date":"2021-04-05",
       "14.0":0.0,
       "Cases":182.0,
       "Cases Area 1":0.0,
@@ -21168,7 +21168,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-06T00:00:00.000Z",
+      "Date":"2021-04-06",
       "14.0":0.0,
       "Cases":245.0,
       "Cases Area 1":2.0,
@@ -21222,7 +21222,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-07T00:00:00.000Z",
+      "Date":"2021-04-07",
       "14.0":0.0,
       "Cases":327.0,
       "Cases Area 1":3.0,
@@ -21276,7 +21276,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-08T00:00:00.000Z",
+      "Date":"2021-04-08",
       "14.0":0.0,
       "Cases":388.0,
       "Cases Area 1":8.0,
@@ -21330,7 +21330,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-09T00:00:00.000Z",
+      "Date":"2021-04-09",
       "14.0":0.0,
       "Cases":545.0,
       "Cases Area 1":20.0,
@@ -21384,7 +21384,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-10T00:00:00.000Z",
+      "Date":"2021-04-10",
       "14.0":0.0,
       "Cases":777.0,
       "Cases Area 1":197.0,
@@ -21438,7 +21438,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-11T00:00:00.000Z",
+      "Date":"2021-04-11",
       "14.0":0.0,
       "Cases":955.0,
       "Cases Area 1":198.0,
@@ -21492,7 +21492,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-12T00:00:00.000Z",
+      "Date":"2021-04-12",
       "14.0":0.0,
       "Cases":980.0,
       "Cases Area 1":267.0,
@@ -21546,7 +21546,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-13T00:00:00.000Z",
+      "Date":"2021-04-13",
       "14.0":0.0,
       "Cases":956.0,
       "Cases Area 1":251.0,
@@ -21600,7 +21600,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-14T00:00:00.000Z",
+      "Date":"2021-04-14",
       "14.0":0.0,
       "Cases":1389.0,
       "Cases Area 1":327.0,
@@ -21654,7 +21654,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-15T00:00:00.000Z",
+      "Date":"2021-04-15",
       "14.0":0.0,
       "Cases":1540.0,
       "Cases Area 1":314.0,
@@ -21708,7 +21708,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-16T00:00:00.000Z",
+      "Date":"2021-04-16",
       "14.0":0.0,
       "Cases":1577.0,
       "Cases Area 1":450.0,
@@ -21762,7 +21762,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-17T00:00:00.000Z",
+      "Date":"2021-04-17",
       "14.0":0.0,
       "Cases":1524.0,
       "Cases Area 1":238.0,
@@ -21816,7 +21816,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-18T00:00:00.000Z",
+      "Date":"2021-04-18",
       "14.0":0.0,
       "Cases":1742.0,
       "Cases Area 1":290.0,
@@ -21870,7 +21870,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-19T00:00:00.000Z",
+      "Date":"2021-04-19",
       "14.0":2.0,
       "Cases":1349.0,
       "Cases Area 1":232.0,
@@ -21924,7 +21924,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-20T00:00:00.000Z",
+      "Date":"2021-04-20",
       "14.0":0.0,
       "Cases":1398.0,
       "Cases Area 1":231.0,
@@ -21978,7 +21978,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-21T00:00:00.000Z",
+      "Date":"2021-04-21",
       "14.0":0.0,
       "Cases":1429.0,
       "Cases Area 1":195.0,
@@ -22032,7 +22032,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-22T00:00:00.000Z",
+      "Date":"2021-04-22",
       "14.0":null,
       "Cases":1449.0,
       "Cases Area 1":137.0,
@@ -22086,7 +22086,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-23T00:00:00.000Z",
+      "Date":"2021-04-23",
       "14.0":null,
       "Cases":2040.0,
       "Cases Area 1":308.0,
@@ -22140,7 +22140,7 @@
       "Hospitalized Severe":null
    },
    {
-      "Date":"2021-04-24T00:00:00.000Z",
+      "Date":"2021-04-24",
       "14.0":null,
       "Cases":2801.0,
       "Cases Area 1":194.0,
@@ -22194,7 +22194,7 @@
       "Hospitalized Severe":418.0
    },
    {
-      "Date":"2021-04-25T00:00:00.000Z",
+      "Date":"2021-04-25",
       "14.0":null,
       "Cases":2416.0,
       "Cases Area 1":215.0,
