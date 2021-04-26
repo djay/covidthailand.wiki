@@ -5201,5 +5201,82 @@
       "Tests Private":22929.0,
       "Pos Public":1255.0,
       "Tests Public":32436.0
+   },
+   {
+      "Date":"2021-04-18",
+      "% Detection":3.8475133435,
+      "% Detection Private":3.7595488541,
+      "Pos":2177.0,
+      "Pos Private":940.0,
+      "Tests":56582.0,
+      "Tests Private":25003.0,
+      "Pos Public":1237.0,
+      "Tests Public":31579.0
+   },
+   {
+      "Date":"2021-04-19",
+      "% Detection":3.4478900256,
+      "% Detection Private":3.4519470947,
+      "Pos":2157.0,
+      "Pos Private":843.0,
+      "Tests":62560.0,
+      "Tests Private":24421.0,
+      "Pos Public":1314.0,
+      "Tests Public":38139.0
+   },
+   {
+      "Date":"2021-04-20",
+      "% Detection":3.1043701238,
+      "% Detection Private":3.7174851687,
+      "Pos":2276.0,
+      "Pos Private":1059.0,
+      "Tests":73316.0,
+      "Tests Private":28487.0,
+      "Pos Public":1217.0,
+      "Tests Public":44829.0
+   },
+   {
+      "Date":"2021-04-21",
+      "% Detection":3.1579237685,
+      "% Detection Private":3.574957651,
+      "Pos":2290.0,
+      "Pos Private":1013.0,
+      "Tests":72516.0,
+      "Tests Private":28336.0,
+      "Pos Public":1277.0,
+      "Tests Public":44180.0
+   },
+   {
+      "Date":"2021-04-22",
+      "% Detection":3.6936067889,
+      "% Detection Private":4.0080674734,
+      "Pos":2642.0,
+      "Pos Private":1093.0,
+      "Tests":71529.0,
+      "Tests Private":27270.0,
+      "Pos Public":1549.0,
+      "Tests Public":44259.0
+   },
+   {
+      "Date":"2021-04-23",
+      "% Detection":3.6157659395,
+      "% Detection Private":4.4444444444,
+      "Pos":2531.0,
+      "Pos Private":1148.0,
+      "Tests":69999.0,
+      "Tests Private":25830.0,
+      "Pos Public":1383.0,
+      "Tests Public":44169.0
+   },
+   {
+      "Date":"2021-04-24",
+      "% Detection":3.8996382463,
+      "% Detection Private":3.9429279337,
+      "Pos":2350.0,
+      "Pos Private":923.0,
+      "Tests":60262.0,
+      "Tests Private":23409.0,
+      "Pos Public":1427.0,
+      "Tests Public":36853.0
    }
 ]
