@@ -1,6 +1,6 @@
 [
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e01\u0e23\u0e30\u0e1a\u0e35\u0e48",
       "OBJECTID":6307,
       "ID":6193,
@@ -156,7 +156,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23",
       "OBJECTID":112553,
       "ID":121847,
@@ -312,7 +312,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e01\u0e32\u0e0d\u0e08\u0e19\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":14769,
       "ID":14508,
@@ -468,7 +468,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e01\u0e32\u0e2c\u0e2a\u0e34\u0e19\u0e18\u0e38\u0e4c",
       "OBJECTID":13266,
       "ID":13021,
@@ -624,7 +624,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e01\u0e33\u0e41\u0e1e\u0e07\u0e40\u0e1e\u0e0a\u0e23",
       "OBJECTID":7797,
       "ID":7673,
@@ -780,7 +780,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e02\u0e2d\u0e19\u0e41\u0e01\u0e48\u0e19",
       "OBJECTID":24612,
       "ID":25128,
@@ -936,7 +936,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e08\u0e31\u0e19\u0e17\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":8790,
       "ID":8639,
@@ -1092,7 +1092,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e09\u0e30\u0e40\u0e0a\u0e34\u0e07\u0e40\u0e17\u0e23\u0e32",
       "OBJECTID":7665,
       "ID":7547,
@@ -1248,7 +1248,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e0a\u0e25\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":27572,
       "ID":27645,
@@ -1404,7 +1404,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e0a\u0e31\u0e22\u0e19\u0e32\u0e17",
       "OBJECTID":8489,
       "ID":8332,
@@ -1560,7 +1560,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e0a\u0e31\u0e22\u0e20\u0e39\u0e21\u0e34",
       "OBJECTID":9059,
       "ID":8923,
@@ -1716,7 +1716,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e0a\u0e38\u0e21\u0e1e\u0e23",
       "OBJECTID":10006,
       "ID":9843,
@@ -1872,7 +1872,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e15\u0e23\u0e31\u0e07",
       "OBJECTID":13028,
       "ID":13238,
@@ -2028,7 +2028,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e15\u0e23\u0e32\u0e14",
       "OBJECTID":2833,
       "ID":2786,
@@ -2184,7 +2184,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e15\u0e32\u0e01",
       "OBJECTID":9846,
       "ID":9673,
@@ -2340,7 +2340,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e04\u0e23\u0e19\u0e32\u0e22\u0e01",
       "OBJECTID":4129,
       "ID":4061,
@@ -2496,7 +2496,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e04\u0e23\u0e1b\u0e10\u0e21",
       "OBJECTID":11041,
       "ID":11378,
@@ -2652,7 +2652,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e04\u0e23\u0e1e\u0e19\u0e21",
       "OBJECTID":8993,
       "ID":8837,
@@ -2808,7 +2808,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e04\u0e23\u0e23\u0e32\u0e0a\u0e2a\u0e35\u0e21\u0e32",
       "OBJECTID":29127,
       "ID":28650,
@@ -2964,7 +2964,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e04\u0e23\u0e28\u0e23\u0e35\u0e18\u0e23\u0e23\u0e21\u0e23\u0e32\u0e0a",
       "OBJECTID":20909,
       "ID":20573,
@@ -3120,7 +3120,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e04\u0e23\u0e2a\u0e27\u0e23\u0e23\u0e04\u0e4c",
       "OBJECTID":17287,
       "ID":17000,
@@ -3276,7 +3276,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e19\u0e17\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":15884,
       "ID":16010,
@@ -3432,7 +3432,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e23\u0e32\u0e18\u0e34\u0e27\u0e32\u0e2a",
       "OBJECTID":10714,
       "ID":10519,
@@ -3588,7 +3588,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e19\u0e48\u0e32\u0e19",
       "OBJECTID":11206,
       "ID":11011,
@@ -3744,7 +3744,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1a\u0e36\u0e07\u0e01\u0e32\u0e2c",
       "OBJECTID":5104,
       "ID":5028,
@@ -3900,7 +3900,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1a\u0e38\u0e23\u0e35\u0e23\u0e31\u0e21\u0e22\u0e4c",
       "OBJECTID":18410,
       "ID":18101,
@@ -4056,7 +4056,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1b\u0e17\u0e38\u0e21\u0e18\u0e32\u0e19\u0e35",
       "OBJECTID":11807,
       "ID":11613,
@@ -4212,7 +4212,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1b\u0e23\u0e30\u0e08\u0e27\u0e1a\u0e04\u0e35\u0e23\u0e35\u0e02\u0e31\u0e19\u0e18\u0e4c",
       "OBJECTID":8942,
       "ID":8790,
@@ -4368,7 +4368,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1b\u0e23\u0e32\u0e08\u0e35\u0e19\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":7768,
       "ID":7629,
@@ -4524,7 +4524,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1b\u0e31\u0e15\u0e15\u0e32\u0e19\u0e35",
       "OBJECTID":9656,
       "ID":9498,
@@ -4680,7 +4680,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1e\u0e23\u0e30\u0e19\u0e04\u0e23\u0e28\u0e23\u0e35\u0e2d\u0e22\u0e38\u0e18\u0e22\u0e32",
       "OBJECTID":18450,
       "ID":18141,
@@ -4836,7 +4836,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1e\u0e30\u0e40\u0e22\u0e32",
       "OBJECTID":6146,
       "ID":6068,
@@ -4992,7 +4992,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1e\u0e31\u0e07\u0e07\u0e32",
       "OBJECTID":3641,
       "ID":3593,
@@ -5148,7 +5148,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1e\u0e31\u0e17\u0e25\u0e38\u0e07",
       "OBJECTID":7032,
       "ID":6923,
@@ -5304,7 +5304,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1e\u0e34\u0e08\u0e34\u0e15\u0e23",
       "OBJECTID":14131,
       "ID":13884,
@@ -5460,7 +5460,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e1e\u0e34\u0e29\u0e13\u0e38\u0e42\u0e25\u0e01",
       "OBJECTID":11694,
       "ID":11503,
@@ -5616,7 +5616,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e20\u0e39\u0e40\u0e01\u0e47\u0e15",
       "OBJECTID":6181,
       "ID":6072,
@@ -5772,7 +5772,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e21\u0e2b\u0e32\u0e2a\u0e32\u0e23\u0e04\u0e32\u0e21",
       "OBJECTID":8718,
       "ID":8570,
@@ -5928,7 +5928,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e21\u0e38\u0e01\u0e14\u0e32\u0e2b\u0e32\u0e23",
       "OBJECTID":5728,
       "ID":5632,
@@ -6084,7 +6084,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e22\u0e30\u0e25\u0e32",
       "OBJECTID":6043,
       "ID":5934,
@@ -6240,7 +6240,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e22\u0e42\u0e2a\u0e18\u0e23",
       "OBJECTID":6768,
       "ID":6658,
@@ -6396,7 +6396,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e23\u0e30\u0e19\u0e2d\u0e07",
       "OBJECTID":4699,
       "ID":4612,
@@ -6552,7 +6552,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e23\u0e30\u0e22\u0e2d\u0e07",
       "OBJECTID":7173,
       "ID":7056,
@@ -6708,7 +6708,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e23\u0e32\u0e0a\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":14511,
       "ID":14270,
@@ -6864,7 +6864,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e23\u0e49\u0e2d\u0e22\u0e40\u0e2d\u0e47\u0e14",
       "OBJECTID":17148,
       "ID":16873,
@@ -7020,7 +7020,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e25\u0e1e\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":10992,
       "ID":11373,
@@ -7176,7 +7176,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e25\u0e33\u0e1b\u0e32\u0e07",
       "OBJECTID":13680,
       "ID":14561,
@@ -7332,7 +7332,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e25\u0e33\u0e1e\u0e39\u0e19",
       "OBJECTID":8682,
       "ID":8527,
@@ -7488,7 +7488,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e28\u0e23\u0e35\u0e2a\u0e30\u0e40\u0e01\u0e29",
       "OBJECTID":17054,
       "ID":16766,
@@ -7644,7 +7644,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e01\u0e25\u0e19\u0e04\u0e23",
       "OBJECTID":13592,
       "ID":13364,
@@ -7800,7 +7800,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e07\u0e02\u0e25\u0e32",
       "OBJECTID":20324,
       "ID":19948,
@@ -7956,7 +7956,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e15\u0e39\u0e25",
       "OBJECTID":4179,
       "ID":4109,
@@ -8112,7 +8112,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e21\u0e38\u0e17\u0e23\u0e1b\u0e23\u0e32\u0e01\u0e32\u0e23",
       "OBJECTID":26424,
       "ID":26447,
@@ -8268,7 +8268,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e21\u0e38\u0e17\u0e23\u0e2a\u0e07\u0e04\u0e23\u0e32\u0e21",
       "OBJECTID":3823,
       "ID":3750,
@@ -8424,7 +8424,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e21\u0e38\u0e17\u0e23\u0e2a\u0e32\u0e04\u0e23",
       "OBJECTID":9519,
       "ID":9354,
@@ -8580,7 +8580,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e23\u0e30\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":14172,
       "ID":13923,
@@ -8736,7 +8736,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e23\u0e30\u0e41\u0e01\u0e49\u0e27",
       "OBJECTID":6646,
       "ID":6521,
@@ -8892,7 +8892,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e34\u0e07\u0e2b\u0e4c\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":5692,
       "ID":5593,
@@ -9048,7 +9048,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e38\u0e1e\u0e23\u0e23\u0e13\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":12529,
       "ID":12301,
@@ -9204,7 +9204,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e38\u0e23\u0e32\u0e29\u0e0e\u0e23\u0e4c\u0e18\u0e32\u0e19\u0e35",
       "OBJECTID":17376,
       "ID":17097,
@@ -9360,7 +9360,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e38\u0e23\u0e34\u0e19\u0e17\u0e23\u0e4c",
       "OBJECTID":14882,
       "ID":14613,
@@ -9516,7 +9516,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2a\u0e38\u0e42\u0e02\u0e17\u0e31\u0e22",
       "OBJECTID":11448,
       "ID":11239,
@@ -9672,7 +9672,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2b\u0e19\u0e2d\u0e07\u0e04\u0e32\u0e22",
       "OBJECTID":12053,
       "ID":11845,
@@ -9828,7 +9828,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2b\u0e19\u0e2d\u0e07\u0e1a\u0e31\u0e27\u0e25\u0e33\u0e20\u0e39",
       "OBJECTID":6512,
       "ID":6389,
@@ -9984,7 +9984,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2d\u0e33\u0e19\u0e32\u0e08\u0e40\u0e08\u0e23\u0e34\u0e0d",
       "OBJECTID":6540,
       "ID":6424,
@@ -10140,7 +10140,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2d\u0e38\u0e14\u0e23\u0e18\u0e32\u0e19\u0e35",
       "OBJECTID":19923,
       "ID":19565,
@@ -10296,7 +10296,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2d\u0e38\u0e15\u0e23\u0e14\u0e34\u0e15\u0e16\u0e4c",
       "OBJECTID":6421,
       "ID":6323,
@@ -10452,7 +10452,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2d\u0e38\u0e17\u0e31\u0e22\u0e18\u0e32\u0e19\u0e35",
       "OBJECTID":8278,
       "ID":8121,
@@ -10608,7 +10608,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2d\u0e38\u0e1a\u0e25\u0e23\u0e32\u0e0a\u0e18\u0e32\u0e19\u0e35",
       "OBJECTID":23204,
       "ID":22791,
@@ -10764,7 +10764,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e2d\u0e48\u0e32\u0e07\u0e17\u0e2d\u0e07",
       "OBJECTID":7943,
       "ID":7802,
@@ -10920,7 +10920,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e40\u0e0a\u0e35\u0e22\u0e07\u0e23\u0e32\u0e22",
       "OBJECTID":18026,
       "ID":17717,
@@ -11076,7 +11076,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e40\u0e0a\u0e35\u0e22\u0e07\u0e43\u0e2b\u0e21\u0e48",
       "OBJECTID":30219,
       "ID":30630,
@@ -11232,7 +11232,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e40\u0e1e\u0e0a\u0e23\u0e1a\u0e38\u0e23\u0e35",
       "OBJECTID":6756,
       "ID":6652,
@@ -11388,7 +11388,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e40\u0e1e\u0e0a\u0e23\u0e1a\u0e39\u0e23\u0e13\u0e4c",
       "OBJECTID":12473,
       "ID":12253,
@@ -11544,7 +11544,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e40\u0e25\u0e22",
       "OBJECTID":12552,
       "ID":12342,
@@ -11700,7 +11700,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e41\u0e1e\u0e23\u0e48",
       "OBJECTID":10126,
       "ID":9948,
@@ -11856,7 +11856,7 @@
       "ICUforCovidUsed":0
    },
    {
-      "Date":"2021-04-28T00:00:00.000Z",
+      "Date":"2021-04-29T00:00:00.000Z",
       "province":"\u0e41\u0e21\u0e48\u0e2e\u0e48\u0e2d\u0e07\u0e2a\u0e2d\u0e19",
       "OBJECTID":5564,
       "ID":5467,
