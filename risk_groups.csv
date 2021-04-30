@@ -1,26 +1,26 @@
 risk,risk_group,count
-Cluster สมุทรสาคร,Work,17752
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,16876
-อยู่ระหว่างการสอบสวน,Investigating,7499
-สถานบันเทิง,Entertainment,4613
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,2533
-อื่นๆ,Unknown,2136
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,1984
+Cluster สมุทรสาคร,Work,17800
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,17756
+อยู่ระหว่างการสอบสวน,Investigating,7871
+สถานบันเทิง,Entertainment,4633
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,2671
+อื่นๆ,Unknown,2144
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2055
 State Quarantine,Imported,1513
-Cluster ผับ Thonglor,Entertainment,1086
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1044
+Cluster ผับ Thonglor,Entertainment,1088
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1048
 Cluster บางแค,Community,672
 Cluster ตลาดพรพัฒน์,Community,559
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,507
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,512
 Cluster ระยอง,Entertainment,481
 ศูนย์กักกัน ผู้ต้องกัก,Work,451
-ระบุไม่ได้,Unknown,413
+ระบุไม่ได้,Unknown,428
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,365
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,329
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,343
 สนามมวย,Entertainment,277
 บุคลากรด้านการแพทย์และสาธารณสุข,Work,245
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,177
-พิธีกรรมทางศาสนา,Community,104
+พิธีกรรมทางศาสนา,Community,105
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,77
 Cluster บ่อนไก่อ่างทอง,Entertainment,68
@@ -28,7 +28,7 @@ Cluster จันทบุรี,Entertainment,66
 Cluster โรงงาน Big Star,Work,64
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
-ตรวจก่อนทำหัตถการ,Unknown,48
+ตรวจก่อนทำหัตถการ,Unknown,51
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,44
 ปอดอักเสบ (Pneumonia),Pneumonia,43
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
@@ -46,17 +46,19 @@ Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 Cluster โรงงาน standard can,Work,7
 Cluster ตราด,Community,6
 สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,4
+Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
 อยู่ระหว่างสอบสวน,Unknown,3
 Cluster ตราด ,Community,3
 ไปยังพื้นที่ที่มีการระบาด,Community,3
-Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
-Cluster ปากช่อง,Entertainment,2
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
-สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,1
-ปอดอักเสบ Pneumonia,Pneumonia,1
-คนไทยเดินทางมาจากต่างประเทศ,Imported,1
+Cluster ปากช่อง,Entertainment,2
+Cluster โรงงาน  Big Star,Work,1
+เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
 Cluster ตลาดบางแค/คลองขวาง,Work,1
+สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,1
+Cluster ตลาดบางแค,Community,1
+คนไทยเดินทางมาจากต่างประเทศ,Imported,1
+ปอดอักเสบ Pneumonia,Pneumonia,1
+ระหว่างสอบสวน,Unknown,1
 "cluster ชลบุรี
 (อยู่ระหว่างการสอบสวน)",Investigating,1
-Cluster โรงงาน  Big Star,Work,1
-Cluster ตลาดบางแค,Community,1
