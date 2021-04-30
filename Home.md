@@ -52,15 +52,11 @@ The PUI's follow the testing numbers reasonably well (except for April and Jan w
 
 You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
-[[ cases.png ]] 
+[[ cases_all.png ]] 
 
 From the situation reports you can also get a breakdown of cases that helps us understand what is going on
 
 [[ cases_types_all.png ]] 
-
-From the test data by area we can see which areas have more cases than public positive test results.
-
-[[ cases_from_positives_area.png ]] 
 
 
 ## April: Why so many more positive results than confirmed cases?
@@ -69,7 +65,13 @@ In the first wave (April) there seemed to be a lot more positive test results th
 
 ## February: Why more cases than positive results?
 
+
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
+
+From the test data by area we can see which areas have more cases than public positive test results.
+
+[[ cases_from_positives_area.png ]] 
+
 
 There are few possibilities
 - Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
@@ -84,7 +86,6 @@ There are few possibilities
 At the moment my conclusion is that most likely antibody tests were used for large amounts of the proactive testing in SS.
 
 This means a few things
-- the positive rate isn't accurate for feb
 - if antibody tests were used this would be unusual to confirm a case without an additional PCR test
 - if antibody tests were used the confirmed cases are not correct. Historical cases could have occurred months earlier
 - if antigen tests were used and not verified using PCR then this could have been done to save money. The positive rate is still inaccurate.
