@@ -68,7 +68,7 @@ In the first wave (April) there seemed to be a lot more positive test results th
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
 
-From the test data by area we can see which areas have more cases than public positive test results.
+From the test data by area we can see which areas have more cases than public positive test results. A positive value means more cases than tests. *NOTE* the district testing data averaged over a week so comparing it on a day basis like this might not be accurate.
 
 [[ cases_from_positives_area.png ]] 
 
