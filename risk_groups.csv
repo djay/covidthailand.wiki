@@ -1,36 +1,36 @@
 risk,risk_group,count
-Cluster สมุทรสาคร,Work,17800
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,17756
-อยู่ระหว่างการสอบสวน,Investigating,7871
-สถานบันเทิง,Entertainment,4633
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,2671
-อื่นๆ,Unknown,2144
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2055
-State Quarantine,Imported,1513
-Cluster ผับ Thonglor,Entertainment,1088
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1048
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,20969
+Cluster สมุทรสาคร,Work,17897
+อยู่ระหว่างการสอบสวน,Investigating,9202
+สถานบันเทิง,Entertainment,4658
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,2937
+อื่นๆ,Unknown,2683
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2250
+State Quarantine,Imported,1521
+Cluster ผับ Thonglor,Entertainment,1090
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1055
 Cluster บางแค,Community,672
 Cluster ตลาดพรพัฒน์,Community,559
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,512
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,534
 Cluster ระยอง,Entertainment,481
+ระบุไม่ได้,Unknown,479
 ศูนย์กักกัน ผู้ต้องกัก,Work,451
-ระบุไม่ได้,Unknown,428
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,365
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,343
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,386
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,367
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,281
 สนามมวย,Entertainment,277
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,245
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,177
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,178
 พิธีกรรมทางศาสนา,Community,105
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,77
+Cluster จันทบุรี,Entertainment,75
 Cluster บ่อนไก่อ่างทอง,Entertainment,68
-Cluster จันทบุรี,Entertainment,66
+ตรวจก่อนทำหัตถการ,Unknown,67
 Cluster โรงงาน Big Star,Work,64
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
-ตรวจก่อนทำหัตถการ,Unknown,51
+ปอดอักเสบ (Pneumonia),Pneumonia,49
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,44
-ปอดอักเสบ (Pneumonia),Pneumonia,43
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 สัมผัสผู้ป่วยยืนยัน,Contact,38
 Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
