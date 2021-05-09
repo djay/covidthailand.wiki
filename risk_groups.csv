@@ -1,35 +1,35 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,25289
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,26513
 Cluster สมุทรสาคร,Work,17897
-อยู่ระหว่างการสอบสวน,Investigating,11387
-สถานบันเทิง,Entertainment,4691
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,3457
-อื่นๆ,Unknown,2748
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2571
-State Quarantine,Imported,1529
+อยู่ระหว่างการสอบสวน,Investigating,11881
+สถานบันเทิง,Entertainment,4697
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,3976
+อื่นๆ,Unknown,2773
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2661
+State Quarantine,Imported,1535
 Cluster ผับ Thonglor,Entertainment,1093
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1071
-Cluster บางแค,Community,673
-ระบุไม่ได้,Unknown,593
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,569
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1074
+Cluster บางแค,Community,674
+ระบุไม่ได้,Unknown,613
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,589
 Cluster ตลาดพรพัฒน์,Community,559
-Cluster ระยอง,Entertainment,481
+Cluster ระยอง,Entertainment,482
 ศูนย์กักกัน ผู้ต้องกัก,Work,452
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,412
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,413
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,372
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,308
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,311
 สนามมวย,Entertainment,277
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,179
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,180
 พิธีกรรมทางศาสนา,Community,105
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
 Cluster คลองเตย,Entertainment,77
+ตรวจก่อนทำหัตถการ,Unknown,76
 Cluster จันทบุรี,Entertainment,75
-ตรวจก่อนทำหัตถการ,Unknown,74
 Cluster บ่อนไก่อ่างทอง,Entertainment,69
 Cluster โรงงาน Big Star,Work,64
 Cluster ชลบุรี,Entertainment,62
-ปอดอักเสบ (Pneumonia),Pneumonia,56
+ปอดอักเสบ (Pneumonia),Pneumonia,58
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,44
 สัมผัสผู้ป่วยยืนยัน,Contact,41
