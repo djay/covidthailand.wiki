@@ -1,0 +1,19 @@
+index,risk,risk_group,count
+0,Cluster คลองเตย,Entertainment,77
+1,อยู่ระหว่างสอบสวนโรค,Unknown,10
+2,Cluster ตราด ,Community,3
+3,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+4,ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
+5,Cluster ตลาดบางแค,Community,1
+6,Cluster ตลาดบางแค/คลองขวาง,Work,1
+7,Cluster โรงงาน  Big Star,Work,1
+8,"cluster ชลบุรี
+(อยู่ระหว่างการสอบสวน)",Investigating,1
+9,คนไทยมาจากพื้นที่เสี่ยง,Community,1
+10,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
+11,ปอดอักเสบ Pneumonia,Pneumonia,1
+12,ระหว่างการสอบสวนโรค,Investigating,1
+13,"สัมผัสผู้ติดเชื้อยืนยัน
+อยู่ระหว่างสอบสวน",Contact,1
+14,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
+15,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
