@@ -14384,9 +14384,9 @@
       "Tested Quarantine Cum":81676.0
    },
    {
-      "Date":"2021-05-09",
-      "Cases":2101.0,
-      "Cases Cum":83375.0,
+      "Date":"2021-05-10",
+      "Cases":1630.0,
+      "Cases Cum":85005.0,
       "Cases Imported":15.0,
       "Cases Imported Cum":3382.0,
       "Cases In Quarantine":null,
@@ -14401,8 +14401,8 @@
       "Tested Cum":null,
       "Tested Not PUI":null,
       "Tested Not PUI Cum":null,
-      "Tested PUI":14800.0,
-      "Tested PUI Cum":1721797.0,
+      "Tested PUI":5606.0,
+      "Tested PUI Cum":1727403.0,
       "Tested PUI Walkin":null,
       "Tested PUI Walkin Cum":null,
       "Tested PUI Walkin Private":null,
