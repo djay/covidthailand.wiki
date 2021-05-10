@@ -1,77 +1,80 @@
 index,risk,risk_group,count
-0,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,26513
+0,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,28294
 1,Cluster สมุทรสาคร,Work,17897
-2,อยู่ระหว่างการสอบสวน,Investigating,11881
-3,สถานบันเทิง,Entertainment,4697
-4,การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,3976
-5,อื่นๆ,Unknown,2773
-6,ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2661
-7,State Quarantine,Imported,1535
+2,อยู่ระหว่างการสอบสวน,Investigating,12635
+3,สถานบันเทิง,Entertainment,4705
+4,การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,4594
+5,อื่นๆ,Unknown,2884
+6,ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,2800
+7,State Quarantine,Imported,1544
 8,Cluster ผับ Thonglor,Entertainment,1093
-9,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1074
+9,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1084
 10,Cluster บางแค,Community,674
-11,ระบุไม่ได้,Unknown,613
-12,อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,589
+11,ระบุไม่ได้,Unknown,645
+12,อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,605
 13,Cluster ตลาดพรพัฒน์,Community,559
 14,Cluster ระยอง,Entertainment,482
 15,ศูนย์กักกัน ผู้ต้องกัก,Work,452
-16,ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,413
-17,คนไทยเดินทางกลับจากต่างประเทศ,Imported,372
-18,บุคลากรด้านการแพทย์และสาธารณสุข,Work,311
+16,ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,418
+17,คนไทยเดินทางกลับจากต่างประเทศ,Imported,376
+18,บุคลากรด้านการแพทย์และสาธารณสุข,Work,322
 19,สนามมวย,Entertainment,277
 20,คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,180
-21,พิธีกรรมทางศาสนา,Community,105
-22,Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
-23,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
-24,Cluster คลองเตย,Entertainment,77
-25,ตรวจก่อนทำหัตถการ,Unknown,76
-26,Cluster จันทบุรี,Entertainment,75
-27,Cluster บ่อนไก่อ่างทอง,Entertainment,69
-28,Cluster โรงงาน Big Star,Work,64
-29,Cluster ชลบุรี,Entertainment,62
-30,ปอดอักเสบ (Pneumonia),Pneumonia,58
-31,"Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
-32,สัมผัสผู้เดินทางจากต่างประเทศ,Contact,44
-33,สัมผัสผู้ป่วยยืนยัน,Contact,41
-34,Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
-35,Cluster มหาสารคาม,Entertainment,23
-36,Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
-37,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,22
-38,Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
-39,สัมผัสใกล้ชิดผู้ป่วยยันยันก่อนหน้า,Contact,19
-40,ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,17
-41,Cluster ตลาดบางพลี,Work,15
-42,สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,13
-43,Cluster บ่อนเทพารักษ์,Community,12
-44,Cluster Icon siam,Community,11
-45,Cluster The Lounge Salaya,Entertainment,10
-46,อยู่ระหว่างสอบสวนโรค,Unknown,10
-47,Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
-48,Cluster โรงงาน standard can,Work,7
-49,Cluster ตราด,Community,6
-50,สัมผัสผู้ติดเชื้อยืนยัน อยู่ระหว่างสอบสวน,Contact,5
-51,อยู่ระหว่างสอบสวน,Unknown,5
-52,สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,4
-53,Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
-54,Cluster ชลบุรี บริษัทไดกิ้น,Work,3
-55,ไปยังพื้นที่ที่มีการระบาด,Community,3
+21,Cluster คลองเตย,Entertainment,172
+22,พิธีกรรมทางศาสนา,Community,107
+23,Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
+24,ตรวจก่อนทำหัตถการ,Unknown,90
+25,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
+26,อื่น ๆ,Unknown,75
+27,Cluster จันทบุรี,Entertainment,75
+28,Cluster บ่อนไก่อ่างทอง,Entertainment,69
+29,Cluster โรงงาน Big Star,Work,64
+30,Cluster ชลบุรี,Entertainment,62
+31,ปอดอักเสบ (Pneumonia),Pneumonia,60
+32,"Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
+33,สัมผัสผู้เดินทางจากต่างประเทศ,Contact,44
+34,สัมผัสผู้ป่วยยืนยัน,Contact,43
+35,Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
+36,Cluster มหาสารคาม,Entertainment,23
+37,Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
+38,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,22
+39,สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,20
+40,Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
+41,สัมผัสใกล้ชิดผู้ป่วยยันยันก่อนหน้า,Contact,19
+42,ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,17
+43,Cluster ตลาดบางพลี,Work,15
+44,Cluster บ่อนเทพารักษ์,Community,12
+45,Cluster Icon siam,Community,11
+46,Cluster The Lounge Salaya,Entertainment,10
+47,อยู่ระหว่างสอบสวนโรค,Unknown,10
+48,Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
+49,Cluster โรงงาน standard can,Work,7
+50,Cluster ตราด,Community,6
+51,อยู่ระหว่างสอบสวน,Unknown,6
+52,สัมผัสผู้ติดเชื้อยืนยัน อยู่ระหว่างสอบสวน,Contact,5
+53,สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,4
+54,ไปยังพื้นที่ที่มีการระบาด,Community,3
+55,Cluster ชลบุรี บริษัทไดกิ้น,Work,3
 56,Cluster ตราด ,Community,3
-57,Cluster ปากช่อง,Entertainment,2
-58,ร้านอาหาร,Entertainment,2
+57,Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
+58,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
 59,ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
-60,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
-61,ระหว่างสอบสวน,Investigating,1
-62,Cluster ตลาดบางแค,Community,1
-63,"สัมผัสผู้ติดเชื้อยืนยัน
+60,Cluster ปากช่อง,Entertainment,2
+61,ร้านอาหาร,Entertainment,2
+62,Cluster ระยอง วิริยะประกันภัย,Entertainment,1
+63,Cluster ตลาดบางแค/คลองขวาง,Work,1
+64,Cluster ตลาดบางแค,Community,1
+65,"สัมผัสผู้ติดเชื้อยืนยัน
 อยู่ระหว่างสอบสวน",Contact,1
-64,"cluster ชลบุรี
+66,Cluster โรงงาน  Big Star,Work,1
+67,"cluster ชลบุรี
 (อยู่ระหว่างการสอบสวน)",Investigating,1
-65,Cluster ตลาดบางแค/คลองขวาง,Work,1
-66,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
-67,คนไทยมาจากพื้นที่เสี่ยง,Community,1
-68,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
-69,ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานครมหานคร,Community,1
-70,ปอดอักเสบ Pneumonia,Pneumonia,1
-71,Cluster โรงงาน  Big Star,Work,1
-72,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
-73,ระหว่างการสอบสวนโรค,Investigating,1
+68,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
+69,ระหว่างสอบสวน,Investigating,1
+70,ระหว่างการสอบสวนโรค,Investigating,1
+71,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
+72,ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานครมหานคร,Community,1
+73,คนไทยมาจากพื้นที่เสี่ยง,Community,1
+74,Cluster กทม. คลองเตย,Entertainment,1
+75,ปอดอักเสบ Pneumonia,Pneumonia,1
+76,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
