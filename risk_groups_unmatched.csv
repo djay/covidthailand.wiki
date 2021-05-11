@@ -2,21 +2,23 @@ index,risk,risk_group,count
 0,Cluster คลองเตย,Entertainment,172
 1,อื่น ๆ,Unknown,75
 2,อยู่ระหว่างสอบสวนโรค,Unknown,10
-3,Cluster ตราด ,Community,3
-4,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+3,สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
+4,Cluster ตราด ,Community,3
 5,ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
-6,Cluster กทม. คลองเตย,Entertainment,1
-7,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
-8,"สัมผัสผู้ติดเชื้อยืนยัน
+6,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+7,Cluster กทม. คลองเตย,Entertainment,1
+8,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
+9,สัมผัสผู้ป่วยยืนยัน อยุ๋ระหว่างสอบสวน,Contact,1
+10,"สัมผัสผู้ติดเชื้อยืนยัน
 อยู่ระหว่างสอบสวน",Contact,1
-9,ระหว่างการสอบสวนโรค,Investigating,1
-10,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
-11,ปอดอักเสบ Pneumonia,Pneumonia,1
-12,คนไทยมาจากพื้นที่เสี่ยง,Community,1
-13,"cluster ชลบุรี
+11,ระหว่างการสอบสวนโรค,Investigating,1
+12,ปอดอักเสบ Pneumonia,Pneumonia,1
+13,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
+14,คนไทยมาจากพื้นที่เสี่ยง,Community,1
+15,"cluster ชลบุรี
 (อยู่ระหว่างการสอบสวน)",Investigating,1
-14,Cluster โรงงาน  Big Star,Work,1
-15,Cluster ระยอง วิริยะประกันภัย,Entertainment,1
-16,Cluster ตลาดบางแค/คลองขวาง,Work,1
-17,Cluster ตลาดบางแค,Community,1
-18,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
+16,Cluster โรงงาน  Big Star,Work,1
+17,Cluster ระยอง วิริยะประกันภัย,Entertainment,1
+18,Cluster ตลาดบางแค/คลองขวาง,Work,1
+19,Cluster ตลาดบางแค,Community,1
+20,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
