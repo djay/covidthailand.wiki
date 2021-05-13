@@ -1757,7 +1757,7 @@
    {
       "Date":"2021-01-13",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":4.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -6734,7 +6734,7 @@
    {
       "Date":"2021-01-22",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":2.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -9524,7 +9524,7 @@
    {
       "Date":"2021-01-27",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -14492,7 +14492,7 @@
    {
       "Date":"2021-02-05",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":3.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -15050,7 +15050,7 @@
    {
       "Date":"2021-02-06",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -16166,7 +16166,7 @@
    {
       "Date":"2021-02-08",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -16724,7 +16724,7 @@
    {
       "Date":"2021-02-09",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":3.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -18380,7 +18380,7 @@
    {
       "Date":"2021-02-12",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":4.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -18929,7 +18929,7 @@
    {
       "Date":"2021-02-13",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":2.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -20027,7 +20027,7 @@
    {
       "Date":"2021-02-15",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -32825,7 +32825,7 @@
    {
       "Date":"2021-03-10",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -36281,7 +36281,7 @@
    {
       "Date":"2021-03-16",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":2.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -36875,7 +36875,7 @@
    {
       "Date":"2021-03-17",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":3.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -37469,7 +37469,7 @@
    {
       "Date":"2021-03-18",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":3.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -39251,7 +39251,7 @@
    {
       "Date":"2021-03-21",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":6.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -39845,7 +39845,7 @@
    {
       "Date":"2021-03-22",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -50888,7 +50888,7 @@
    {
       "Date":"2021-04-09",
       "Province":"Phetchabun",
-      "Cases":2.0,
+      "Cases":6.0,
       "Cases Proactive":null,
       "Cases Walkin":2.0,
       "Deaths":null,
@@ -51572,7 +51572,7 @@
    {
       "Date":"2021-04-10",
       "Province":"Phetchabun",
-      "Cases":2.0,
+      "Cases":6.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -52229,7 +52229,7 @@
    {
       "Date":"2021-04-11",
       "Province":"Phetchabun",
-      "Cases":3.0,
+      "Cases":12.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -54281,7 +54281,7 @@
    {
       "Date":"2021-04-14",
       "Province":"Phetchabun",
-      "Cases":3.0,
+      "Cases":13.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -54974,7 +54974,7 @@
    {
       "Date":"2021-04-15",
       "Province":"Phetchabun",
-      "Cases":5.0,
+      "Cases":34.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -55667,7 +55667,7 @@
    {
       "Date":"2021-04-16",
       "Province":"Phetchabun",
-      "Cases":1.0,
+      "Cases":18.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -56360,7 +56360,7 @@
    {
       "Date":"2021-04-17",
       "Province":"Phetchabun",
-      "Cases":2.0,
+      "Cases":22.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -57044,7 +57044,7 @@
    {
       "Date":"2021-04-18",
       "Province":"Phetchabun",
-      "Cases":7.0,
+      "Cases":30.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -57728,7 +57728,7 @@
    {
       "Date":"2021-04-19",
       "Province":"Phetchabun",
-      "Cases":6.0,
+      "Cases":41.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -58412,7 +58412,7 @@
    {
       "Date":"2021-04-20",
       "Province":"Phetchabun",
-      "Cases":2.0,
+      "Cases":45.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -59096,7 +59096,7 @@
    {
       "Date":"2021-04-21",
       "Province":"Phetchabun",
-      "Cases":4.0,
+      "Cases":29.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -59780,7 +59780,7 @@
    {
       "Date":"2021-04-22",
       "Province":"Phetchabun",
-      "Cases":1.0,
+      "Cases":22.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -60464,7 +60464,7 @@
    {
       "Date":"2021-04-23",
       "Province":"Phetchabun",
-      "Cases":4.0,
+      "Cases":26.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -61148,7 +61148,7 @@
    {
       "Date":"2021-04-24",
       "Province":"Phetchabun",
-      "Cases":1.0,
+      "Cases":27.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -61832,7 +61832,7 @@
    {
       "Date":"2021-04-25",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":17.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -62516,7 +62516,7 @@
    {
       "Date":"2021-04-26",
       "Province":"Phetchabun",
-      "Cases":10.0,
+      "Cases":42.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -63200,7 +63200,7 @@
    {
       "Date":"2021-04-27",
       "Province":"Phetchabun",
-      "Cases":7.0,
+      "Cases":36.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -63893,7 +63893,7 @@
    {
       "Date":"2021-04-28",
       "Province":"Phetchabun",
-      "Cases":1.0,
+      "Cases":20.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -64577,7 +64577,7 @@
    {
       "Date":"2021-04-29",
       "Province":"Phetchabun",
-      "Cases":2.0,
+      "Cases":11.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -65261,7 +65261,7 @@
    {
       "Date":"2021-04-30",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":9.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -65945,7 +65945,7 @@
    {
       "Date":"2021-05-01",
       "Province":"Phetchabun",
-      "Cases":0.0,
+      "Cases":7.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -67322,7 +67322,7 @@
    {
       "Date":"2021-05-03",
       "Province":"Phetchabun",
-      "Cases":2.0,
+      "Cases":23.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
@@ -73901,7 +73901,7 @@
    {
       "Date":"2021-05-13",
       "Province":"Bangkok",
-      "Cases":null,
+      "Cases":3904.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":17.0,
@@ -73964,7 +73964,7 @@
    {
       "Date":"2021-05-13",
       "Province":"Chiang Mai",
-      "Cases":null,
+      "Cases":10.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":2.0,
@@ -73978,6 +73978,15 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":1.0
+   },
+   {
+      "Date":"2021-05-13",
+      "Province":"Chonburi",
+      "Cases":56.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":6.0
    },
    {
       "Date":"2021-05-13",
@@ -74108,7 +74117,7 @@
    {
       "Date":"2021-05-13",
       "Province":"Nakhon Pathom",
-      "Cases":null,
+      "Cases":21.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":1.0,
@@ -74126,7 +74135,7 @@
    {
       "Date":"2021-05-13",
       "Province":"Nakhon Ratchasima",
-      "Cases":null,
+      "Cases":11.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":3.0,
@@ -74188,8 +74197,17 @@
    },
    {
       "Date":"2021-05-13",
+      "Province":"Nonthaburi",
+      "Cases":78.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":4.0
+   },
+   {
+      "Date":"2021-05-13",
       "Province":"Pathum Thani",
-      "Cases":null,
+      "Cases":105.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":2.0,
@@ -74269,6 +74287,15 @@
    },
    {
       "Date":"2021-05-13",
+      "Province":"Phra Nakhon Si Ayutthaya",
+      "Cases":39.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":4.0
+   },
+   {
+      "Date":"2021-05-13",
       "Province":"Phrae",
       "Cases":2.0,
       "Cases Proactive":null,
@@ -74296,6 +74323,15 @@
    },
    {
       "Date":"2021-05-13",
+      "Province":"Prachuap Khiri Khan",
+      "Cases":41.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":5.0
+   },
+   {
+      "Date":"2021-05-13",
       "Province":"Ranong",
       "Cases":8.0,
       "Cases Proactive":null,
@@ -74311,6 +74347,15 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":5.0
+   },
+   {
+      "Date":"2021-05-13",
+      "Province":"Rayong",
+      "Cases":30.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":6.0
    },
    {
       "Date":"2021-05-13",
@@ -74338,6 +74383,24 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":8.0
+   },
+   {
+      "Date":"2021-05-13",
+      "Province":"Samut Prakan",
+      "Cases":194.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":6.0
+   },
+   {
+      "Date":"2021-05-13",
+      "Province":"Samut Sakhon",
+      "Cases":57.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":5.0
    },
    {
       "Date":"2021-05-13",
@@ -74386,6 +74449,15 @@
    },
    {
       "Date":"2021-05-13",
+      "Province":"Songkhla",
+      "Cases":27.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":12.0
+   },
+   {
+      "Date":"2021-05-13",
       "Province":"Sukhothai",
       "Cases":1.0,
       "Cases Proactive":null,
@@ -74405,7 +74477,7 @@
    {
       "Date":"2021-05-13",
       "Province":"Surat Thani",
-      "Cases":null,
+      "Cases":73.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":1.0,

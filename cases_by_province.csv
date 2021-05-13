@@ -194,7 +194,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-01-13,Nonthaburi,2.0,,,,4.0
 2021-01-13,Pathum Thani,15.0,,,,4.0
 2021-01-13,Phatthalung,0.0,,,,12.0
-2021-01-13,Phetchabun,0.0,,,,2.0
+2021-01-13,Phetchabun,4.0,,,,2.0
 2021-01-13,Phichit,0.0,,,,3.0
 2021-01-13,Phitsanulok,1.0,,,,2.0
 2021-01-13,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -747,7 +747,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-01-22,Nonthaburi,1.0,,,,4.0
 2021-01-22,Pathum Thani,6.0,,,,4.0
 2021-01-22,Phatthalung,0.0,,,,12.0
-2021-01-22,Phetchabun,0.0,,,,2.0
+2021-01-22,Phetchabun,2.0,,,,2.0
 2021-01-22,Phichit,0.0,,,,3.0
 2021-01-22,Phitsanulok,0.0,,,,2.0
 2021-01-22,Phra Nakhon Si Ayutthaya,2.0,,,,4.0
@@ -1057,7 +1057,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-01-27,Nonthaburi,1.0,,,,4.0
 2021-01-27,Pathum Thani,1.0,,,,4.0
 2021-01-27,Phatthalung,0.0,,,,12.0
-2021-01-27,Phetchabun,0.0,,,,2.0
+2021-01-27,Phetchabun,1.0,,,,2.0
 2021-01-27,Phichit,0.0,,,,3.0
 2021-01-27,Phitsanulok,0.0,,,,2.0
 2021-01-27,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -1609,7 +1609,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-05,Nonthaburi,0.0,,,,4.0
 2021-02-05,Pathum Thani,0.0,,,,4.0
 2021-02-05,Phatthalung,0.0,,,,12.0
-2021-02-05,Phetchabun,0.0,,,,2.0
+2021-02-05,Phetchabun,3.0,,,,2.0
 2021-02-05,Phichit,0.0,,,,3.0
 2021-02-05,Phitsanulok,0.0,,,,2.0
 2021-02-05,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -1671,7 +1671,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-06,Nonthaburi,0.0,,,,4.0
 2021-02-06,Pathum Thani,0.0,,,,4.0
 2021-02-06,Phatthalung,0.0,,,,12.0
-2021-02-06,Phetchabun,0.0,,,,2.0
+2021-02-06,Phetchabun,1.0,,,,2.0
 2021-02-06,Phichit,0.0,,,,3.0
 2021-02-06,Phitsanulok,0.0,,,,2.0
 2021-02-06,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -1795,7 +1795,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-08,Nonthaburi,0.0,,,,4.0
 2021-02-08,Pathum Thani,4.0,,,,4.0
 2021-02-08,Phatthalung,0.0,,,,12.0
-2021-02-08,Phetchabun,0.0,,,,2.0
+2021-02-08,Phetchabun,1.0,,,,2.0
 2021-02-08,Phichit,0.0,,,,3.0
 2021-02-08,Phitsanulok,0.0,,,,2.0
 2021-02-08,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -1857,7 +1857,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-09,Nonthaburi,2.0,,,,4.0
 2021-02-09,Pathum Thani,0.0,,,,4.0
 2021-02-09,Phatthalung,0.0,,,,12.0
-2021-02-09,Phetchabun,0.0,,,,2.0
+2021-02-09,Phetchabun,3.0,,,,2.0
 2021-02-09,Phichit,0.0,,,,3.0
 2021-02-09,Phitsanulok,0.0,,,,2.0
 2021-02-09,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -2041,7 +2041,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-12,Nonthaburi,1.0,,,,4.0
 2021-02-12,Pathum Thani,56.0,,,,4.0
 2021-02-12,Phatthalung,0.0,,,,12.0
-2021-02-12,Phetchabun,0.0,,,,2.0
+2021-02-12,Phetchabun,4.0,,,,2.0
 2021-02-12,Phichit,0.0,,,,3.0
 2021-02-12,Phitsanulok,0.0,,,,2.0
 2021-02-12,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -2102,7 +2102,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-13,Nonthaburi,0.0,,,,4.0
 2021-02-13,Pathum Thani,1.0,,,,4.0
 2021-02-13,Phatthalung,0.0,,,,12.0
-2021-02-13,Phetchabun,0.0,,,,2.0
+2021-02-13,Phetchabun,2.0,,,,2.0
 2021-02-13,Phichit,0.0,,,,3.0
 2021-02-13,Phitsanulok,0.0,,,,2.0
 2021-02-13,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -2224,7 +2224,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-15,Nonthaburi,0.0,,,,4.0
 2021-02-15,Pathum Thani,50.0,,,,4.0
 2021-02-15,Phatthalung,0.0,,,,12.0
-2021-02-15,Phetchabun,0.0,,,,2.0
+2021-02-15,Phetchabun,1.0,,,,2.0
 2021-02-15,Phichit,0.0,,,,3.0
 2021-02-15,Phitsanulok,0.0,,,,2.0
 2021-02-15,Phra Nakhon Si Ayutthaya,0.0,,,,4.0
@@ -3646,7 +3646,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-10,Nonthaburi,0.0,,,,4.0
 2021-03-10,Pathum Thani,8.0,5.0,3.0,,4.0
 2021-03-10,Phatthalung,0.0,,,,12.0
-2021-03-10,Phetchabun,0.0,,,,2.0
+2021-03-10,Phetchabun,1.0,,,,2.0
 2021-03-10,Phetchaburi,1.0,,1.0,,5.0
 2021-03-10,Phichit,0.0,,,,3.0
 2021-03-10,Phitsanulok,0.0,,,,2.0
@@ -4030,7 +4030,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-16,Nonthaburi,0.0,,,,4.0
 2021-03-16,Pathum Thani,4.0,2.0,2.0,,4.0
 2021-03-16,Phatthalung,0.0,,,,12.0
-2021-03-16,Phetchabun,0.0,,,,2.0
+2021-03-16,Phetchabun,2.0,,,,2.0
 2021-03-16,Phetchaburi,2.0,,1.0,,5.0
 2021-03-16,Phichit,0.0,,,,3.0
 2021-03-16,Phitsanulok,0.0,,,,2.0
@@ -4096,7 +4096,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-17,Nonthaburi,2.0,1.0,1.0,,4.0
 2021-03-17,Pathum Thani,1.0,,1.0,,4.0
 2021-03-17,Phatthalung,0.0,,,,12.0
-2021-03-17,Phetchabun,0.0,,,,2.0
+2021-03-17,Phetchabun,3.0,,,,2.0
 2021-03-17,Phetchaburi,3.0,1.0,2.0,,5.0
 2021-03-17,Phichit,0.0,,,,3.0
 2021-03-17,Phitsanulok,0.0,,,,2.0
@@ -4162,7 +4162,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-18,Nonthaburi,1.0,,1.0,,4.0
 2021-03-18,Pathum Thani,2.0,1.0,1.0,,4.0
 2021-03-18,Phatthalung,0.0,,,,12.0
-2021-03-18,Phetchabun,0.0,,,,2.0
+2021-03-18,Phetchabun,3.0,,,,2.0
 2021-03-18,Phetchaburi,3.0,3.0,,,5.0
 2021-03-18,Phichit,0.0,,,,3.0
 2021-03-18,Phitsanulok,0.0,,,,2.0
@@ -4360,7 +4360,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-21,Nonthaburi,0.0,,,,4.0
 2021-03-21,Pathum Thani,13.0,9.0,4.0,,4.0
 2021-03-21,Phatthalung,0.0,,,,12.0
-2021-03-21,Phetchabun,0.0,,,,2.0
+2021-03-21,Phetchabun,6.0,,,,2.0
 2021-03-21,Phetchaburi,6.0,,6.0,,5.0
 2021-03-21,Phichit,0.0,,,,3.0
 2021-03-21,Phitsanulok,0.0,,,,2.0
@@ -4426,7 +4426,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-22,Nonthaburi,1.0,,1.0,,4.0
 2021-03-22,Pathum Thani,6.0,5.0,1.0,,4.0
 2021-03-22,Phatthalung,0.0,,,,12.0
-2021-03-22,Phetchabun,0.0,,,,2.0
+2021-03-22,Phetchabun,1.0,,,,2.0
 2021-03-22,Phetchaburi,1.0,1.0,,,5.0
 2021-03-22,Phichit,0.0,,,,3.0
 2021-03-22,Phitsanulok,0.0,,,,2.0
@@ -5653,7 +5653,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-09,Phang Nga,0.0,,,,11.0
 2021-04-09,Phatthalung,0.0,,,,12.0
 2021-04-09,Phayao,0.0,,,,1.0
-2021-04-09,Phetchabun,2.0,,2.0,,2.0
+2021-04-09,Phetchabun,6.0,,2.0,,2.0
 2021-04-09,Phetchaburi,,,4.0,,5.0
 2021-04-09,Phichit,0.0,,,,3.0
 2021-04-09,Phitsanulok,2.0,,1.0,,2.0
@@ -5729,7 +5729,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-10,Phang Nga,0.0,,,,11.0
 2021-04-10,Phatthalung,0.0,,,,12.0
 2021-04-10,Phayao,3.0,,,,1.0
-2021-04-10,Phetchabun,2.0,,,,2.0
+2021-04-10,Phetchabun,6.0,,,,2.0
 2021-04-10,Phichit,1.0,,,,3.0
 2021-04-10,Phitsanulok,0.0,,,,2.0
 2021-04-10,Phra Nakhon Si Ayutthaya,3.0,,,1.0,4.0
@@ -5802,7 +5802,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-11,Phang Nga,0.0,,,,11.0
 2021-04-11,Phatthalung,2.0,,,,12.0
 2021-04-11,Phayao,1.0,,,,1.0
-2021-04-11,Phetchabun,3.0,,,,2.0
+2021-04-11,Phetchabun,12.0,,,,2.0
 2021-04-11,Phichit,0.0,,,,3.0
 2021-04-11,Phitsanulok,1.0,,,,2.0
 2021-04-11,Phra Nakhon Si Ayutthaya,5.0,,,,4.0
@@ -6030,7 +6030,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-14,Phang Nga,3.0,,,,11.0
 2021-04-14,Phatthalung,0.0,,,,12.0
 2021-04-14,Phayao,0.0,,,,1.0
-2021-04-14,Phetchabun,3.0,,,,2.0
+2021-04-14,Phetchabun,13.0,,,,2.0
 2021-04-14,Phetchaburi,10.0,,,,5.0
 2021-04-14,Phichit,0.0,,,,3.0
 2021-04-14,Phitsanulok,3.0,,,,2.0
@@ -6107,7 +6107,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-15,Phang Nga,2.0,,,,11.0
 2021-04-15,Phatthalung,0.0,,,,12.0
 2021-04-15,Phayao,0.0,,,,1.0
-2021-04-15,Phetchabun,5.0,,,,2.0
+2021-04-15,Phetchabun,34.0,,,,2.0
 2021-04-15,Phetchaburi,29.0,,,,5.0
 2021-04-15,Phichit,0.0,,,,3.0
 2021-04-15,Phitsanulok,34.0,,,,2.0
@@ -6184,7 +6184,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-16,Phang Nga,1.0,,,,11.0
 2021-04-16,Phatthalung,4.0,,,,12.0
 2021-04-16,Phayao,9.0,,,,1.0
-2021-04-16,Phetchabun,1.0,,,,2.0
+2021-04-16,Phetchabun,18.0,,,,2.0
 2021-04-16,Phetchaburi,17.0,,,,5.0
 2021-04-16,Phichit,0.0,,,,3.0
 2021-04-16,Phitsanulok,8.0,,,,2.0
@@ -6261,7 +6261,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-17,Phang Nga,2.0,,,,11.0
 2021-04-17,Phatthalung,2.0,,,,12.0
 2021-04-17,Phayao,21.0,,,,1.0
-2021-04-17,Phetchabun,2.0,,,,2.0
+2021-04-17,Phetchabun,22.0,,,,2.0
 2021-04-17,Phichit,3.0,,,,3.0
 2021-04-17,Phitsanulok,25.0,,,,2.0
 2021-04-17,Phra Nakhon Si Ayutthaya,13.0,,,,4.0
@@ -6337,7 +6337,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-18,Phang Nga,1.0,,,,11.0
 2021-04-18,Phatthalung,3.0,,,,12.0
 2021-04-18,Phayao,8.0,,,,1.0
-2021-04-18,Phetchabun,7.0,,,,2.0
+2021-04-18,Phetchabun,30.0,,,,2.0
 2021-04-18,Phichit,0.0,,,,3.0
 2021-04-18,Phitsanulok,45.0,,,,2.0
 2021-04-18,Phra Nakhon Si Ayutthaya,7.0,,,,4.0
@@ -6413,7 +6413,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-19,Phang Nga,4.0,,,,11.0
 2021-04-19,Phatthalung,10.0,,,,12.0
 2021-04-19,Phayao,6.0,,,,1.0
-2021-04-19,Phetchabun,6.0,,,,2.0
+2021-04-19,Phetchabun,41.0,,,,2.0
 2021-04-19,Phichit,0.0,,,,3.0
 2021-04-19,Phitsanulok,26.0,,,,2.0
 2021-04-19,Phra Nakhon Si Ayutthaya,42.0,,,,4.0
@@ -6489,7 +6489,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-20,Phang Nga,2.0,,,,11.0
 2021-04-20,Phatthalung,13.0,,,,12.0
 2021-04-20,Phayao,8.0,,,,1.0
-2021-04-20,Phetchabun,2.0,,,,2.0
+2021-04-20,Phetchabun,45.0,,,,2.0
 2021-04-20,Phichit,0.0,,,,3.0
 2021-04-20,Phitsanulok,17.0,,,,2.0
 2021-04-20,Phra Nakhon Si Ayutthaya,18.0,,,1.0,4.0
@@ -6565,7 +6565,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-21,Phang Nga,4.0,,,,11.0
 2021-04-21,Phatthalung,19.0,,,,12.0
 2021-04-21,Phayao,3.0,,,,1.0
-2021-04-21,Phetchabun,4.0,,,,2.0
+2021-04-21,Phetchabun,29.0,,,,2.0
 2021-04-21,Phichit,0.0,,,,3.0
 2021-04-21,Phitsanulok,10.0,,,,2.0
 2021-04-21,Phra Nakhon Si Ayutthaya,21.0,,,,4.0
@@ -6641,7 +6641,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-22,Phang Nga,5.0,,,,11.0
 2021-04-22,Phatthalung,6.0,,,1.0,12.0
 2021-04-22,Phayao,4.0,,,,1.0
-2021-04-22,Phetchabun,1.0,,,,2.0
+2021-04-22,Phetchabun,22.0,,,,2.0
 2021-04-22,Phichit,0.0,,,,3.0
 2021-04-22,Phitsanulok,10.0,,,,2.0
 2021-04-22,Phra Nakhon Si Ayutthaya,25.0,,,,4.0
@@ -6717,7 +6717,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-23,Phang Nga,2.0,,,,11.0
 2021-04-23,Phatthalung,10.0,,,,12.0
 2021-04-23,Phayao,3.0,,,,1.0
-2021-04-23,Phetchabun,4.0,,,,2.0
+2021-04-23,Phetchabun,26.0,,,,2.0
 2021-04-23,Phichit,4.0,,,,3.0
 2021-04-23,Phitsanulok,9.0,,,,2.0
 2021-04-23,Phra Nakhon Si Ayutthaya,31.0,,,4.0,4.0
@@ -6793,7 +6793,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-24,Phang Nga,0.0,,,,11.0
 2021-04-24,Phatthalung,14.0,,,,12.0
 2021-04-24,Phayao,4.0,,,,1.0
-2021-04-24,Phetchabun,1.0,,,,2.0
+2021-04-24,Phetchabun,27.0,,,,2.0
 2021-04-24,Phichit,2.0,,,,3.0
 2021-04-24,Phitsanulok,12.0,,,,2.0
 2021-04-24,Phra Nakhon Si Ayutthaya,24.0,,,,4.0
@@ -6869,7 +6869,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-25,Phang Nga,0.0,,,,11.0
 2021-04-25,Phatthalung,14.0,,,,12.0
 2021-04-25,Phayao,2.0,,,,1.0
-2021-04-25,Phetchabun,0.0,,,,2.0
+2021-04-25,Phetchabun,17.0,,,,2.0
 2021-04-25,Phichit,6.0,,,,3.0
 2021-04-25,Phitsanulok,9.0,,,,2.0
 2021-04-25,Phra Nakhon Si Ayutthaya,28.0,,,,4.0
@@ -6945,7 +6945,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-26,Phang Nga,2.0,,,,11.0
 2021-04-26,Phatthalung,11.0,,,,12.0
 2021-04-26,Phayao,0.0,,,,1.0
-2021-04-26,Phetchabun,10.0,,,,2.0
+2021-04-26,Phetchabun,42.0,,,,2.0
 2021-04-26,Phichit,5.0,,,,3.0
 2021-04-26,Phitsanulok,12.0,,,,2.0
 2021-04-26,Phra Nakhon Si Ayutthaya,9.0,,,,4.0
@@ -7021,7 +7021,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-27,Phang Nga,4.0,,,,11.0
 2021-04-27,Phatthalung,7.0,,,,12.0
 2021-04-27,Phayao,4.0,,,,1.0
-2021-04-27,Phetchabun,7.0,,,,2.0
+2021-04-27,Phetchabun,36.0,,,,2.0
 2021-04-27,Phetchaburi,,,,1.0,5.0
 2021-04-27,Phichit,5.0,,,,3.0
 2021-04-27,Phitsanulok,4.0,,,,2.0
@@ -7098,7 +7098,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-28,Phang Nga,1.0,,,,11.0
 2021-04-28,Phatthalung,19.0,,,,12.0
 2021-04-28,Phayao,5.0,,,,1.0
-2021-04-28,Phetchabun,1.0,,,,2.0
+2021-04-28,Phetchabun,20.0,,,,2.0
 2021-04-28,Phichit,19.0,,,,3.0
 2021-04-28,Phitsanulok,16.0,,,,2.0
 2021-04-28,Phra Nakhon Si Ayutthaya,27.0,,,,4.0
@@ -7174,7 +7174,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-29,Phang Nga,1.0,,,,11.0
 2021-04-29,Phatthalung,10.0,,,,12.0
 2021-04-29,Phayao,2.0,,,,1.0
-2021-04-29,Phetchabun,2.0,,,,2.0
+2021-04-29,Phetchabun,11.0,,,,2.0
 2021-04-29,Phichit,0.0,,,,3.0
 2021-04-29,Phitsanulok,6.0,,,,2.0
 2021-04-29,Phra Nakhon Si Ayutthaya,24.0,,,1.0,4.0
@@ -7250,7 +7250,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-30,Phang Nga,0.0,,,,11.0
 2021-04-30,Phatthalung,25.0,,,1.0,12.0
 2021-04-30,Phayao,0.0,,,,1.0
-2021-04-30,Phetchabun,0.0,,,,2.0
+2021-04-30,Phetchabun,9.0,,,,2.0
 2021-04-30,Phichit,3.0,,,,3.0
 2021-04-30,Phitsanulok,14.0,,,,2.0
 2021-04-30,Phra Nakhon Si Ayutthaya,25.0,,,,4.0
@@ -7326,7 +7326,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-01,Phang Nga,0.0,,,,11.0
 2021-05-01,Phatthalung,25.0,,,,12.0
 2021-05-01,Phayao,0.0,,,,1.0
-2021-05-01,Phetchabun,0.0,,,,2.0
+2021-05-01,Phetchabun,7.0,,,,2.0
 2021-05-01,Phetchaburi,,,,1.0,5.0
 2021-05-01,Phichit,2.0,,,,3.0
 2021-05-01,Phitsanulok,5.0,,,,2.0
@@ -7479,7 +7479,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-03,Phang Nga,3.0,,,,11.0
 2021-05-03,Phatthalung,43.0,,,,12.0
 2021-05-03,Phayao,1.0,,,,1.0
-2021-05-03,Phetchabun,2.0,,,,2.0
+2021-05-03,Phetchabun,23.0,,,,2.0
 2021-05-03,Phetchaburi,,,,1.0,5.0
 2021-05-03,Phichit,6.0,,,,3.0
 2021-05-03,Phitsanulok,3.0,,,,2.0
@@ -8210,15 +8210,16 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-12,Yasothon,0.0,,,,10.0
 2021-05-13,Amnat Charoen,0.0,,,,10.0
 2021-05-13,Ang Thong,8.0,,,,4.0
-2021-05-13,Bangkok,,,,17.0,13.0
+2021-05-13,Bangkok,3904.0,,,17.0,13.0
 2021-05-13,Bueng Kan,1.0,,,,8.0
 2021-05-13,Buriram,3.0,,,,9.0
 2021-05-13,Chachoengsao,9.0,,,,6.0
 2021-05-13,Chai Nat,1.0,,,,3.0
 2021-05-13,Chaiyaphum,10.0,,,,9.0
 2021-05-13,Chanthaburi,14.0,,,,6.0
-2021-05-13,Chiang Mai,,,,2.0,1.0
+2021-05-13,Chiang Mai,10.0,,,2.0,1.0
 2021-05-13,Chiang Rai,6.0,,,,1.0
+2021-05-13,Chonburi,56.0,,,,6.0
 2021-05-13,Chumphon,0.0,,,,11.0
 2021-05-13,Kalasin,0.0,,,,7.0
 2021-05-13,Kamphaeng Phet,1.0,,,,3.0
@@ -8233,16 +8234,17 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-13,Maha Sarakham,3.0,,,,7.0
 2021-05-13,Mukdahan,0.0,,,,8.0
 2021-05-13,Nakhon Nayok,5.0,,,,4.0
-2021-05-13,Nakhon Pathom,,,,1.0,5.0
+2021-05-13,Nakhon Pathom,21.0,,,1.0,5.0
 2021-05-13,Nakhon Phanom,2.0,,,,8.0
-2021-05-13,Nakhon Ratchasima,,,,3.0,9.0
+2021-05-13,Nakhon Ratchasima,11.0,,,3.0,9.0
 2021-05-13,Nakhon Sawan,2.0,,,,3.0
 2021-05-13,Nakhon Si Thammarat,20.0,,,1.0,11.0
 2021-05-13,Nan,0.0,,,,1.0
 2021-05-13,Narathiwat,2.0,,,,12.0
 2021-05-13,Nong Bua Lamphu,0.0,,,,8.0
 2021-05-13,Nong Khai,0.0,,,,8.0
-2021-05-13,Pathum Thani,,,,2.0,4.0
+2021-05-13,Nonthaburi,78.0,,,,4.0
+2021-05-13,Pathum Thani,105.0,,,2.0,4.0
 2021-05-13,Pattani,11.0,,,,12.0
 2021-05-13,Phang Nga,1.0,,,,11.0
 2021-05-13,Phatthalung,5.0,,,,12.0
@@ -8251,22 +8253,28 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-13,Phetchaburi,2.0,,,1.0,5.0
 2021-05-13,Phichit,2.0,,,,3.0
 2021-05-13,Phitsanulok,2.0,,,,2.0
+2021-05-13,Phra Nakhon Si Ayutthaya,39.0,,,,4.0
 2021-05-13,Phrae,2.0,,,,1.0
 2021-05-13,Phuket,19.0,,,1.0,11.0
 2021-05-13,Prachinburi,6.0,,,,6.0
+2021-05-13,Prachuap Khiri Khan,41.0,,,,5.0
 2021-05-13,Ranong,8.0,,,,11.0
 2021-05-13,Ratchaburi,16.0,,,,5.0
+2021-05-13,Rayong,30.0,,,,6.0
 2021-05-13,Roi Et,3.0,,,,7.0
 2021-05-13,Sa Kaeo,5.0,,,,6.0
 2021-05-13,Sakon Nakhon,1.0,,,,8.0
+2021-05-13,Samut Prakan,194.0,,,,6.0
+2021-05-13,Samut Sakhon,57.0,,,,5.0
 2021-05-13,Samut Songkhram,4.0,,,,5.0
 2021-05-13,Saraburi,5.0,,,1.0,4.0
 2021-05-13,Satun,0.0,,,,12.0
 2021-05-13,Sing Buri,1.0,,,,4.0
 2021-05-13,Sisaket,3.0,,,,10.0
+2021-05-13,Songkhla,27.0,,,,12.0
 2021-05-13,Sukhothai,1.0,,,,2.0
 2021-05-13,Suphan Buri,5.0,,,,5.0
-2021-05-13,Surat Thani,,,,1.0,11.0
+2021-05-13,Surat Thani,73.0,,,1.0,11.0
 2021-05-13,Surin,1.0,,,1.0,9.0
 2021-05-13,Tak,0.0,,,,2.0
 2021-05-13,Trang,5.0,,,,12.0
