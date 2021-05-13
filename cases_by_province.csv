@@ -8171,6 +8171,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-12,Pattani,28.0,,,,12.0
 2021-05-12,Phang Nga,3.0,,,,11.0
 2021-05-12,Phatthalung,6.0,,,,12.0
+2021-05-12,Phayao,0.0,,,,1.0
 2021-05-12,Phetchabun,10.0,,,1.0,2.0
 2021-05-12,Phetchaburi,2.0,,,,5.0
 2021-05-12,Phichit,2.0,,,,3.0
@@ -8207,3 +8208,72 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-12,Uttaradit,0.0,,,,2.0
 2021-05-12,Yala,17.0,,,,12.0
 2021-05-12,Yasothon,0.0,,,,10.0
+2021-05-13,Amnat Charoen,0.0,,,,10.0
+2021-05-13,Ang Thong,8.0,,,,4.0
+2021-05-13,Bangkok,,,,17.0,13.0
+2021-05-13,Bueng Kan,1.0,,,,8.0
+2021-05-13,Buriram,3.0,,,,9.0
+2021-05-13,Chachoengsao,9.0,,,,6.0
+2021-05-13,Chai Nat,1.0,,,,3.0
+2021-05-13,Chaiyaphum,10.0,,,,9.0
+2021-05-13,Chanthaburi,14.0,,,,6.0
+2021-05-13,Chiang Mai,,,,2.0,1.0
+2021-05-13,Chiang Rai,6.0,,,,1.0
+2021-05-13,Chumphon,0.0,,,,11.0
+2021-05-13,Kalasin,0.0,,,,7.0
+2021-05-13,Kamphaeng Phet,1.0,,,,3.0
+2021-05-13,Kanchanaburi,1.0,,,,5.0
+2021-05-13,Khon Kaen,6.0,,,,7.0
+2021-05-13,Krabi,8.0,,,,11.0
+2021-05-13,Lampang,3.0,,,,1.0
+2021-05-13,Lamphun,1.0,,,,1.0
+2021-05-13,Loei,1.0,,,,8.0
+2021-05-13,Lopburi,0.0,,,,4.0
+2021-05-13,Mae Hong Son,0.0,,,,1.0
+2021-05-13,Maha Sarakham,3.0,,,,7.0
+2021-05-13,Mukdahan,0.0,,,,8.0
+2021-05-13,Nakhon Nayok,5.0,,,,4.0
+2021-05-13,Nakhon Pathom,,,,1.0,5.0
+2021-05-13,Nakhon Phanom,2.0,,,,8.0
+2021-05-13,Nakhon Ratchasima,,,,3.0,9.0
+2021-05-13,Nakhon Sawan,2.0,,,,3.0
+2021-05-13,Nakhon Si Thammarat,20.0,,,1.0,11.0
+2021-05-13,Nan,0.0,,,,1.0
+2021-05-13,Narathiwat,2.0,,,,12.0
+2021-05-13,Nong Bua Lamphu,0.0,,,,8.0
+2021-05-13,Nong Khai,0.0,,,,8.0
+2021-05-13,Pathum Thani,,,,2.0,4.0
+2021-05-13,Pattani,11.0,,,,12.0
+2021-05-13,Phang Nga,1.0,,,,11.0
+2021-05-13,Phatthalung,5.0,,,,12.0
+2021-05-13,Phayao,0.0,,,1.0,1.0
+2021-05-13,Phetchabun,2.0,,,,2.0
+2021-05-13,Phetchaburi,2.0,,,1.0,5.0
+2021-05-13,Phichit,2.0,,,,3.0
+2021-05-13,Phitsanulok,2.0,,,,2.0
+2021-05-13,Phrae,2.0,,,,1.0
+2021-05-13,Phuket,19.0,,,1.0,11.0
+2021-05-13,Prachinburi,6.0,,,,6.0
+2021-05-13,Ranong,8.0,,,,11.0
+2021-05-13,Ratchaburi,16.0,,,,5.0
+2021-05-13,Roi Et,3.0,,,,7.0
+2021-05-13,Sa Kaeo,5.0,,,,6.0
+2021-05-13,Sakon Nakhon,1.0,,,,8.0
+2021-05-13,Samut Songkhram,4.0,,,,5.0
+2021-05-13,Saraburi,5.0,,,1.0,4.0
+2021-05-13,Satun,0.0,,,,12.0
+2021-05-13,Sing Buri,1.0,,,,4.0
+2021-05-13,Sisaket,3.0,,,,10.0
+2021-05-13,Sukhothai,1.0,,,,2.0
+2021-05-13,Suphan Buri,5.0,,,,5.0
+2021-05-13,Surat Thani,,,,1.0,11.0
+2021-05-13,Surin,1.0,,,1.0,9.0
+2021-05-13,Tak,0.0,,,,2.0
+2021-05-13,Trang,5.0,,,,12.0
+2021-05-13,Trat,0.0,,,,6.0
+2021-05-13,Ubon Ratchathani,1.0,,,,10.0
+2021-05-13,Udon Thani,2.0,,,,8.0
+2021-05-13,Uthai Thani,1.0,,,,3.0
+2021-05-13,Uttaradit,0.0,,,,2.0
+2021-05-13,Yala,2.0,,,,12.0
+2021-05-13,Yasothon,2.0,,,,10.0
