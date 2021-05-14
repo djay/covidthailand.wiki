@@ -32697,9 +32697,9 @@
       "Cases Area 8":null,
       "Cases Area 9":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
-      "Cases Imported":null,
-      "Cases Local Transmission":null,
+      "Cases Cum":96050.0,
+      "Cases Imported":5.0,
+      "Cases Local Transmission":2251.0,
       "Cases Proactive":null,
       "Cases Proactive Area 1":null,
       "Cases Proactive Area 10":null,
@@ -32748,11 +32748,11 @@
       "Deaths Area 9":null,
       "Deaths Female":null,
       "Deaths Male":null,
-      "Hospitalized":null,
+      "Hospitalized":33186.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
       "Hospitalized Respirator":null,
-      "Hospitalized Severe":null,
-      "Recovered":null
+      "Hospitalized Severe":1203.0,
+      "Recovered":1701.0
    }
 ]
