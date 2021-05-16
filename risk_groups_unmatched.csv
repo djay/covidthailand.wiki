@@ -1,27 +1,35 @@
 index,risk,risk_group,count
-0,Cluster สมุทรปราการ GRP Hightech,Work,129
-1,Cluster ตลาดสี่มุมเมือง,Work,42
-2,Cluster โรงงาน QPP ประจวบฯ,Work,35
-3,Cluster ตลาดนนทบุรี,Entertainment,11
-4,Cluster จันทบุรี (ชาวกินี),Entertainment,9
-5,สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
-6,Cluster ตราด ,Community,3
-7,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
-8,ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
-9,Cluster กทม. คลองเตย,Community,1
-10,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
-11,อยุ่ระหว่างสอบสวน,Unknown,1
-12,สัมผัสผู้ป่วยยืนยัน อยุ๋ระหว่างสอบสวน,Contact,1
-13,"สัมผัสผู้ติดเชื้อยืนยัน
+0,Cluster เรือนจำกลางคลองเปรม,Community,894
+1,Cluster ตลาดสี่มุมเมือง,Work,344
+2,Cluster สมุทรปราการ GRP Hightech,Work,130
+3,Cluster ตลาดนนทบุรี,Entertainment,85
+4,Cluster โรงงาน QPP ประจวบฯ,Work,69
+5,Cluster เรือนจำพิเศษธนบุรี,Entertainment,41
+6,Cluster จันทบุรี (ชาวกินี),Entertainment,26
+7,Cluster บริษัทศรีสวัสดิ์,Work,16
+8,อื่น,Unknown,10
+9,Cluster เรือนจำพิเศษมีนบุรี,Entertainment,5
+10,Cluster จนท. สนามบินสุวรรณภูมิ,Entertainment,4
+11,สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
+12,Cluster ตราด ,Community,3
+13,"สัมผัสผู้ป่วยยืนยัน 
+ อยู่ระหว่างสอบสวน",Contact,3
+14,ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
+15,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+16,อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
+17,อยุ่ระหว่างสอบสวน,Unknown,1
+18,สัมผัสผู้ป่วยยืนยัน อยุ๋ระหว่างสอบสวน,Contact,1
+19,"สัมผัสผู้ติดเชื้อยืนยัน
 อยู่ระหว่างสอบสวน",Contact,1
-14,ระหว่างการสอบสวนโรค,Investigating,1
-15,คนไทยมาจากพื้นที่เสี่ยง,Community,1
-16,ปอดอักเสบ Pneumonia,Pneumonia,1
-17,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
-18,"cluster ชลบุรี
+20,ระหว่างการสอบสวนโรค,Investigating,1
+21,Cluster กรุงเทพมหานคร. คลองเตย,Entertainment,1
+22,ปอดอักเสบ Pneumonia,Pneumonia,1
+23,คนไทยเดินทางมาจากต่างประเทศ,Imported,1
+24,คนไทยมาจากพื้นที่เสี่ยง,Community,1
+25,"cluster ชลบุรี
 (อยู่ระหว่างการสอบสวน)",Investigating,1
-19,Cluster โรงงาน  Big Star,Work,1
-20,Cluster ระยอง วิริยะประกันภัย,Entertainment,1
-21,Cluster ตลาดบางแค/คลองขวาง,Work,1
-22,Cluster ตลาดบางแค,Community,1
-23,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
+26,Cluster โรงงาน  Big Star,Work,1
+27,Cluster ระยอง วิริยะประกันภัย,Entertainment,1
+28,Cluster ตลาดบางแค/คลองขวาง,Work,1
+29,Cluster ตลาดบางแค,Community,1
+30,เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
