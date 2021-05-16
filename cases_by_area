@@ -32834,7 +32834,7 @@
    {
       "Date":"2021-05-16",
       "14.0":0,
-      "Cases":2302.0,
+      "Cases":null,
       "Cases Area 1":40.0,
       "Cases Area 10":25.0,
       "Cases Area 11":71.0,
@@ -32850,8 +32850,8 @@
       "Cases Area 9":22.0,
       "Cases Asymptomatic":null,
       "Cases Cum":null,
-      "Cases Imported":null,
-      "Cases Local Transmission":null,
+      "Cases Imported":23.0,
+      "Cases Local Transmission":2279.0,
       "Cases Proactive":null,
       "Cases Proactive Area 1":null,
       "Cases Proactive Area 10":null,
@@ -32900,11 +32900,11 @@
       "Deaths Area 9":null,
       "Deaths Female":null,
       "Deaths Male":null,
-      "Hospitalized":null,
+      "Hospitalized":35055.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
       "Hospitalized Respirator":null,
-      "Hospitalized Severe":null,
-      "Recovered":null
+      "Hospitalized Severe":1228.0,
+      "Recovered":2136.0
    }
 ]
