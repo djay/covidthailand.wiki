@@ -6,17 +6,18 @@ Cluster สมุทรสาคร,Work,17900
 สถานบันเทิง,Entertainment,4720
 อื่นๆ,Unknown,3495
 ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,3393
+Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
 State Quarantine,Imported,1587
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1098
 Cluster ผับ Thonglor,Entertainment,1093
-Cluster เรือนจำกลางคลองเปรม,Community,894
+Cluster เรือนจำกลางคลองเปรม,Prison,894
 ระบุไม่ได้,Unknown,749
 Cluster บางแค,Community,677
 อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,674
 Cluster คลองเตย,Community,671
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Entertainment,482
-ศูนย์กักกัน ผู้ต้องกัก,Work,452
+ศูนย์กักกัน ผู้ต้องกัก,Prison,452
 ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,425
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,392
 บุคลากรด้านการแพทย์และสาธารณสุข,Work,357
@@ -27,7 +28,7 @@ Cluster สมุทรปราการ GRP Hightech,Work,130
 ตรวจก่อนทำหัตถการ,Unknown,115
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
-Cluster ตลาดนนทบุรี,Entertainment,85
+Cluster ตลาดนนทบุรี,Community,85
 ปอดอักเสบ (Pneumonia),Pneumonia,78
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
 Cluster จันทบุรี,Entertainment,75
@@ -39,7 +40,7 @@ Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,45
 สัมผัสผู้ป่วยยืนยัน,Contact,43
-Cluster เรือนจำพิเศษธนบุรี,Entertainment,41
+Cluster เรือนจำพิเศษธนบุรี,Prison,41
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 อยู่ระหว่างสอบสวน,Unknown,27
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
@@ -63,9 +64,9 @@ Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 Cluster โรงงาน standard can,Work,7
 Cluster ตราด,Community,6
 สัมผัสผู้ติดเชื้อยืนยัน อยู่ระหว่างสอบสวน,Contact,5
-Cluster เรือนจำพิเศษมีนบุรี,Entertainment,5
+Cluster เรือนจำพิเศษมีนบุรี,Prison,5
 สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
-Cluster จนท. สนามบินสุวรรณภูมิ,Entertainment,4
+Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
 "สัมผัสผู้ป่วยยืนยัน 
  อยู่ระหว่างสอบสวน",Contact,3
 ไปยังพื้นที่ที่มีการระบาด,Community,3
