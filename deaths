@@ -2,7 +2,7 @@
    {
       "death_num":149.0,
       "Date":"2021-04-27",
-      "Health District Number":3.0,
+      "Health District Number":"3",
       "Province":"Nakhon Sawan",
       "age":47.0,
       "case_history":"19 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \u0e40\u0e2a\u0e21\u0e2b\u0e30 \u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -15,7 +15,7 @@
    {
       "death_num":150.0,
       "Date":"2021-04-27",
-      "Health District Number":3.0,
+      "Health District Number":"3",
       "Province":"Nakhon Sawan",
       "age":65.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e2a\u0e21\u0e2b\u0e30\n20 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n25 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 05.55 \u0e19.",
@@ -28,7 +28,7 @@
    {
       "death_num":151.0,
       "Date":"2021-04-27",
-      "Health District Number":5.0,
+      "Health District Number":"5",
       "Province":"Phetchaburi",
       "age":86.0,
       "case_history":"24 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22\u0e2b\u0e2d\u0e1a \n\u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 23.58 \u0e19.",
@@ -41,7 +41,7 @@
    {
       "death_num":152.0,
       "Date":"2021-04-27",
-      "Health District Number":6.0,
+      "Health District Number":"6",
       "Province":"Samut Prakan",
       "age":71.0,
       "case_history":"15 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d\n24 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n25 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 16.00 \u0e19.",
@@ -54,7 +54,7 @@
    {
       "death_num":153.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":52.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e1b\u0e27\u0e14\u0e28\u0e23\u0e35\u0e29\u0e30\n22 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n25 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 02.57 \u0e19.",
@@ -67,7 +67,7 @@
    {
       "death_num":154.0,
       "Date":"2021-04-27",
-      "Health District Number":4.0,
+      "Health District Number":"4",
       "Province":"Saraburi",
       "age":49.0,
       "case_history":"18 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d\n25 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d\n26 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 17.50 \u0e19.",
@@ -80,7 +80,7 @@
    {
       "death_num":155.0,
       "Date":"2021-04-27",
-      "Health District Number":9.0,
+      "Health District Number":"9",
       "Province":"Chaiyaphum",
       "age":64.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e16\u0e48\u0e32\u0e22\u0e40\u0e2b\u0e25\u0e27 \n20 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n26 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 02.48 \u0e19.",
@@ -93,7 +93,7 @@
    {
       "death_num":156.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":88.0,
       "case_history":"19 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49\n\u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \n21 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -106,7 +106,7 @@
    {
       "death_num":157.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":59.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \n21 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -119,7 +119,7 @@
    {
       "death_num":158.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":67.0,
       "case_history":"23 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d\n25 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -132,7 +132,7 @@
    {
       "death_num":159.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":67.0,
       "case_history":"9 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 17.10 \u0e19.",
@@ -145,7 +145,7 @@
    {
       "death_num":160.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":46.0,
       "case_history":"13 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22\n21 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n26 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 12.30 \u0e19.",
@@ -158,7 +158,7 @@
    {
       "death_num":161.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":37.0,
       "case_history":"20 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d\n24 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\n\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 20.45 \u0e19.",
@@ -171,7 +171,7 @@
    {
       "death_num":162.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":65.0,
       "case_history":"25 \u0e40\u0e21.\u0e22. \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e25 \u0e32\u0e1a\u0e32\u0e01 \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n\u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 18.20 \u0e19.",
@@ -184,7 +184,7 @@
    {
       "death_num":163.0,
       "Date":"2021-04-27",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":59.0,
       "case_history":"18 \u0e40\u0e21.\u0e22.\n\u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22\u0e2b\u0e2d\u0e1a\n19 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d\n25 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 00.02 \u0e19.",
@@ -197,7 +197,7 @@
    {
       "death_num":141.0,
       "Date":"2021-04-26",
-      "Health District Number":4.0,
+      "Health District Number":"4",
       "Province":"Pathum Thani",
       "age":61.0,
       "case_history":"\u0e48\u0e2d\u0e22 \u0e41\u0e19\u0e48\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e2d\u0e01 \n17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e2b\u0e19\u0e37\n23 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 01.55 \u0e19.",
@@ -210,7 +210,7 @@
    {
       "death_num":142.0,
       "Date":"2021-04-26",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":45.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e25 \u0e32\u0e1a\u0e32\u0e01\n19 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -223,7 +223,7 @@
    {
       "death_num":143.0,
       "Date":"2021-04-26",
-      "Health District Number":8.0,
+      "Health District Number":"8",
       "Province":"Udon Thani",
       "age":24.0,
       "case_history":"22 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e16\u0e48\u0e32\u0e22\u0e40\u0e2b\u0e25\u0e27 \u0e2d\u0e32\u0e40\u0e08\u0e35\u0e22\u0e19\n24 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\n\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 21.45 \u0e19.",
@@ -236,7 +236,7 @@
    {
       "death_num":144.0,
       "Date":"2021-04-26",
-      "Health District Number":9.0,
+      "Health District Number":"9",
       "Province":"Chaiyaphum",
       "age":92.0,
       "case_history":"19 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49\n\u0e40\u0e08\u0e47\u0e1a\u0e2b\u0e19\u0e49\u0e32\u0e2d\u0e01\n20 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 15.37 \u0e19.",
@@ -249,7 +249,7 @@
    {
       "death_num":145.0,
       "Date":"2021-04-26",
-      "Health District Number":12.0,
+      "Health District Number":"12",
       "Province":"Yala",
       "age":63.0,
       "case_history":"\u0e48\u0e2d\u0e22 \u0e44\u0e2d \u0e19\u0e2d\u0e19\u0e44\u0e21\u0e48\u0e2b\u0e25\u0e31\u0e1a \n17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e40\u0e2b\u0e19\u0e37\n20 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n25 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 06.45 \u0e19.",
@@ -262,7 +262,7 @@
    {
       "death_num":146.0,
       "Date":"2021-04-26",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":52.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22\n23 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 20.05 \u0e19.",
@@ -275,7 +275,7 @@
    {
       "death_num":147.0,
       "Date":"2021-04-26",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":57.0,
       "case_history":"16 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \u0e1b\u0e27\u0e14\u0e2b\u0e25\u0e31\u0e07\n20 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d\n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 23.15 \u0e19.",
@@ -288,7 +288,7 @@
    {
       "death_num":148.0,
       "Date":"2021-04-26",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":60.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22 \n22 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n24 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 19.37 \u0e19.",
@@ -301,7 +301,7 @@
    {
       "death_num":130.0,
       "Date":"2021-04-25",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":27.0,
       "case_history":"12 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e25 \u0e32\u0e1a\u0e32\u0e01 \n14 \u0e40\u0e21.\u0e22. \u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n21 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -314,7 +314,7 @@
    {
       "death_num":131.0,
       "Date":"2021-04-25",
-      "Health District Number":4.0,
+      "Health District Number":"4",
       "Province":"Pathum Thani",
       "age":34.0,
       "case_history":"13 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d\u0e41\u0e2b\u0e49\u0e07\u0e46 \u0e1b\u0e19\u0e40\u0e25\u0e37\u0e2d\u0e14\n16 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 08.15 \u0e19.",
@@ -327,7 +327,7 @@
    {
       "death_num":132.0,
       "Date":"2021-04-25",
-      "Health District Number":4.0,
+      "Health District Number":"4",
       "Province":"Pathum Thani",
       "age":69.0,
       "case_history":"8 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \u0e1b\u0e27\u0e14\u0e28\u0e35\u0e23\u0e29\u0e30 \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e25 \u0e32\u0e1a\u0e32\u0e01\n13 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -340,7 +340,7 @@
    {
       "death_num":133.0,
       "Date":"2021-04-25",
-      "Health District Number":2.0,
+      "Health District Number":"2",
       "Province":"Sukhothai",
       "age":62.0,
       "case_history":"16 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e1b\u0e27\u0e14\u0e01\u0e25\u0e49\u0e32\u0e21\u0e40\u0e19\u0e37\n\u0e49\u0e2d\n20 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 17.10 \u0e19.",
@@ -353,7 +353,7 @@
    {
       "death_num":134.0,
       "Date":"2021-04-25",
-      "Health District Number":5.0,
+      "Health District Number":"5",
       "Province":"Prachuap Khiri Khan",
       "age":70.0,
       "case_history":"17 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e2b\u0e2d\u0e1a\u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22\n19 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 15.35 \u0e19.",
@@ -366,7 +366,7 @@
    {
       "death_num":135.0,
       "Date":"2021-04-25",
-      "Health District Number":8.0,
+      "Health District Number":"8",
       "Province":"Nakhon Phanom",
       "age":45.0,
       "case_history":"13 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \u0e16\u0e48\u0e32\u0e22\u0e40\u0e2b\u0e25\u0e27\n17 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 16.50 \u0e19.",
@@ -379,7 +379,7 @@
    {
       "death_num":136.0,
       "Date":"2021-04-25",
-      "Health District Number":9.0,
+      "Health District Number":"9",
       "Province":"Nakhon Ratchasima",
       "age":35.0,
       "case_history":"13 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e2b\u0e19\u0e32\u0e27\u0e2a\u0e31\n\u0e48\u0e19 \n15 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 \u0e40\u0e27\u0e25\u0e32 17.30 \u0e19.",
@@ -392,7 +392,7 @@
    {
       "death_num":137.0,
       "Date":"2021-04-25",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":34.0,
       "case_history":"13 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e1b\u0e27\u0e14\u0e40\u0e21\u0e37\n\u0e48\u0e2d\u0e22  \n21 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 23.10 \u0e19.",
@@ -405,7 +405,7 @@
    {
       "death_num":138.0,
       "Date":"2021-04-25",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":36.0,
       "case_history":"12 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \n18 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -418,7 +418,7 @@
    {
       "death_num":139.0,
       "Date":"2021-04-25",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":35.0,
       "case_history":"11 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \n15 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 18.48 \u0e19.",
@@ -431,7 +431,7 @@
    {
       "death_num":140.0,
       "Date":"2021-04-25",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":32.0,
       "case_history":"8 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \n15 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 \u0e40\u0e27\u0e25\u0e32 22.50 \u0e19.",
@@ -444,7 +444,7 @@
    {
       "death_num":122.0,
       "Date":"2021-04-24",
-      "Health District Number":6.0,
+      "Health District Number":"6",
       "Province":"Samut Prakan",
       "age":48.0,
       "case_history":"12 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \u0e16\u0e48\u0e32\u0e22\u0e40\u0e2b\u0e25\u0e27\n18 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\u0e1b\u0e2d\u0e14\u0e2d\u0e31\u0e01\u0e40\u0e2a\u0e1a\n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 18.47 \u0e19.",
@@ -457,7 +457,7 @@
    {
       "death_num":123.0,
       "Date":"2021-04-24",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":83.0,
       "case_history":"14 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e2d\u0e48\u0e2d\u0e19\u0e40\u0e1e\u0e25\u0e35\u0e22\n18 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 21.05 \u0e19.",
@@ -470,7 +470,7 @@
    {
       "death_num":124.0,
       "Date":"2021-04-24",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":89.0,
       "case_history":"22 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \u0e44\u0e2d \u0e2b\u0e32\u0e22\u0e43\u0e08\u0e25 \u0e32\u0e1a\u0e32\u0e01\n23 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -483,7 +483,7 @@
    {
       "death_num":125.0,
       "Date":"2021-04-24",
-      "Health District Number":13.0,
+      "Health District Number":"13",
       "Province":"Bangkok",
       "age":63.0,
       "case_history":"11 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \n22 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 9.20 \u0e19.",
@@ -496,7 +496,7 @@
    {
       "death_num":126.0,
       "Date":"2021-04-24",
-      "Health District Number":6.0,
+      "Health District Number":"6",
       "Province":"Chachoengsao",
       "age":68.0,
       "case_history":"10 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e02\u0e49 \n11 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -509,7 +509,7 @@
    {
       "death_num":127.0,
       "Date":"2021-04-24",
-      "Health District Number":6.0,
+      "Health District Number":"6",
       "Province":"Samut Prakan",
       "age":82.0,
       "case_history":"14 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n20 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15",
@@ -522,7 +522,7 @@
    {
       "death_num":128.0,
       "Date":"2021-04-24",
-      "Health District Number":3.0,
+      "Health District Number":"3",
       "Province":"Nakhon Sawan",
       "age":75.0,
       "case_history":"9 \u0e40\u0e21.\u0e22. \u0e21\u0e35\u0e44\u0e2d \u0e40\u0e08\u0e47\u0e1a\u0e04\u0e2d \u0e04\u0e23\u0e31\n\u0e48\u0e19\u0e15\u0e31\u0e27\n11 \u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d\n22 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 14.00 \u0e19.",
@@ -535,7 +535,7 @@
    {
       "death_num":129.0,
       "Date":"2021-04-24",
-      "Health District Number":4.0,
+      "Health District Number":"4",
       "Province":"Nonthaburi",
       "age":62.0,
       "case_history":"18 \u0e40\u0e21.\u0e22.\n\u0e40\u0e2b\u0e19\u0e37\n\u0e48\u0e2d\u0e22 \n21 \u0e40\u0e21.\u0e22. \u0e1e\u0e1a\u0e40\u0e0a\u0e37\n\u0e49\u0e2d \n23 \u0e40\u0e21.\u0e22. \u0e40\u0e2a\u0e35\u0e22\u0e0a\u0e35\u0e27\u0e34\u0e15 6.30 \u0e19.",
