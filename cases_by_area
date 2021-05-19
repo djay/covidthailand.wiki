@@ -17,7 +17,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -77,7 +76,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-17",
@@ -97,7 +96,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -157,7 +155,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-22",
@@ -177,7 +175,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -237,7 +234,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-24",
@@ -257,7 +254,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -317,7 +313,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-25",
@@ -337,7 +333,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -397,7 +392,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-26",
@@ -417,7 +412,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -477,7 +471,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-28",
@@ -497,7 +491,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -557,7 +550,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-31",
@@ -577,7 +570,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -637,7 +629,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-04",
@@ -657,7 +649,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -717,7 +708,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-08",
@@ -737,7 +728,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -797,7 +787,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-11",
@@ -817,7 +807,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -877,7 +866,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-15",
@@ -897,7 +886,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -957,7 +945,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-17",
@@ -977,7 +965,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1037,7 +1024,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-25",
@@ -1057,7 +1044,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1117,7 +1103,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-26",
@@ -1137,7 +1123,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1197,7 +1182,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-28",
@@ -1217,7 +1202,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1277,7 +1261,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-29",
@@ -1297,7 +1281,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1357,7 +1340,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-02",
@@ -1377,7 +1360,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1437,7 +1419,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-05",
@@ -1457,7 +1439,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1517,7 +1498,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-06",
@@ -1537,7 +1518,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1597,7 +1577,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-07",
@@ -1617,7 +1597,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1677,7 +1656,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-10",
@@ -1697,7 +1676,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1757,7 +1735,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-11",
@@ -1777,7 +1755,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1837,7 +1814,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-12",
@@ -1857,7 +1834,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1917,7 +1893,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-13",
@@ -1937,7 +1913,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -1997,7 +1972,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-14",
@@ -2017,7 +1992,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2077,7 +2051,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-15",
@@ -2097,7 +2071,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2157,7 +2130,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-16",
@@ -2177,7 +2150,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2237,7 +2209,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-17",
@@ -2257,7 +2229,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2317,7 +2288,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-18",
@@ -2337,7 +2308,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2397,7 +2367,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-19",
@@ -2417,7 +2387,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2477,7 +2446,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-20",
@@ -2497,7 +2466,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2557,7 +2525,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-21",
@@ -2577,7 +2545,6 @@
       "Cases Area 9":5.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2637,7 +2604,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-22",
@@ -2657,7 +2624,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2717,7 +2683,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-23",
@@ -2737,7 +2703,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2797,7 +2762,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-24",
@@ -2817,7 +2782,6 @@
       "Cases Area 9":6.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2877,7 +2841,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-25",
@@ -2897,7 +2861,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -2957,7 +2920,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-26",
@@ -2977,7 +2940,6 @@
       "Cases Area 9":4.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3037,7 +2999,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-27",
@@ -3057,7 +3019,6 @@
       "Cases Area 9":3.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3117,7 +3078,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-28",
@@ -3137,7 +3098,6 @@
       "Cases Area 9":4.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3197,7 +3157,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-29",
@@ -3217,7 +3177,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3277,7 +3236,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-30",
@@ -3297,7 +3256,6 @@
       "Cases Area 9":4.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3357,7 +3315,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-31",
@@ -3377,7 +3335,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3437,7 +3394,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-01",
@@ -3457,7 +3414,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3517,7 +3473,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-02",
@@ -3537,7 +3493,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3597,7 +3552,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-03",
@@ -3617,7 +3572,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3677,7 +3631,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-04",
@@ -3697,7 +3651,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3757,7 +3710,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-05",
@@ -3777,7 +3730,6 @@
       "Cases Area 9":3.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3837,7 +3789,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-06",
@@ -3857,7 +3809,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3917,7 +3868,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-07",
@@ -3937,7 +3888,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -3997,7 +3947,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-08",
@@ -4017,7 +3967,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4077,7 +4026,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-09",
@@ -4097,7 +4046,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4157,7 +4105,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-10",
@@ -4177,7 +4125,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4237,7 +4184,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-11",
@@ -4257,7 +4204,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4317,7 +4263,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-12",
@@ -4337,7 +4283,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4397,7 +4342,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-13",
@@ -4417,7 +4362,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4477,7 +4421,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-14",
@@ -4497,7 +4441,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4557,7 +4500,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-15",
@@ -4577,7 +4520,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4637,7 +4579,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-16",
@@ -4657,7 +4599,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4717,7 +4658,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-17",
@@ -4737,7 +4678,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4797,7 +4737,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-18",
@@ -4817,7 +4757,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4877,7 +4816,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-19",
@@ -4897,7 +4836,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -4957,7 +4895,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-20",
@@ -4977,7 +4915,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5037,7 +4974,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-21",
@@ -5057,7 +4994,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5117,7 +5053,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-22",
@@ -5137,7 +5073,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5197,7 +5132,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-23",
@@ -5217,7 +5152,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5277,7 +5211,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-24",
@@ -5297,7 +5231,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5357,7 +5290,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-25",
@@ -5377,7 +5310,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5437,7 +5369,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-26",
@@ -5457,7 +5389,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5517,7 +5448,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-27",
@@ -5537,7 +5468,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5597,7 +5527,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-28",
@@ -5617,7 +5547,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5677,7 +5606,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-29",
@@ -5697,7 +5626,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5757,7 +5685,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-30",
@@ -5777,7 +5705,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5837,7 +5764,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-01",
@@ -5857,7 +5784,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5917,7 +5843,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-02",
@@ -5937,7 +5863,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -5997,7 +5922,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-03",
@@ -6017,7 +5942,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6077,7 +6001,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-04",
@@ -6097,7 +6021,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6157,7 +6080,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-05",
@@ -6177,7 +6100,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6237,7 +6159,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-06",
@@ -6257,7 +6179,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6317,7 +6238,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-07",
@@ -6337,7 +6258,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6397,7 +6317,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-08",
@@ -6417,7 +6337,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6477,7 +6396,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-09",
@@ -6497,7 +6416,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6557,7 +6475,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-10",
@@ -6577,7 +6495,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6637,7 +6554,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-11",
@@ -6657,7 +6574,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6717,7 +6633,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-12",
@@ -6737,7 +6653,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6797,7 +6712,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-14",
@@ -6817,7 +6732,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6877,7 +6791,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-15",
@@ -6897,7 +6811,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -6957,7 +6870,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-17",
@@ -6977,7 +6890,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7037,7 +6949,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-18",
@@ -7057,7 +6969,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7117,7 +7028,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-19",
@@ -7137,7 +7048,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7197,7 +7107,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-20",
@@ -7217,7 +7127,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7277,7 +7186,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-21",
@@ -7297,7 +7206,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7357,7 +7265,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-23",
@@ -7377,7 +7285,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7437,7 +7344,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-25",
@@ -7457,7 +7364,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7517,7 +7423,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-26",
@@ -7537,7 +7443,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7597,7 +7502,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-27",
@@ -7617,7 +7522,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7677,7 +7581,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-28",
@@ -7697,7 +7601,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7757,7 +7660,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-29",
@@ -7777,7 +7680,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7837,7 +7739,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-30",
@@ -7857,7 +7759,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7917,7 +7818,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-31",
@@ -7937,7 +7838,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -7997,7 +7897,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-01",
@@ -8017,7 +7917,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8077,7 +7976,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-02",
@@ -8097,7 +7996,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8157,7 +8055,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-03",
@@ -8177,7 +8075,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8237,7 +8134,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-04",
@@ -8257,7 +8154,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8317,7 +8213,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-05",
@@ -8337,7 +8233,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8397,7 +8292,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-06",
@@ -8417,7 +8312,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8477,7 +8371,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-07",
@@ -8497,7 +8391,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8557,7 +8450,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-08",
@@ -8577,7 +8470,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8637,7 +8529,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-09",
@@ -8657,7 +8549,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8717,7 +8608,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-10",
@@ -8737,7 +8628,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8797,7 +8687,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-12",
@@ -8817,7 +8707,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8877,7 +8766,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-13",
@@ -8897,7 +8786,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -8957,7 +8845,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-14",
@@ -8977,7 +8865,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9037,7 +8924,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-18",
@@ -9057,7 +8944,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9117,7 +9003,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-19",
@@ -9137,7 +9023,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9197,7 +9082,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-20",
@@ -9217,7 +9102,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9277,7 +9161,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-21",
@@ -9297,7 +9181,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9357,7 +9240,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-22",
@@ -9377,7 +9260,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9437,7 +9319,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-23",
@@ -9457,7 +9339,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9517,7 +9398,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-24",
@@ -9537,7 +9418,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9597,7 +9477,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-26",
@@ -9617,7 +9497,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9677,7 +9556,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-29",
@@ -9697,7 +9576,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9757,7 +9635,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-30",
@@ -9777,7 +9655,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9837,7 +9714,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-02",
@@ -9857,7 +9734,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9917,7 +9793,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-03",
@@ -9937,7 +9813,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -9997,7 +9872,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-04",
@@ -10017,7 +9892,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10077,7 +9951,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-05",
@@ -10097,7 +9971,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10157,7 +10030,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-06",
@@ -10177,7 +10050,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10237,7 +10109,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-08",
@@ -10257,7 +10129,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10317,7 +10188,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-09",
@@ -10337,7 +10208,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10397,7 +10267,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-11",
@@ -10417,7 +10287,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10477,7 +10346,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-12",
@@ -10497,7 +10366,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10557,7 +10425,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-13",
@@ -10577,7 +10445,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10637,7 +10504,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-14",
@@ -10657,7 +10524,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10717,7 +10583,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-15",
@@ -10737,7 +10603,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10797,7 +10662,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-16",
@@ -10817,7 +10682,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10877,7 +10741,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-17",
@@ -10897,7 +10761,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -10957,7 +10820,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-18",
@@ -10977,7 +10840,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11037,7 +10899,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-19",
@@ -11057,7 +10919,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11117,7 +10978,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-20",
@@ -11137,7 +10998,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11197,7 +11057,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-21",
@@ -11217,7 +11077,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11277,7 +11136,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-22",
@@ -11297,7 +11156,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11357,7 +11215,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-23",
@@ -11377,7 +11235,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11437,7 +11294,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-24",
@@ -11457,7 +11314,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11517,7 +11373,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-25",
@@ -11537,7 +11393,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11597,7 +11452,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-26",
@@ -11617,7 +11472,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11677,7 +11531,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-27",
@@ -11697,7 +11551,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11757,7 +11610,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-28",
@@ -11777,7 +11630,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11837,7 +11689,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-29",
@@ -11857,7 +11709,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11917,7 +11768,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-30",
@@ -11937,7 +11788,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -11997,7 +11847,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-31",
@@ -12017,7 +11867,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12077,7 +11926,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-01",
@@ -12097,7 +11946,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12157,7 +12005,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-02",
@@ -12177,7 +12025,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12237,7 +12084,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-03",
@@ -12257,7 +12104,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12317,7 +12163,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-04",
@@ -12337,7 +12183,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12397,7 +12242,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-05",
@@ -12417,7 +12262,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12477,7 +12321,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-06",
@@ -12497,7 +12341,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12557,7 +12400,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-07",
@@ -12577,7 +12420,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12637,7 +12479,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-08",
@@ -12657,7 +12499,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12717,7 +12558,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-09",
@@ -12737,7 +12578,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12797,7 +12637,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-12",
@@ -12817,7 +12657,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12877,7 +12716,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-13",
@@ -12897,7 +12736,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -12957,7 +12795,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-14",
@@ -12977,7 +12815,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13037,7 +12874,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-16",
@@ -13057,7 +12894,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13117,7 +12953,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-17",
@@ -13137,7 +12973,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13197,7 +13032,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-18",
@@ -13217,7 +13052,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13277,7 +13111,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-19",
@@ -13297,7 +13131,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13357,7 +13190,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-20",
@@ -13377,7 +13210,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13437,7 +13269,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-21",
@@ -13457,7 +13289,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13517,7 +13348,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-23",
@@ -13537,7 +13368,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13597,7 +13427,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-24",
@@ -13617,7 +13447,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13677,7 +13506,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-25",
@@ -13697,7 +13526,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13757,7 +13585,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-26",
@@ -13777,7 +13605,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13837,7 +13664,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-27",
@@ -13857,7 +13684,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13917,7 +13743,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-28",
@@ -13937,7 +13763,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -13997,7 +13822,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-29",
@@ -14017,7 +13842,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14077,7 +13901,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-31",
@@ -14097,7 +13921,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14157,7 +13980,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-01",
@@ -14177,7 +14000,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14237,7 +14059,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-02",
@@ -14257,7 +14079,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14317,7 +14138,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-03",
@@ -14337,7 +14158,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14397,7 +14217,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-04",
@@ -14417,7 +14237,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14477,7 +14296,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-05",
@@ -14497,7 +14316,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14557,7 +14375,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-06",
@@ -14577,7 +14395,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14637,7 +14454,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-07",
@@ -14657,7 +14474,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14717,7 +14533,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-08",
@@ -14737,7 +14553,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14797,7 +14612,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-09",
@@ -14817,7 +14632,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14877,7 +14691,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-10",
@@ -14897,7 +14711,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -14957,7 +14770,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-11",
@@ -14977,7 +14790,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15037,7 +14849,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-12",
@@ -15057,7 +14869,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15117,7 +14928,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-13",
@@ -15137,7 +14948,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15197,7 +15007,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-14",
@@ -15217,7 +15027,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15277,7 +15086,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-15",
@@ -15297,7 +15106,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15357,7 +15165,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-16",
@@ -15377,7 +15185,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15437,7 +15244,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-18",
@@ -15457,7 +15264,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15517,7 +15323,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-19",
@@ -15537,7 +15343,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15597,7 +15402,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-20",
@@ -15617,7 +15422,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15677,7 +15481,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-22",
@@ -15697,7 +15501,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15757,7 +15560,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-23",
@@ -15777,7 +15580,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15837,7 +15639,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-24",
@@ -15857,7 +15659,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15917,7 +15718,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-25",
@@ -15937,7 +15738,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -15997,7 +15797,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-26",
@@ -16017,7 +15817,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16077,7 +15876,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-27",
@@ -16097,7 +15896,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16157,7 +15955,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-28",
@@ -16177,7 +15975,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16237,7 +16034,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-29",
@@ -16257,7 +16054,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16317,7 +16113,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-30",
@@ -16337,7 +16133,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16397,7 +16192,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-01",
@@ -16417,7 +16212,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16477,7 +16271,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-02",
@@ -16497,7 +16291,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16557,7 +16350,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-03",
@@ -16577,7 +16370,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16637,7 +16429,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-04",
@@ -16657,7 +16449,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16717,7 +16508,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-05",
@@ -16737,7 +16528,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16797,7 +16587,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-06",
@@ -16817,7 +16607,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16877,7 +16666,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-07",
@@ -16897,7 +16686,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -16957,7 +16745,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-08",
@@ -16977,7 +16765,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17037,7 +16824,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-09",
@@ -17057,7 +16844,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17117,7 +16903,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-10",
@@ -17137,7 +16923,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17197,7 +16982,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-11",
@@ -17217,7 +17002,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17277,7 +17061,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-12",
@@ -17297,7 +17081,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17357,7 +17140,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-13",
@@ -17377,7 +17160,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17437,7 +17219,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-14",
@@ -17457,7 +17239,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17517,7 +17298,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-15",
@@ -17537,7 +17318,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17597,7 +17377,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-16",
@@ -17617,7 +17397,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17677,7 +17456,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-17",
@@ -17697,7 +17476,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17757,7 +17535,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-18",
@@ -17777,7 +17555,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17837,7 +17614,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-19",
@@ -17857,7 +17634,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17917,7 +17693,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-20",
@@ -17937,7 +17713,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -17997,7 +17772,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-21",
@@ -18017,7 +17792,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18077,7 +17851,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-22",
@@ -18097,7 +17871,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18157,7 +17930,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-23",
@@ -18177,7 +17950,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18237,7 +18009,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-24",
@@ -18257,7 +18029,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18317,7 +18088,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-25",
@@ -18337,7 +18108,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18397,7 +18167,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-26",
@@ -18417,7 +18187,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18477,7 +18246,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-27",
@@ -18497,7 +18266,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18557,7 +18325,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-28",
@@ -18577,7 +18345,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18637,7 +18404,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-29",
@@ -18657,7 +18424,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18717,7 +18483,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-30",
@@ -18737,7 +18503,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18797,7 +18562,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-31",
@@ -18817,7 +18582,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18877,7 +18641,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-01",
@@ -18897,7 +18661,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -18957,7 +18720,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-02",
@@ -18977,7 +18740,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19037,7 +18799,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-03",
@@ -19057,7 +18819,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19117,7 +18878,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-04",
@@ -19137,7 +18898,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19197,7 +18957,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-05",
@@ -19217,7 +18977,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19277,7 +19036,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-06",
@@ -19297,7 +19056,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19357,7 +19115,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-07",
@@ -19377,7 +19135,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19437,7 +19194,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-08",
@@ -19457,7 +19214,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19517,7 +19273,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-09",
@@ -19537,7 +19293,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19597,7 +19352,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-10",
@@ -19617,7 +19372,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19677,7 +19431,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-11",
@@ -19697,7 +19451,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19757,7 +19510,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-12",
@@ -19777,7 +19530,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19837,7 +19589,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-13",
@@ -19857,7 +19609,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19917,7 +19668,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-14",
@@ -19937,7 +19688,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -19997,7 +19747,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-15",
@@ -20017,7 +19767,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20077,7 +19826,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-16",
@@ -20097,7 +19846,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20157,7 +19905,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-17",
@@ -20177,7 +19925,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20237,7 +19984,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-18",
@@ -20257,7 +20004,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20317,7 +20063,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-19",
@@ -20337,7 +20083,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20397,7 +20142,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-20",
@@ -20417,7 +20162,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20477,7 +20221,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-21",
@@ -20497,7 +20241,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20557,7 +20300,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-22",
@@ -20577,7 +20320,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20637,7 +20379,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-23",
@@ -20657,7 +20399,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20717,7 +20458,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-24",
@@ -20737,7 +20478,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20797,7 +20537,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-25",
@@ -20817,7 +20557,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20877,7 +20616,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-26",
@@ -20897,7 +20636,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -20957,7 +20695,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-27",
@@ -20977,7 +20715,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21037,7 +20774,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-28",
@@ -21057,7 +20794,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21117,7 +20853,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-29",
@@ -21137,7 +20873,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21197,7 +20932,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-30",
@@ -21217,7 +20952,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21277,7 +21011,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-01",
@@ -21297,7 +21031,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21357,7 +21090,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-02",
@@ -21377,7 +21110,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21437,7 +21169,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-03",
@@ -21457,7 +21189,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21517,7 +21248,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-04",
@@ -21537,7 +21268,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21597,7 +21327,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-05",
@@ -21617,7 +21347,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21677,7 +21406,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-06",
@@ -21697,7 +21426,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21757,7 +21485,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-07",
@@ -21777,7 +21505,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21837,7 +21564,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-08",
@@ -21857,7 +21584,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21917,7 +21643,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-09",
@@ -21937,7 +21663,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -21997,7 +21722,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-10",
@@ -22017,7 +21742,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22077,7 +21801,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-11",
@@ -22097,7 +21821,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22157,7 +21880,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-12",
@@ -22177,7 +21900,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22237,7 +21959,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-13",
@@ -22257,7 +21979,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22317,7 +22038,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-14",
@@ -22337,7 +22058,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22397,7 +22117,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-15",
@@ -22417,7 +22137,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22477,7 +22196,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-16",
@@ -22497,7 +22216,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22557,7 +22275,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-17",
@@ -22577,7 +22295,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22637,7 +22354,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-18",
@@ -22657,7 +22374,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22717,7 +22433,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-19",
@@ -22737,7 +22453,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22797,7 +22512,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-20",
@@ -22817,7 +22532,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22877,7 +22591,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-21",
@@ -22897,7 +22611,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -22957,7 +22670,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-22",
@@ -22977,7 +22690,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23037,7 +22749,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-23",
@@ -23057,7 +22769,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23117,7 +22828,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-24",
@@ -23137,7 +22848,6 @@
       "Cases Area 9":5.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23197,7 +22907,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-25",
@@ -23217,7 +22927,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23277,7 +22986,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-26",
@@ -23297,7 +23006,6 @@
       "Cases Area 9":5.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23357,7 +23065,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-27",
@@ -23377,7 +23085,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23437,7 +23144,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-28",
@@ -23457,7 +23164,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23517,7 +23223,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-29",
@@ -23537,7 +23243,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23597,7 +23302,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-30",
@@ -23617,7 +23322,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23677,7 +23381,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-31",
@@ -23697,7 +23401,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23757,7 +23460,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-01",
@@ -23777,7 +23480,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23837,7 +23539,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-02",
@@ -23857,7 +23559,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23917,7 +23618,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-03",
@@ -23937,7 +23638,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -23997,7 +23697,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-04",
@@ -24017,7 +23717,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24077,7 +23776,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-05",
@@ -24097,7 +23796,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24157,7 +23855,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-06",
@@ -24177,7 +23875,6 @@
       "Cases Area 9":4.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24237,7 +23934,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-07",
@@ -24257,7 +23954,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24317,7 +24013,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-08",
@@ -24337,7 +24033,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24397,7 +24092,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-09",
@@ -24417,7 +24112,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24477,7 +24171,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-10",
@@ -24497,7 +24191,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24557,7 +24250,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-11",
@@ -24577,7 +24270,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24637,7 +24329,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-12",
@@ -24657,7 +24349,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24717,7 +24408,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-13",
@@ -24737,7 +24428,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24797,7 +24487,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-14",
@@ -24817,7 +24507,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24877,7 +24566,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-15",
@@ -24897,7 +24586,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -24957,7 +24645,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-16",
@@ -24977,7 +24665,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25037,7 +24724,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-17",
@@ -25057,7 +24744,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25117,7 +24803,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-18",
@@ -25137,7 +24823,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25197,7 +24882,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-19",
@@ -25217,7 +24902,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25277,7 +24961,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-20",
@@ -25297,7 +24981,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25357,7 +25040,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-21",
@@ -25377,7 +25060,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25437,7 +25119,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-22",
@@ -25457,7 +25139,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25517,7 +25198,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-23",
@@ -25537,7 +25218,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25597,7 +25277,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-24",
@@ -25617,7 +25297,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25677,7 +25356,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-25",
@@ -25697,7 +25376,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25757,7 +25435,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-26",
@@ -25777,7 +25455,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25837,7 +25514,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-27",
@@ -25857,7 +25534,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25917,7 +25593,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-28",
@@ -25937,7 +25613,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -25997,7 +25672,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-29",
@@ -26017,7 +25692,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26077,7 +25751,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-30",
@@ -26097,7 +25771,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26157,7 +25830,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-31",
@@ -26177,7 +25850,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26237,7 +25909,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-01",
@@ -26257,7 +25929,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26317,7 +25988,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-02",
@@ -26337,7 +26008,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26397,7 +26067,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-03",
@@ -26417,7 +26087,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26477,7 +26146,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-04",
@@ -26497,7 +26166,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -26557,7 +26225,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-05",
@@ -26577,7 +26245,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":13.0,
       "Cases Local Transmission":null,
       "Cases Proactive":526.0,
@@ -26637,7 +26304,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":533.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-06",
@@ -26657,7 +26324,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":11.0,
       "Cases Local Transmission":null,
       "Cases Proactive":412.0,
@@ -26717,7 +26383,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":943.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-07",
@@ -26737,7 +26403,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":12.0,
       "Cases Local Transmission":null,
       "Cases Proactive":112.0,
@@ -26797,7 +26462,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":668.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-08",
@@ -26817,7 +26482,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":10.0,
       "Cases Local Transmission":null,
       "Cases Proactive":35.0,
@@ -26877,7 +26541,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":468.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-09",
@@ -26897,7 +26561,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":10.0,
       "Cases Local Transmission":null,
       "Cases Proactive":56.0,
@@ -26957,7 +26620,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":956.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-10",
@@ -26977,7 +26640,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":13.0,
       "Cases Local Transmission":null,
       "Cases Proactive":106.0,
@@ -27037,7 +26699,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":548.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-11",
@@ -27057,7 +26719,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":16.0,
       "Cases Local Transmission":null,
       "Cases Proactive":89.0,
@@ -27117,7 +26778,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":885.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-12",
@@ -27137,7 +26798,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":8.0,
       "Cases Local Transmission":null,
       "Cases Proactive":120.0,
@@ -27197,7 +26857,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":411.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-13",
@@ -27217,7 +26877,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":10.0,
       "Cases Local Transmission":null,
       "Cases Proactive":79.0,
@@ -27277,7 +26936,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":970.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-14",
@@ -27297,7 +26956,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":28.0,
       "Cases Local Transmission":null,
       "Cases Proactive":89.0,
@@ -27357,7 +27015,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":931.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-15",
@@ -27377,7 +27035,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":11.0,
       "Cases Local Transmission":null,
       "Cases Proactive":68.0,
@@ -27437,7 +27094,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":772.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-16",
@@ -27457,7 +27114,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":3.0,
       "Cases Local Transmission":null,
       "Cases Proactive":48.0,
@@ -27517,7 +27173,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":680.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-17",
@@ -27537,7 +27193,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":7.0,
       "Cases Local Transmission":null,
       "Cases Proactive":114.0,
@@ -27597,7 +27252,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":134.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-18",
@@ -27617,7 +27272,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":8.0,
       "Cases Local Transmission":null,
       "Cases Proactive":104.0,
@@ -27677,7 +27331,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":249.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-19",
@@ -27697,7 +27351,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":14.0,
       "Cases Local Transmission":null,
       "Cases Proactive":55.0,
@@ -27757,7 +27410,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":124.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-20",
@@ -27777,7 +27430,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":11.0,
       "Cases Local Transmission":null,
       "Cases Proactive":44.0,
@@ -27837,7 +27489,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":59.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-21",
@@ -27857,7 +27509,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":6.0,
       "Cases Local Transmission":null,
       "Cases Proactive":38.0,
@@ -27917,7 +27568,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":156.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-22",
@@ -27937,7 +27588,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":16.0,
       "Cases Local Transmission":null,
       "Cases Proactive":14.0,
@@ -27997,7 +27647,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":76.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-23",
@@ -28017,7 +27667,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":2.0,
       "Cases Local Transmission":null,
       "Cases Proactive":41.0,
@@ -28077,7 +27726,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":85.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-24",
@@ -28097,7 +27746,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":null,
       "Cases Local Transmission":null,
       "Cases Proactive":null,
@@ -28157,7 +27805,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-25",
@@ -28177,7 +27825,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":9.0,
       "Cases Local Transmission":null,
       "Cases Proactive":20.0,
@@ -28237,7 +27884,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":192.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-26",
@@ -28257,7 +27904,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":8.0,
       "Cases Local Transmission":null,
       "Cases Proactive":5.0,
@@ -28317,7 +27963,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":218.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-27",
@@ -28337,7 +27983,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":31.0,
-      "Cases Cum":25881.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":63.0,
       "Cases Proactive":13.0,
@@ -28397,7 +28042,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":70.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-28",
@@ -28417,7 +28062,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":36.0,
-      "Cases Cum":25951.0,
       "Cases Imported":8.0,
       "Cases Local Transmission":62.0,
       "Cases Proactive":19.0,
@@ -28477,7 +28121,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":106.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-01",
@@ -28497,7 +28141,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":24.0,
-      "Cases Cum":26031.0,
       "Cases Imported":16.0,
       "Cases Local Transmission":64.0,
       "Cases Proactive":36.0,
@@ -28557,7 +28200,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":196.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-02",
@@ -28577,7 +28220,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":19.0,
-      "Cases Cum":26073.0,
       "Cases Imported":3.0,
       "Cases Local Transmission":39.0,
       "Cases Proactive":4.0,
@@ -28637,7 +28279,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":96.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-03",
@@ -28657,7 +28299,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":16.0,
-      "Cases Cum":26108.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":25.0,
       "Cases Proactive":8.0,
@@ -28717,7 +28358,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":63.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-04",
@@ -28737,7 +28378,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":28.0,
-      "Cases Cum":25562.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":44.0,
       "Cases Proactive":8.0,
@@ -28797,7 +28437,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":79.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-05",
@@ -28817,7 +28457,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":15.0,
-      "Cases Cum":26241.0,
       "Cases Imported":14.0,
       "Cases Local Transmission":65.0,
       "Cases Proactive":43.0,
@@ -28877,7 +28516,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":79.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-06",
@@ -28897,7 +28536,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":20.0,
-      "Cases Cum":26305.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":54.0,
       "Cases Proactive":25.0,
@@ -28957,7 +28595,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":45.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-07",
@@ -28977,7 +28615,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":12.0,
-      "Cases Cum":26370.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":60.0,
       "Cases Proactive":40.0,
@@ -29037,7 +28674,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":58.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-08",
@@ -29057,7 +28694,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":18.0,
-      "Cases Cum":26441.0,
       "Cases Imported":23.0,
       "Cases Local Transmission":48.0,
       "Cases Proactive":7.0,
@@ -29117,7 +28753,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":33.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-09",
@@ -29137,7 +28773,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":13.0,
-      "Cases Cum":26501.0,
       "Cases Imported":17.0,
       "Cases Local Transmission":43.0,
       "Cases Proactive":21.0,
@@ -29197,7 +28832,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":74.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-10",
@@ -29217,7 +28852,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":19.0,
-      "Cases Cum":26540.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":34.0,
       "Cases Proactive":13.0,
@@ -29277,7 +28911,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":95.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-11",
@@ -29297,7 +28931,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":42.0,
-      "Cases Cum":26598.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":53.0,
       "Cases Proactive":36.0,
@@ -29357,7 +28990,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":54.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-12",
@@ -29377,7 +29010,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":53.0,
-      "Cases Cum":26679.0,
       "Cases Imported":14.0,
       "Cases Local Transmission":67.0,
       "Cases Proactive":37.0,
@@ -29437,7 +29069,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":56.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-13",
@@ -29457,7 +29089,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":15.0,
-      "Cases Cum":26086.0,
       "Cases Imported":11.0,
       "Cases Local Transmission":67.0,
       "Cases Proactive":34.0,
@@ -29517,7 +29148,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":30.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-14",
@@ -29537,7 +29168,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":25.0,
-      "Cases Cum":26154.0,
       "Cases Imported":14.0,
       "Cases Local Transmission":156.0,
       "Cases Proactive":136.0,
@@ -29597,7 +29227,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":68.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-15",
@@ -29617,7 +29247,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":6.0,
-      "Cases Cum":27005.0,
       "Cases Imported":4.0,
       "Cases Local Transmission":74.0,
       "Cases Proactive":59.0,
@@ -29677,7 +29306,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":80.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-16",
@@ -29697,7 +29326,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":21.0,
-      "Cases Cum":26299.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":144.0,
       "Cases Proactive":123.0,
@@ -29757,7 +29385,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":65.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-17",
@@ -29777,7 +29405,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":53.0,
-      "Cases Cum":27402.0,
       "Cases Imported":6.0,
       "Cases Local Transmission":242.0,
       "Cases Proactive":163.0,
@@ -29837,7 +29464,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":40.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-18",
@@ -29857,7 +29484,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":38.0,
-      "Cases Cum":27494.0,
       "Cases Imported":14.0,
       "Cases Local Transmission":78.0,
       "Cases Proactive":14.0,
@@ -29917,7 +29543,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":38.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-19",
@@ -29937,7 +29563,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":67.0,
-      "Cases Cum":27594.0,
       "Cases Imported":4.0,
       "Cases Local Transmission":96.0,
       "Cases Proactive":43.0,
@@ -29997,7 +29622,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":73.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-20",
@@ -30017,7 +29642,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":75.0,
-      "Cases Cum":27713.0,
       "Cases Imported":7.0,
       "Cases Local Transmission":112.0,
       "Cases Proactive":48.0,
@@ -30077,7 +29701,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":62.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-21",
@@ -30097,7 +29721,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":38.0,
-      "Cases Cum":27803.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":81.0,
       "Cases Proactive":36.0,
@@ -30157,7 +29780,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":86.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-22",
@@ -30177,7 +29800,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":32.0,
-      "Cases Cum":27876.0,
       "Cases Imported":7.0,
       "Cases Local Transmission":66.0,
       "Cases Proactive":44.0,
@@ -30237,7 +29859,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":65.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-23",
@@ -30257,7 +29879,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":47.0,
-      "Cases Cum":28277.0,
       "Cases Imported":18.0,
       "Cases Local Transmission":383.0,
       "Cases Proactive":337.0,
@@ -30317,7 +29938,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":103.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-24",
@@ -30337,7 +29958,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":33.0,
-      "Cases Cum":28346.0,
       "Cases Imported":8.0,
       "Cases Local Transmission":61.0,
       "Cases Proactive":17.0,
@@ -30397,7 +30017,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":107.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-25",
@@ -30417,7 +30037,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":52.0,
-      "Cases Cum":28443.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":92.0,
       "Cases Proactive":49.0,
@@ -30477,7 +30096,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":73.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-26",
@@ -30497,7 +30116,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":95.0,
-      "Cases Cum":28577.0,
       "Cases Imported":6.0,
       "Cases Local Transmission":128.0,
       "Cases Proactive":87.0,
@@ -30557,7 +30175,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":86.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-27",
@@ -30577,7 +30195,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":40.0,
-      "Cases Cum":28657.0,
       "Cases Imported":7.0,
       "Cases Local Transmission":73.0,
       "Cases Proactive":32.0,
@@ -30637,7 +30254,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":104.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-28",
@@ -30657,7 +30274,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":31.0,
-      "Cases Cum":28734.0,
       "Cases Imported":19.0,
       "Cases Local Transmission":58.0,
       "Cases Proactive":26.0,
@@ -30717,7 +30333,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":103.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-29",
@@ -30737,7 +30353,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":11.0,
-      "Cases Cum":28773.0,
       "Cases Imported":11.0,
       "Cases Local Transmission":28.0,
       "Cases Proactive":12.0,
@@ -30797,7 +30412,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":74.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-30",
@@ -30817,7 +30432,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":11.0,
-      "Cases Cum":28821.0,
       "Cases Imported":21.0,
       "Cases Local Transmission":27.0,
       "Cases Proactive":5.0,
@@ -30877,7 +30491,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":66.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-31",
@@ -30897,7 +30511,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":15.0,
-      "Cases Cum":28863.0,
       "Cases Imported":18.0,
       "Cases Local Transmission":24.0,
       "Cases Proactive":5.0,
@@ -30957,7 +30570,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":47.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-01",
@@ -30977,7 +30590,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":18.0,
-      "Cases Cum":null,
       "Cases Imported":5.0,
       "Cases Local Transmission":21.0,
       "Cases Proactive":8.0,
@@ -31037,7 +30649,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":122.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-02",
@@ -31057,7 +30669,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":19.0,
-      "Cases Cum":28947.0,
       "Cases Imported":13.0,
       "Cases Local Transmission":45.0,
       "Cases Proactive":3.0,
@@ -31117,7 +30728,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":58.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-03",
@@ -31137,7 +30748,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":32.0,
-      "Cases Cum":29031.0,
       "Cases Imported":15.0,
       "Cases Local Transmission":69.0,
       "Cases Proactive":11.0,
@@ -31197,7 +30807,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":62.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-04",
@@ -31217,7 +30827,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":36.0,
-      "Cases Cum":29127.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":87.0,
       "Cases Proactive":9.0,
@@ -31277,7 +30886,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":106.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-05",
@@ -31297,7 +30906,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":25.0,
-      "Cases Cum":29.0,
       "Cases Imported":12.0,
       "Cases Local Transmission":182.0,
       "Cases Proactive":95.0,
@@ -31357,7 +30965,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":66.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-06",
@@ -31377,7 +30985,6 @@
       "Cases Area 9":1.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":45.0,
-      "Cases Cum":29571.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":245.0,
       "Cases Proactive":155.0,
@@ -31437,7 +31044,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":108.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-07",
@@ -31457,7 +31064,6 @@
       "Cases Area 9":0.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":96.0,
-      "Cases Cum":29905.0,
       "Cases Imported":7.0,
       "Cases Local Transmission":327.0,
       "Cases Proactive":158.0,
@@ -31517,7 +31123,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":121.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-08",
@@ -31537,7 +31143,6 @@
       "Cases Area 9":2.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":94.0,
-      "Cases Cum":30310.0,
       "Cases Imported":14.0,
       "Cases Local Transmission":391.0,
       "Cases Proactive":194.0,
@@ -31597,7 +31202,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":32.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-09",
@@ -31617,7 +31222,6 @@
       "Cases Area 9":16.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":189.0,
-      "Cases Cum":30869.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":549.0,
       "Cases Proactive":148.0,
@@ -31677,7 +31281,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":27.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-10",
@@ -31697,7 +31301,6 @@
       "Cases Area 9":12.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":31658.0,
       "Cases Imported":8.0,
       "Cases Local Transmission":781.0,
       "Cases Proactive":259.0,
@@ -31757,7 +31360,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":33.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-11",
@@ -31777,7 +31380,6 @@
       "Cases Area 9":4.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":32625.0,
       "Cases Imported":3.0,
       "Cases Local Transmission":964.0,
       "Cases Proactive":434.0,
@@ -31837,7 +31439,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":53.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-12",
@@ -31857,7 +31459,6 @@
       "Cases Area 9":10.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":33610.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":980.0,
       "Cases Proactive":346.0,
@@ -31917,7 +31518,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":34.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-13",
@@ -31937,7 +31538,6 @@
       "Cases Area 9":69.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":34575.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":956.0,
       "Cases Proactive":302.0,
@@ -31997,7 +31597,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":40.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-14",
@@ -32017,7 +31617,6 @@
       "Cases Area 9":6.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":35910.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":1326.0,
       "Cases Proactive":537.0,
@@ -32074,10 +31673,10 @@
       "Hospitalized":null,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
-      "Hospitalized Respirator":null,
+      "Hospitalized Respirator":9.0,
       "Hospitalized Severe":36.0,
       "Recovered":34.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-15",
@@ -32097,7 +31696,6 @@
       "Cases Area 9":15.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":37453.0,
       "Cases Imported":3.0,
       "Cases Local Transmission":1540.0,
       "Cases Proactive":379.0,
@@ -32157,7 +31755,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":61.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-16",
@@ -32177,7 +31775,6 @@
       "Cases Area 9":32.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":39038.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":1577.0,
       "Cases Proactive":656.0,
@@ -32234,10 +31831,10 @@
       "Hospitalized":10461.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
-      "Hospitalized Respirator":null,
+      "Hospitalized Respirator":16.0,
       "Hospitalized Severe":67.0,
       "Recovered":97.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-17",
@@ -32257,7 +31854,6 @@
       "Cases Area 9":26.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":40585.0,
       "Cases Imported":3.0,
       "Cases Local Transmission":1544.0,
       "Cases Proactive":228.0,
@@ -32317,7 +31913,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":90.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-18",
@@ -32337,7 +31933,6 @@
       "Cases Area 9":63.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":42352.0,
       "Cases Imported":2.0,
       "Cases Local Transmission":1765.0,
       "Cases Proactive":288.0,
@@ -32394,10 +31989,10 @@
       "Hospitalized":13569.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
-      "Hospitalized Respirator":null,
+      "Hospitalized Respirator":28.0,
       "Hospitalized Severe":128.0,
       "Recovered":113.0,
-      "Unknown":1.0
+      "Unknown":1
    },
    {
       "Date":"2021-04-19",
@@ -32417,7 +32012,6 @@
       "Cases Area 9":50.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":43742.0,
       "Cases Imported":6.0,
       "Cases Local Transmission":1384.0,
       "Cases Proactive":326.0,
@@ -32477,7 +32071,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":104.0,
-      "Unknown":2.0
+      "Unknown":2
    },
    {
       "Date":"2021-04-20",
@@ -32497,7 +32091,6 @@
       "Cases Area 9":55.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":45185.0,
       "Cases Imported":2.0,
       "Cases Local Transmission":1441.0,
       "Cases Proactive":113.0,
@@ -32557,7 +32150,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":171.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-21",
@@ -32577,7 +32170,6 @@
       "Cases Area 9":48.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":46643.0,
       "Cases Imported":4.0,
       "Cases Local Transmission":1454.0,
       "Cases Proactive":108.0,
@@ -32637,7 +32229,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":413.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-22",
@@ -32657,7 +32249,6 @@
       "Cases Area 9":20.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":48113.0,
       "Cases Imported":0.0,
       "Cases Local Transmission":1470.0,
       "Cases Proactive":100.0,
@@ -32717,7 +32308,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":477.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-23",
@@ -32737,7 +32328,6 @@
       "Cases Area 9":84.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":50183.0,
       "Cases Imported":8.0,
       "Cases Local Transmission":2062.0,
       "Cases Proactive":160.0,
@@ -32797,7 +32387,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":341.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-24",
@@ -32817,7 +32407,6 @@
       "Cases Area 9":31.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":53022.0,
       "Cases Imported":12.0,
       "Cases Local Transmission":2827.0,
       "Cases Proactive":304.0,
@@ -32877,7 +32466,7 @@
       "Hospitalized Respirator":113.0,
       "Hospitalized Severe":418.0,
       "Recovered":377.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-25",
@@ -32897,7 +32486,6 @@
       "Cases Area 9":70.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":55460.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":2433.0,
       "Cases Proactive":282.0,
@@ -32957,7 +32545,7 @@
       "Hospitalized Respirator":142.0,
       "Hospitalized Severe":510.0,
       "Recovered":547.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-26",
@@ -32977,7 +32565,6 @@
       "Cases Area 9":48.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":57508.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":2038.0,
       "Cases Proactive":47.0,
@@ -33037,7 +32624,7 @@
       "Hospitalized Respirator":150.0,
       "Hospitalized Severe":563.0,
       "Recovered":480.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-27",
@@ -33057,7 +32644,6 @@
       "Cases Area 9":66.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":59687.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":2174.0,
       "Cases Proactive":25.0,
@@ -33117,7 +32703,7 @@
       "Hospitalized Respirator":169.0,
       "Hospitalized Severe":628.0,
       "Recovered":1958.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-28",
@@ -33137,7 +32723,6 @@
       "Cases Area 9":33.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":61699.0,
       "Cases Imported":11.0,
       "Cases Local Transmission":2012.0,
       "Cases Proactive":108.0,
@@ -33197,7 +32782,7 @@
       "Hospitalized Respirator":199.0,
       "Hospitalized Severe":695.0,
       "Recovered":851.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-29",
@@ -33217,7 +32802,6 @@
       "Cases Area 9":21.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":63570.0,
       "Cases Imported":7.0,
       "Cases Local Transmission":1864.0,
       "Cases Proactive":34.0,
@@ -33277,7 +32861,7 @@
       "Hospitalized Respirator":230.0,
       "Hospitalized Severe":786.0,
       "Recovered":992.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-30",
@@ -33297,7 +32881,6 @@
       "Cases Area 9":34.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":65153.0,
       "Cases Imported":4.0,
       "Cases Local Transmission":1579.0,
       "Cases Proactive":213.0,
@@ -33357,7 +32940,7 @@
       "Hospitalized Respirator":250.0,
       "Hospitalized Severe":871.0,
       "Recovered":860.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-01",
@@ -33377,7 +32960,6 @@
       "Cases Area 9":38.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":67044.0,
       "Cases Imported":7.0,
       "Cases Local Transmission":1884.0,
       "Cases Proactive":85.0,
@@ -33437,7 +33019,7 @@
       "Hospitalized Respirator":270.0,
       "Hospitalized Severe":829.0,
       "Recovered":1821.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-02",
@@ -33457,7 +33039,6 @@
       "Cases Area 9":57.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":68984.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":1930.0,
       "Cases Proactive":142.0,
@@ -33517,7 +33098,7 @@
       "Hospitalized Respirator":270.0,
       "Hospitalized Severe":954.0,
       "Recovered":1183.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-03",
@@ -33537,7 +33118,6 @@
       "Cases Area 9":36.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":71025.0,
       "Cases Imported":1.0,
       "Cases Local Transmission":2040.0,
       "Cases Proactive":97.0,
@@ -33597,7 +33177,7 @@
       "Hospitalized Respirator":278.0,
       "Hospitalized Severe":981.0,
       "Recovered":1726.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-04",
@@ -33617,7 +33197,6 @@
       "Cases Area 9":25.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":72788.0,
       "Cases Imported":13.0,
       "Cases Local Transmission":1750.0,
       "Cases Proactive":231.0,
@@ -33677,7 +33256,7 @@
       "Hospitalized Respirator":311.0,
       "Hospitalized Severe":1009.0,
       "Recovered":1490.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-05",
@@ -33697,7 +33276,6 @@
       "Cases Area 9":21.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":74900.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":2107.0,
       "Cases Proactive":152.0,
@@ -33757,7 +33335,7 @@
       "Hospitalized Respirator":343.0,
       "Hospitalized Severe":1042.0,
       "Recovered":1886.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-06",
@@ -33777,7 +33355,6 @@
       "Cases Area 9":14.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":76811.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":1902.0,
       "Cases Proactive":153.0,
@@ -33837,7 +33414,7 @@
       "Hospitalized Respirator":356.0,
       "Hospitalized Severe":1073.0,
       "Recovered":2435.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-07",
@@ -33857,7 +33434,6 @@
       "Cases Area 9":17.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":78855.0,
       "Cases Imported":4.0,
       "Cases Local Transmission":2040.0,
       "Cases Proactive":220.0,
@@ -33917,7 +33493,7 @@
       "Hospitalized Respirator":367.0,
       "Hospitalized Severe":1170.0,
       "Recovered":2377.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-08",
@@ -33937,7 +33513,6 @@
       "Cases Area 9":24.0,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Cum":81274.0,
       "Cases Imported":10.0,
       "Cases Local Transmission":2409.0,
       "Cases Proactive":519.0,
@@ -33997,7 +33572,7 @@
       "Hospitalized Respirator":380.0,
       "Hospitalized Severe":1138.0,
       "Recovered":2247.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-09",
@@ -34017,7 +33592,6 @@
       "Cases Area 9":33.0,
       "Cases Area Prison":0.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":83375.0,
       "Cases Imported":15.0,
       "Cases Local Transmission":2086.0,
       "Cases Proactive":412.0,
@@ -34077,7 +33651,7 @@
       "Hospitalized Respirator":394.0,
       "Hospitalized Severe":1442.0,
       "Recovered":2186.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-10",
@@ -34097,7 +33671,6 @@
       "Cases Area 9":51.0,
       "Cases Area Prison":0.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":85005.0,
       "Cases Imported":8.0,
       "Cases Local Transmission":1622.0,
       "Cases Proactive":301.0,
@@ -34157,7 +33730,7 @@
       "Hospitalized Respirator":389.0,
       "Hospitalized Severe":1151.0,
       "Recovered":1603.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-11",
@@ -34177,7 +33750,6 @@
       "Cases Area 9":67.0,
       "Cases Area Prison":0.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":86924.0,
       "Cases Imported":17.0,
       "Cases Local Transmission":1902.0,
       "Cases Proactive":584.0,
@@ -34237,7 +33809,7 @@
       "Hospitalized Respirator":390.0,
       "Hospitalized Severe":1207.0,
       "Recovered":1829.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-12",
@@ -34257,7 +33829,6 @@
       "Cases Area 9":27.0,
       "Cases Area Prison":0.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":9.0,
       "Cases Local Transmission":1974.0,
       "Cases Proactive":646.0,
@@ -34317,7 +33888,7 @@
       "Hospitalized Respirator":401.0,
       "Hospitalized Severe":1226.0,
       "Recovered":2006.0,
-      "Unknown":2.0
+      "Unknown":2
    },
    {
       "Date":"2021-05-13",
@@ -34337,7 +33908,6 @@
       "Cases Area 9":25.0,
       "Cases Area Prison":2835.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":93794.0,
       "Cases Imported":16.0,
       "Cases Local Transmission":4887.0,
       "Cases Proactive":3432.0,
@@ -34397,7 +33967,7 @@
       "Hospitalized Respirator":406.0,
       "Hospitalized Severe":1209.0,
       "Recovered":1572.0,
-      "Unknown":2.0
+      "Unknown":2
    },
    {
       "Date":"2021-05-14",
@@ -34417,7 +33987,6 @@
       "Cases Area 9":23.0,
       "Cases Area Prison":183.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":96050.0,
       "Cases Imported":5.0,
       "Cases Local Transmission":2251.0,
       "Cases Proactive":728.0,
@@ -34477,7 +34046,7 @@
       "Hospitalized Respirator":408.0,
       "Hospitalized Severe":1203.0,
       "Recovered":1701.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-15",
@@ -34497,7 +34066,6 @@
       "Cases Area 9":18.0,
       "Cases Area Prison":877.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":99145.0,
       "Cases Imported":3.0,
       "Cases Local Transmission":3092.0,
       "Cases Proactive":1689.0,
@@ -34557,7 +34125,7 @@
       "Hospitalized Respirator":415.0,
       "Hospitalized Severe":1234.0,
       "Recovered":1351.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-16",
@@ -34577,7 +34145,6 @@
       "Cases Area 9":20.0,
       "Cases Area Prison":0.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":23.0,
       "Cases Local Transmission":2279.0,
       "Cases Proactive":587.0,
@@ -34637,7 +34204,7 @@
       "Hospitalized Respirator":408.0,
       "Hospitalized Severe":1228.0,
       "Recovered":2136.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-17",
@@ -34657,7 +34224,6 @@
       "Cases Area 9":8.0,
       "Cases Area Prison":6853.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":111082.0,
       "Cases Imported":9.0,
       "Cases Local Transmission":9626.0,
       "Cases Proactive":7806.0,
@@ -34717,7 +34283,7 @@
       "Hospitalized Respirator":400.0,
       "Hospitalized Severe":1226.0,
       "Recovered":1397.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-18",
@@ -34737,7 +34303,6 @@
       "Cases Area 9":18.0,
       "Cases Area Prison":680.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":113555.0,
       "Cases Imported":23.0,
       "Cases Local Transmission":2450.0,
       "Cases Proactive":1027.0,
@@ -34797,30 +34362,29 @@
       "Hospitalized Respirator":384.0,
       "Hospitalized Severe":1150.0,
       "Recovered":2718.0,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-19",
-      "Cases":null,
-      "Cases Area 1":null,
-      "Cases Area 10":null,
-      "Cases Area 11":null,
-      "Cases Area 12":null,
-      "Cases Area 13":null,
-      "Cases Area 2":null,
-      "Cases Area 3":null,
-      "Cases Area 4":null,
-      "Cases Area 5":null,
-      "Cases Area 6":null,
-      "Cases Area 7":null,
-      "Cases Area 8":null,
-      "Cases Area 9":null,
-      "Cases Area Prison":null,
+      "Cases":3377.0,
+      "Cases Area 1":20.0,
+      "Cases Area 10":23.0,
+      "Cases Area 11":64.0,
+      "Cases Area 12":81.0,
+      "Cases Area 13":876.0,
+      "Cases Area 2":22.0,
+      "Cases Area 3":18.0,
+      "Cases Area 4":290.0,
+      "Cases Area 5":179.0,
+      "Cases Area 6":253.0,
+      "Cases Area 7":19.0,
+      "Cases Area 8":18.0,
+      "Cases Area 9":16.0,
+      "Cases Area Prison":1498.0,
       "Cases Asymptomatic":null,
-      "Cases Cum":null,
       "Cases Imported":17.0,
       "Cases Local Transmission":3377.0,
-      "Cases Proactive":null,
+      "Cases Proactive":1752.0,
       "Cases Proactive Area 1":null,
       "Cases Proactive Area 10":null,
       "Cases Proactive Area 11":null,
@@ -34836,7 +34400,7 @@
       "Cases Proactive Area 9":null,
       "Cases Proactive Area Prison":null,
       "Cases Symptomatic":null,
-      "Cases Walkin":null,
+      "Cases Walkin":1625.0,
       "Cases Walkin Area 1":null,
       "Cases Walkin Area 10":null,
       "Cases Walkin Area 11":null,
@@ -34852,31 +34416,31 @@
       "Cases Walkin Area 9":null,
       "Cases Walkin Area Prison":null,
       "Deaths":29.0,
-      "Deaths Age Max":null,
-      "Deaths Age Median":null,
-      "Deaths Age Min":null,
-      "Deaths Area 1":null,
+      "Deaths Age Max":92.0,
+      "Deaths Age Median":66.0,
+      "Deaths Age Min":42.0,
+      "Deaths Area 1":1.0,
       "Deaths Area 10":null,
       "Deaths Area 11":null,
       "Deaths Area 12":null,
-      "Deaths Area 13":null,
+      "Deaths Area 13":14.0,
       "Deaths Area 2":null,
-      "Deaths Area 3":null,
-      "Deaths Area 4":null,
-      "Deaths Area 5":null,
-      "Deaths Area 6":null,
+      "Deaths Area 3":1.0,
+      "Deaths Area 4":4.0,
+      "Deaths Area 5":1.0,
+      "Deaths Area 6":7.0,
       "Deaths Area 7":null,
-      "Deaths Area 8":null,
+      "Deaths Area 8":1.0,
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
-      "Deaths Female":null,
-      "Deaths Male":null,
+      "Deaths Female":10.0,
+      "Deaths Male":19.0,
       "Hospitalized":41903.0,
-      "Hospitalized Field":null,
-      "Hospitalized Hospital":null,
-      "Hospitalized Respirator":null,
+      "Hospitalized Field":23512.0,
+      "Hospitalized Hospital":18391.0,
+      "Hospitalized Respirator":402.0,
       "Hospitalized Severe":1210.0,
       "Recovered":4450.0,
-      "Unknown":null
+      "Unknown":0
    }
 ]
