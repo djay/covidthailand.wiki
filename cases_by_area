@@ -34801,7 +34801,7 @@
    },
    {
       "Date":"2021-05-19",
-      "Cases":3394.0,
+      "Cases":null,
       "Cases Area 1":null,
       "Cases Area 10":null,
       "Cases Area 11":null,
@@ -34818,8 +34818,8 @@
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
       "Cases Cum":null,
-      "Cases Imported":null,
-      "Cases Local Transmission":null,
+      "Cases Imported":17.0,
+      "Cases Local Transmission":3377.0,
       "Cases Proactive":null,
       "Cases Proactive Area 1":null,
       "Cases Proactive Area 10":null,
@@ -34871,12 +34871,12 @@
       "Deaths Area Prison":null,
       "Deaths Female":null,
       "Deaths Male":null,
-      "Hospitalized":null,
+      "Hospitalized":41903.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
       "Hospitalized Respirator":null,
-      "Hospitalized Severe":null,
-      "Recovered":null,
+      "Hospitalized Severe":1210.0,
+      "Recovered":4450.0,
       "Unknown":null
    }
 ]
