@@ -1,34 +1,34 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,35749
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,36486
 Cluster สมุทรสาคร,Work,17900
-อยู่ระหว่างการสอบสวน,Investigating,16008
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,7799
-สถานบันเทิง,Entertainment,4730
-อื่นๆ,Unknown,4203
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,4081
+อยู่ระหว่างการสอบสวน,Investigating,16414
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,8286
+สถานบันเทิง,Entertainment,4735
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,4226
+อื่นๆ,Unknown,4222
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,1606
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1114
+State Quarantine,Imported,1607
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1117
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-ระบุไม่ได้,Unknown,784
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,707
+ระบุไม่ได้,Unknown,798
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,711
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Entertainment,482
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,458
 ศูนย์กักกัน ผู้ต้องกัก,Prison,452
 ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,433
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,404
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,375
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,378
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,182
 Cluster สมุทรปราการ GRP Hightech,Work,130
-ตรวจก่อนทำหัตถการ,Unknown,123
+ตรวจก่อนทำหัตถการ,Unknown,125
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
-ปอดอักเสบ (Pneumonia),Pneumonia,88
+ปอดอักเสบ (Pneumonia),Pneumonia,91
 Cluster ตลาดนนทบุรี,Community,85
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
 Cluster จันทบุรี,Entertainment,75
