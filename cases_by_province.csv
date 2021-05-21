@@ -8623,7 +8623,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-17,Trat,2.0,,,,6
 2021-05-17,Ubon Ratchathani,2.0,,,,10
 2021-05-17,Udon Thani,3.0,,,,8
-2021-05-17,Unknown,6853.0,,,,Unknown
 2021-05-17,Uthai Thani,1.0,,,,3
 2021-05-17,Uttaradit,0.0,,,,2
 2021-05-17,Yala,1.0,,,,12
@@ -8702,7 +8701,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-18,Trat,0.0,,,,6
 2021-05-18,Ubon Ratchathani,0.0,,,1.0,10
 2021-05-18,Udon Thani,12.0,,,,8
-2021-05-18,Unknown,680.0,,,,Unknown
 2021-05-18,Uthai Thani,1.0,,,,3
 2021-05-18,Uttaradit,0.0,,,,2
 2021-05-18,Yala,3.0,,,,12
@@ -8781,7 +8779,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-19,Trat,0.0,,,,6
 2021-05-19,Ubon Ratchathani,1.0,,,,10
 2021-05-19,Udon Thani,15.0,,,,8
-2021-05-19,Unknown,1498.0,,,,Unknown
 2021-05-19,Uthai Thani,0.0,,,,3
 2021-05-19,Uttaradit,1.0,,,,2
 2021-05-19,Yala,8.0,,,,12
@@ -8860,7 +8857,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-20,Trat,2.0,,,,6
 2021-05-20,Ubon Ratchathani,2.0,,,,10
 2021-05-20,Udon Thani,4.0,,,,8
-2021-05-20,Unknown,671.0,,,,Unknown
 2021-05-20,Uthai Thani,2.0,,,,3
 2021-05-20,Uttaradit,0.0,,,,2
 2021-05-20,Yala,1.0,,,,12
@@ -8915,6 +8911,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-21,Phuket,3.0,,,,11
 2021-05-21,Prachinburi,14.0,,,,6
 2021-05-21,Prachuap Khiri Khan,10.0,,,,5
+2021-05-21,Prison,951.0,,,,Prison
 2021-05-21,Ranong,54.0,,,,11
 2021-05-21,Ratchaburi,18.0,,,,5
 2021-05-21,Rayong,13.0,,,,6
@@ -8938,7 +8935,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-05-21,Trat,1.0,,,,6
 2021-05-21,Ubon Ratchathani,1.0,,,,10
 2021-05-21,Udon Thani,2.0,,,,8
-2021-05-21,Unknown,951.0,,,,Unknown
 2021-05-21,Uthai Thani,2.0,,,,3
 2021-05-21,Uttaradit,3.0,,,,2
 2021-05-21,Yala,4.0,,,1.0,12

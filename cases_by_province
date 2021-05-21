@@ -77617,15 +77617,6 @@
    },
    {
       "Date":"2021-05-17",
-      "Province":"Unknown",
-      "Cases":6853.0,
-      "Cases Proactive":null,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"Unknown"
-   },
-   {
-      "Date":"2021-05-17",
       "Province":"Uthai Thani",
       "Cases":1.0,
       "Cases Proactive":null,
@@ -78325,15 +78316,6 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":"8"
-   },
-   {
-      "Date":"2021-05-18",
-      "Province":"Unknown",
-      "Cases":680.0,
-      "Cases Proactive":null,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"Unknown"
    },
    {
       "Date":"2021-05-18",
@@ -79039,15 +79021,6 @@
    },
    {
       "Date":"2021-05-19",
-      "Province":"Unknown",
-      "Cases":1498.0,
-      "Cases Proactive":null,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"Unknown"
-   },
-   {
-      "Date":"2021-05-19",
       "Province":"Uthai Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -79750,15 +79723,6 @@
    },
    {
       "Date":"2021-05-20",
-      "Province":"Unknown",
-      "Cases":671.0,
-      "Cases Proactive":null,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"Unknown"
-   },
-   {
-      "Date":"2021-05-20",
       "Province":"Uthai Thani",
       "Cases":2.0,
       "Cases Proactive":null,
@@ -80245,6 +80209,15 @@
    },
    {
       "Date":"2021-05-21",
+      "Province":"Prison",
+      "Cases":951.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2021-05-21",
       "Province":"Ranong",
       "Cases":54.0,
       "Cases Proactive":null,
@@ -80449,15 +80422,6 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":"8"
-   },
-   {
-      "Date":"2021-05-21",
-      "Province":"Unknown",
-      "Cases":951.0,
-      "Cases Proactive":null,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"Unknown"
    },
    {
       "Date":"2021-05-21",
