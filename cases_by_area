@@ -34678,7 +34678,7 @@
       "Hospitalized Respirator":409.0,
       "Hospitalized Severe":1216.0,
       "Recovered":2900.0,
-      "Unknown":null
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-23",
@@ -34698,8 +34698,8 @@
       "Cases Area 9":null,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Imported":null,
-      "Cases Local Transmission":null,
+      "Cases Imported":5.0,
+      "Cases Local Transmission":3377.0,
       "Cases Proactive":null,
       "Cases Proactive Area 1":null,
       "Cases Proactive Area 10":null,
@@ -34751,12 +34751,12 @@
       "Deaths Area Prison":null,
       "Deaths Female":null,
       "Deaths Male":null,
-      "Hospitalized":null,
+      "Hospitalized":44189.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
       "Hospitalized Respirator":null,
-      "Hospitalized Severe":null,
-      "Recovered":null,
+      "Hospitalized Severe":1210.0,
+      "Recovered":2131.0,
       "Unknown":null
    }
 ]
