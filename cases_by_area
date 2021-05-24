@@ -34757,7 +34757,7 @@
       "Hospitalized Respirator":412.0,
       "Hospitalized Severe":1210.0,
       "Recovered":2131.0,
-      "Unknown":null
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-24",

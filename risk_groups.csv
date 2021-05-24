@@ -1,34 +1,34 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,38448
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,39102
+อยู่ระหว่างการสอบสวน,Investigating,17945
 Cluster สมุทรสาคร,Work,17900
-อยู่ระหว่างการสอบสวน,Investigating,17623
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,8950
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,4767
-สถานบันเทิง,Entertainment,4735
-อื่นๆ,Unknown,4261
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,9346
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,5078
+สถานบันเทิง,Entertainment,4736
+อื่นๆ,Unknown,4307
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,1640
+State Quarantine,Imported,1644
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1121
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-ระบุไม่ได้,Unknown,825
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,726
+ระบุไม่ได้,Unknown,843
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,729
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Entertainment,482
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,474
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,475
 ศูนย์กักกัน ผู้ต้องกัก,Prison,452
 ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,434
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,386
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,389
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,182
-ตรวจก่อนทำหัตถการ,Unknown,134
+ตรวจก่อนทำหัตถการ,Unknown,136
 Cluster สมุทรปราการ GRP Hightech,Work,130
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
-ปอดอักเสบ (Pneumonia),Pneumonia,92
+ปอดอักเสบ (Pneumonia),Pneumonia,93
 Cluster ตลาดนนทบุรี,Community,85
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
 Cluster จันทบุรี,Entertainment,75
