@@ -34856,8 +34856,8 @@
       "Cases Area 9":null,
       "Cases Area Prison":null,
       "Cases Asymptomatic":null,
-      "Cases Imported":null,
-      "Cases Local Transmission":null,
+      "Cases Imported":19.0,
+      "Cases Local Transmission":3207.0,
       "Cases Proactive":null,
       "Cases Proactive Area 1":null,
       "Cases Proactive Area 10":null,
@@ -34909,12 +34909,12 @@
       "Deaths Area Prison":null,
       "Deaths Female":null,
       "Deaths Male":null,
-      "Hospitalized":null,
+      "Hospitalized":45413.0,
       "Hospitalized Field":null,
       "Hospitalized Hospital":null,
       "Hospitalized Respirator":null,
-      "Hospitalized Severe":null,
-      "Recovered":null,
+      "Hospitalized Severe":1187.0,
+      "Recovered":3094.0,
       "Unknown":null
    }
 ]
