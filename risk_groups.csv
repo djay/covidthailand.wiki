@@ -1,36 +1,36 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,39102
-อยู่ระหว่างการสอบสวน,Investigating,17945
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,42183
+อยู่ระหว่างการสอบสวน,Investigating,18475
 Cluster สมุทรสาคร,Work,17900
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,9346
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,5078
-สถานบันเทิง,Entertainment,4736
-อื่นๆ,Unknown,4307
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,10941
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,5694
+อื่นๆ,Unknown,4847
+สถานบันเทิง,Entertainment,4748
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,1644
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1121
+State Quarantine,Imported,1727
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1125
 Cluster ผับ Thonglor,Entertainment,1093
+ระบุไม่ได้,Unknown,922
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-ระบุไม่ได้,Unknown,843
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,729
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,748
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 Cluster ตลาดพรพัฒน์,Community,559
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,491
 Cluster ระยอง,Entertainment,482
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,475
 ศูนย์กักกัน ผู้ต้องกัก,Prison,452
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,434
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,389
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,435
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,403
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,182
-ตรวจก่อนทำหัตถการ,Unknown,136
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,183
+ตรวจก่อนทำหัตถการ,Unknown,150
 Cluster สมุทรปราการ GRP Hightech,Work,130
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
-ปอดอักเสบ (Pneumonia),Pneumonia,93
+ปอดอักเสบ (Pneumonia),Pneumonia,94
 Cluster ตลาดนนทบุรี,Community,85
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,78
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,79
 Cluster จันทบุรี,Entertainment,75
 อื่น ๆ,Unknown,75
 Cluster โรงงาน QPP ประจวบฯ,Work,69
@@ -53,7 +53,7 @@ Cluster สมุทรปราการ (โรงงาน บริษัท
 ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,17
 Cluster บริษัทศรีสวัสดิ์,Work,16
 Cluster ตลาดบางพลี,Work,15
-อื่น,Unknown,13
+อื่น,Unknown,14
 Cluster จันทบุรี (ชาวกินี ),Entertainment,12
 Cluster บ่อนเทพารักษ์,Community,12
 Cluster Icon siam,Community,11

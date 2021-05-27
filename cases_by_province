@@ -84625,5 +84625,707 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":"10"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Amnat Charoen",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"10"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Ang Thong",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Bangkok",
+      "Cases":894.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":26.0,
+      "Health District Number":"13"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Bueng Kan",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Buriram",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"9"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chachoengsao",
+      "Cases":14.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chai Nat",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"3"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chaiyaphum",
+      "Cases":5.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"9"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chanthaburi",
+      "Cases":5.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chiang Mai",
+      "Cases":11.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":3.0,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chiang Rai",
+      "Cases":45.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chonburi",
+      "Cases":52.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Chumphon",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Kalasin",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"7"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Kamphaeng Phet",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"3"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Kanchanaburi",
+      "Cases":2.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Khon Kaen",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"7"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Krabi",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Lampang",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Lamphun",
+      "Cases":2.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Loei",
+      "Cases":2.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Lopburi",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Mae Hong Son",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Maha Sarakham",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"7"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Mukdahan",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nakhon Nayok",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nakhon Pathom",
+      "Cases":35.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nakhon Phanom",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nakhon Ratchasima",
+      "Cases":12.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"9"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nakhon Sawan",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"3"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nakhon Si Thammarat",
+      "Cases":5.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nan",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Narathiwat",
+      "Cases":14.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nong Bua Lamphu",
+      "Cases":6.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nong Khai",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Nonthaburi",
+      "Cases":129.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":4.0,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Pathum Thani",
+      "Cases":98.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Pattani",
+      "Cases":4.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phang Nga",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phatthalung",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phayao",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phetchabun",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"2"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phetchaburi",
+      "Cases":233.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phichit",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"3"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phitsanulok",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"2"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phra Nakhon Si Ayutthaya",
+      "Cases":24.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phrae",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"1"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Phuket",
+      "Cases":6.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Prachinburi",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Prachuap Khiri Khan",
+      "Cases":10.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Prison",
+      "Cases":1219.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Ranong",
+      "Cases":8.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Ratchaburi",
+      "Cases":8.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Rayong",
+      "Cases":8.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Roi Et",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"7"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Sa Kaeo",
+      "Cases":2.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Sakon Nakhon",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Samut Prakan",
+      "Cases":280.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Samut Sakhon",
+      "Cases":59.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Samut Songkhram",
+      "Cases":5.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Saraburi",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Satun",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Sing Buri",
+      "Cases":1.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"4"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Sisaket",
+      "Cases":12.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"10"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Songkhla",
+      "Cases":31.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Sukhothai",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"2"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Suphan Buri",
+      "Cases":4.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"5"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Surat Thani",
+      "Cases":10.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"11"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Surin",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"9"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Tak",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"2"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Trang",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Trat",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"6"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Ubon Ratchathani",
+      "Cases":2.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"10"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Udon Thani",
+      "Cases":10.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"8"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Uthai Thani",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"3"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Uttaradit",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"2"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Yala",
+      "Cases":3.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":1.0,
+      "Health District Number":"12"
+   },
+   {
+      "Date":"2021-05-27",
+      "Province":"Yasothon",
+      "Cases":0.0,
+      "Cases Proactive":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"10"
    }
 ]
