@@ -80,6 +80,8 @@ There are few possibilities
    - [Bangkok Post article on 26th Dec 2020](https://www.bangkokpost.com/thailand/general/2041379/rapid-tests-for-samut-sakhon) where the governor of Samut Sakhon refers to using blood tests.
        > Samut Sakhon governor Veerasak Vijitsaengsri said on Friday that he has ordered the testing method to be changed to ensure quick results and cover all at-risk groups of Thais and migrants in the province.
        > The current method of inserting a swab into the nose to get a fluid sample will be replaced by taking blood samples from people, the governor said, adding that results from the new method come back in 30 minutes and costs are cheaper.
+   - [WHO report 26 Jan 2020](https://reliefweb.int/report/thailand/coronavirus-disease-2019-covid-19-who-thailand-situation-report-26-december-2020)
+     >  Rapid tests that require a blood sample and that can provide results within 30 minutes will be used in high risk groups (both Thai and migrants) in Samut Sakhon to supplement the nasopharyngeal swab 
    - [WHO report on 31 Jan 2020](https://reliefweb.int/report/thailand/coronavirus-disease-2019-covid-19-who-thailand-situation-report-31-january-2021-enth) seems to indicate antibody tests were used to confirm cases in migrant workers
      > The high daily case count of around 700 new cases per day for the last 6 days reflects the surveillance strategy of targeted active surveillance amongst the workers in the 4,000 plus factories located in Samut Sakhon. These large counts reflect the testing methods (see Sitrep 123 for an explanation) and represent both current and historical infections, and therefore the large daily case counts are not necessarily all new infections.
 
@@ -92,8 +94,11 @@ There are few possibilities
    - Thailand doesn't appear on the list of [List of countries implementing pool testing strategy against COVID-19](https://en.wikipedia.org/wiki/List_of_countries_implementing_pool_testing_strategy_against_COVID-19)
 - Maybe Simple [Group Testing](https://en.wikipedia.org/wiki/Group_testing) was used
    - This seems unlikely since a positive group result means further followup testing of each patient in the group.
-- Maybe a decision was made to exclude some proactive PCR tests from Test reports
-   - Since positive rate is reported in these reports and proactive testing results in a "false" positive rate than a more random walk-in approach perhaps the decision was made to exclude some test results?
+- Maybe Proactive PCR tests are excluded from Test reports completely
+   - Since positive rate is reported in these reports and proactive testing results in a "false" positive rate than a more random walk-in approach perhaps the decision was made to exclude some test results? OWID for example try to exclude proactive testing from positive rate calculation.
+      > "we don't think it is necessary to include tests or cases from proactive test finding in our calculation of the Positive Rate. This is because we use the Positive Rate as an estimator for testing capacity within a country, not the fraction of the population that is infected. Including tests from proactive case finding breaks the condition of random sampling, as they would obviously have a much higher probability of being positive, and so would lead to a biased estimator."
+   - Both tests and positives don't seem to rise during times of proactive testing.
+   
 
 At the moment my conclusion is that most likely antibody tests since there is some evidence this in Samut Sakhon but there is little evidence for or against any of these possibilities.
 
