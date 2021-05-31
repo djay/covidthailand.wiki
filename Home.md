@@ -3,8 +3,7 @@
 This is the rabbit hole I went down to answer the question, what is thailands positive rate and how much testing is actually happening. The end result is a [daily automated scrape of all the various sources of Covid data](https://github.com/djay/covidthailand) combined and downloadable for you convenience. 
 
 My conclusions are
-- There isn't a 100% reliable positive rate that can be used
-- Testing number reported in situation reports is actually just the PUI number not tests.
+- ["Total number of laboratory tests" in Situation reports is mislabelled](#total-number-of-laboratory-tests-in-situation-reports-is-mislabelled)
 - Only PCR testing data is available and cases have been confirmed in the past without PCR tests. It's unclear if this will continue to be the case. There is however an argument that proactive testing shouldn't be included in a positive rate as its not random.
 - Positive rate should tell you if enough testing is happening but if the sick aren't equally likely to get tested then it becomes less of a useful measure.
 - Thailand 2nd wave occurred in part because of groups that were less likely to get tested (Migrant workers)
@@ -140,6 +139,6 @@ Positive rate is calculated as pos/tests for each area and then scaled according
 
 As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
 
-[[ positivity_area_unstacked_2.png ]]
+[[ positivity_area_unstacked_all.png ]]
 
 [[ positivity_area_all.png ]]
