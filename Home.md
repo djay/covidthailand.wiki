@@ -70,7 +70,7 @@ During the second wave positive results and cases were closer up until early Feb
 
 From the test data by area we can see which areas have more cases than public positive test results. A positive value means more cases than tests. *NOTE* the district testing data averaged over a week so comparing it on a day basis like this might not be accurate.
 
-[[ cases_from_positives_area_all.png ]] 
+[[ cases_from_positives_area_2.png ]] 
 
 
 There are few possibilities
