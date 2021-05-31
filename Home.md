@@ -4,6 +4,7 @@ This is the rabbit hole I went down to answer the question, what is thailands po
 
 My conclusions are
 - ["Total number of laboratory tests" in Situation reports is mislabelled](#total-number-of-laboratory-tests-in-situation-reports-is-mislabelled)
+- [More confirmed cases than positive PCR tests](#more-cases-than-positive-results) is strange and unexplained. 
 - Only PCR testing data is available and cases have been confirmed in the past without PCR tests. It's unclear if this will continue to be the case. There is however an argument that proactive testing shouldn't be included in a positive rate as its not random.
 - Positive rate should tell you if enough testing is happening but if the sick aren't equally likely to get tested then it becomes less of a useful measure.
 - Thailand 2nd wave occurred in part because of groups that were less likely to get tested (Migrant workers)
@@ -62,7 +63,7 @@ From the situation reports you can also get a breakdown of cases that helps us u
 
 In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
 
-## February and May: Why more cases than positive results?
+## More cases than positive results?
 
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
@@ -73,21 +74,28 @@ From the test data by area we can see which areas have more cases than public po
 
 
 There are few possibilities
-- Anitbody tests were used
+- Maybe some Anit-body tests were used without PCR test confirmation afterwards
    - Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
    - The MOPH testing data seems to only be for PCR tests
-   - There is a news report where the governor of Samut Sakhon refers to [using blood tests to save money](https://www.bangkokpost.com/thailand/general/2041379/rapid-tests-for-samut-sakhon).
+   - [Bangkok Post article on 26th Dec 2020](https://www.bangkokpost.com/thailand/general/2041379/rapid-tests-for-samut-sakhon) where the governor of Samut Sakhon refers to using blood tests.
        > Samut Sakhon governor Veerasak Vijitsaengsri said on Friday that he has ordered the testing method to be changed to ensure quick results and cover all at-risk groups of Thais and migrants in the province.
-
        > The current method of inserting a swab into the nose to get a fluid sample will be replaced by taking blood samples from people, the governor said, adding that results from the new method come back in 30 minutes and costs are cheaper.
+   - [WHO report on 31 Jan 2020](https://reliefweb.int/report/thailand/coronavirus-disease-2019-covid-19-who-thailand-situation-report-31-january-2021-enth) seems to indicate antibody tests were used to confirm cases in migrant workers
+     > The high daily case count of around 700 new cases per day for the last 6 days reflects the surveillance strategy of targeted active surveillance amongst the workers in the 4,000 plus factories located in Samut Sakhon. These large counts reflect the testing methods (see Sitrep 123 for an explanation) and represent both current and historical infections, and therefore the large daily case counts are not necessarily all new infections.
 
-- Antigen tests were used and these aren't included in the testing data
-- Pooled PCR tests with "group test" setup
-   - for example https://www.smarterbetter.design/origamiassays
-   - Would result in less positive test results than confirmed cases if test data strictly reported tests rather than people tested.
-- PCR tests were used but for some reason not included.
+- Maybe Antigen tests were used without PCR test confirmation
+   - No evidence rapid tests were used to confirm cases other than they are available and used by provinces for allowing travel in some circumstances.
+- Maybe [Combinational Group Testing](https://en.wikipedia.org/wiki/Group_testing#Combinatorial_group_testing) was sometimes used
+   - e.g. [Origami Assays](https://www.smarterbetter.design/origamiassays) can confirm/clear 600 patients with only 60 tests
+   - But would labs report single assay as a "positive test" or the result of how many were confirmed by the combinational approach?
+   - This would also drop the total number of tests performed also at times where this used used
+   - Thailand doesn't appear on the list of [List of countries implementing pool testing strategy against COVID-19](https://en.wikipedia.org/wiki/List_of_countries_implementing_pool_testing_strategy_against_COVID-19)
+- Maybe Simple [Group Testing](https://en.wikipedia.org/wiki/Group_testing) was used
+   - This seems unlikely since a positive group result means further followup testing of each patient in the group.
+- Maybe a decision was made to exclude some proactive PCR tests from Test reports
+   - Since positive rate is reported in these reports and proactive testing results in a "false" positive rate than a more random walk-in approach perhaps the decision was made to exclude some test results?
 
-At the moment my conclusion is that most likely antibody tests were used for large amounts of the proactive testing in SS.
+At the moment my conclusion is that most likely antibody tests since there is some evidence this in Samut Sakhon but there is little evidence for or against any of these possibilities.
 
 This means a few things
 - if antibody tests were used this would be unusual to confirm a case without an additional PCR test
