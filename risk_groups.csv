@@ -1,34 +1,34 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,43060
-อยู่ระหว่างการสอบสวน,Investigating,18716
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,45473
+อยู่ระหว่างการสอบสวน,Investigating,19517
 Cluster สมุทรสาคร,Work,17900
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,11419
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,5803
-อื่นๆ,Unknown,4950
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,13409
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,6147
+อื่นๆ,Unknown,5201
 สถานบันเทิง,Entertainment,4748
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,1735
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1125
+State Quarantine,Imported,1826
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1131
 Cluster ผับ Thonglor,Entertainment,1093
-ระบุไม่ได้,Unknown,947
+ระบุไม่ได้,Unknown,1002
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,775
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,802
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 Cluster ตลาดพรพัฒน์,Community,559
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,500
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,538
 Cluster ระยอง,Entertainment,482
-ศูนย์กักกัน ผู้ต้องกัก,Prison,452
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,435
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,404
+ศูนย์กักกัน ผู้ต้องกัก,Prison,454
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,436
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,435
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,184
-ตรวจก่อนทำหัตถการ,Unknown,158
+ตรวจก่อนทำหัตถการ,Unknown,172
 Cluster สมุทรปราการ GRP Hightech,Work,130
 พิธีกรรมทางศาสนา,Community,107
+ปอดอักเสบ (Pneumonia),Pneumonia,103
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
-ปอดอักเสบ (Pneumonia),Pneumonia,94
 Cluster ตลาดนนทบุรี,Community,85
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,79
 Cluster จันทบุรี,Entertainment,75
@@ -38,7 +38,7 @@ Cluster บ่อนไก่อ่างทอง,Entertainment,69
 Cluster โรงงาน Big Star,Work,64
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
-สัมผัสผู้เดินทางจากต่างประเทศ,Contact,45
+สัมผัสผู้เดินทางจากต่างประเทศ,Contact,46
 สัมผัสผู้ป่วยยืนยัน,Contact,43
 Cluster เรือนจำพิเศษธนบุรี,Prison,41
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
