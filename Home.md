@@ -12,7 +12,7 @@ My conclusions are
 
 [[positivity_2.png]]
 
-## PUI Counts
+## "Total number of laboratory tests" in Situation reports is mislabelled
 
 I'd long suspected PUI counts is a good proxy for testing numbers. PUI stands for Person Under Investigation and represents someone MOPH has determined is a high risk of having Covid. There is a formal criteria which is available and is a mix of symptoms and who you have had contact with. 
 Then I started seeing Test numbers appear next to daily PUI numbers so I started by trying find an existing graph or data source for these daily reported numbers. MOPH apis don't report this. Just cases, deaths, hospitalisations and recoveries. Turns out that there is a daily situation report in PDF format with tables a cumulative PUI number among other data. There are Thai versions and English translations (delayed by a few days). I'm parsing both getting numbers back to April 2020. 
@@ -21,7 +21,7 @@ Then I started seeing Test numbers appear next to daily PUI numbers so I started
 
 It turns out the "Tests" number in the situation reports is unlikely to mean "Tests Performed" but rather a measure of the number people tested including those who did not meet PUI criteria. This number is not very useful as it seems to just be the daily PUI number with a couple of dumps additional numbers mid year (possibly everyone privately tested up to that point). 
 
-## OurWorldInData
+## Finding a source of actual PCR test data
 
 After this I discovered OurWorldInData was also graphing Thailand testing data. However at that time it was at least a month out of date.
 
@@ -35,7 +35,7 @@ Note they are using the XLSX data which is turns out is only the public testing 
 A few days later they let me know the XLSX data was available again and updated.
 
 
-## MOPH Testing data
+## MOPH PCR Test reports
 
 Next I parsed the XLSX with testing data from the MOPH shared folder. It contains a Pos number (presumably Positive test results) and a Total number (presumably total number of tests performed. In also also numbers for data that didn't have an assigned date up until the 3rd April. In the tests graph above I've included this data by distributing it relative to existing data before the 3rd of April.
 
@@ -63,7 +63,7 @@ From the situation reports you can also get a breakdown of cases that helps us u
 
 In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
 
-## February: Why more cases than positive results?
+## February and May: Why more cases than positive results?
 
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
@@ -74,9 +74,14 @@ From the test data by area we can see which areas have more cases than public po
 
 
 There are few possibilities
-- Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
+- Anitbody tests were used
+   - Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
    - The MOPH testing data seems to only be for PCR tests
-   - There is news reports where the governor of Samut Sakhon refers to using blood tests to save money.
+   - There is a news report where the governor of Samut Sakhon refers to [using blood tests to save money](https://www.bangkokpost.com/thailand/general/2041379/rapid-tests-for-samut-sakhon).
+       > Samut Sakhon governor Veerasak Vijitsaengsri said on Friday that he has ordered the testing method to be changed to ensure quick results and cover all at-risk groups of Thais and migrants in the province.
+
+       > The current method of inserting a swab into the nose to get a fluid sample will be replaced by taking blood samples from people, the governor said, adding that results from the new method come back in 30 minutes and costs are cheaper.
+
 - Antigen tests were used and these aren't included in the testing data
 - Pooled PCR tests with "group test" setup
    - for example https://www.smarterbetter.design/origamiassays
