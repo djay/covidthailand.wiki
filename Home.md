@@ -123,12 +123,82 @@ Since we aren't sure on the confirmed cases in April or the positive test data i
 - Positive rate doesn't tell the whole story. It assumes people are equally likely to be tested or that the most at risk are likely to be tested. Is testing equally spread out across the country? Migrant workers had perhaps had disincentives to not get tested (lack of insurance, illegal immigration status, not much money or time to go to the doctor, fear of losing income by being quarantined etc). There could be other groups who also have a disincentive. 
 
 
-Note OurWorldInData seems to be [using both the public and private testing date to determine their positive rate for thailand](https://ourworldindata.org/coronavirus/country/thailand?country=~THA#are-countries-testing-enough-to-monitor-their-outbreak) 
+Note OurWorldInData seems to be [using both the public and private testing data to determine their positive rate for thailand](https://ourworldindata.org/coronavirus/country/thailand?country=~THA#are-countries-testing-enough-to-monitor-their-outbreak) 
 
 [[ positivity_all.png ]]
 
+# Is it suspicious cases aren't going down/up?
 
-# Where is the testing happening?
+TLDR; No. This happens in many countries when the interventions are not enough to bring the cases down but are enough to stop increasing. 
+
+This results in an r0 of 1 and means on average 1 person will on average infect 1 other person. Of course this virus is very clustered so 1 person might give it to 20 and 19 more give it to no one and we would still see flat daily cases.
+
+Also, as of June 2021, Walk-ins are going down, Proactive testing is going up and overall cases are going up. Nothing is staying very flat. What can seem like the same numbers at the small scale can hide a large trend viewed over time.
+
+![Cases by where tested](https://github.com/djay/covidthailand/wiki/cases_types_2.png)
+
+# Is there a testing capacity problem?
+
+TLDR; Maybe but it's hard to tell
+
+If there was a testing capacity problem you would expect to see
+- Positive rate increase
+   - Assumes those more at risk are more likely to be prioritised
+   - it did increase but stayed below 4% which still seems a reasonable number
+- deaths not matching cases
+   - TODO
+- greater proportion of symptomatic cases than asympotamatic than other times
+   - TODO
+- There are 314 labs (and rising). 
+   - but we don't know estimated capacity
+
+# Are there a lot more infections than confirmed cases?
+
+TLDR; yes but maybe not as many as people think. 
+
+Every country with covid cases has infections greater than confirmed cases, but the amount varies and can only be estimated.
+
+A low positive rate is a good indication that infections is not that much greater than cases. It does assume that the way in which people gets tested random. ie two people with an equal chance of being sick will each have the same opportunity and inclination to get tested. If high risk people are skipped you can have undetected clusters.
+
+A very simple model can be used to get a lower estimate by taking global research on the viruses infection fatality rates for different ages and applying it to difference province demographics in thailand and then applying it to the known covid deaths shows estimated infections with a similar pattern to the confirmed cases.
+
+![Simple Infections estimate](https://github.com/djay/covidthailand/wiki/cases_infections_estimate_2.png)
+
+However the following would all push up the infections estimate
+- many untested covid deaths
+- the elderly in thailand being less exposed than the global average
+- lower prevalence of diseases that increase the risk of dying
+- better health care and quicker detection than global average
+- less deadly virus variants being dominant
+- Bangkok's real mean age being younger than the 2019 census data
+
+Other [more in depth models](https://ourworldindata.org/covid-models) estimate infections to be higher
+- [IHME Model](https://covid19.healthdata.org/thailand) estimates around 6x.
+  - uses estimated total deaths
+- [ICL Model](https://mrc-ide.github.io/global-lmic-reports/THA/) estimates around 4x.
+  - uses reported deaths
+It's unclear how much, if at all the specifics of the way thailand does its testing and reports its numbers is taken into account. It's not clear which extra factors result in the much higher estimates than the simpler IFR model above.
+
+[Testing wastewater is another way to estimate infections](https://pubmed.ncbi.nlm.nih.gov/33989774/). 
+
+# Why is the median age so low?
+
+Estimates of IFR applied to Thailands population result in a predicted median age of around 80. The median age during the 3rd wave seems to 65-70. Why?
+
+![Age of covid related deaths](https://github.com/djay/covidthailand/wiki/deaths_age_3.png)
+
+# Are covid deaths undercounted?
+
+TLDR; yes but maybe not by much
+
+- [Excess mortality is between -9% to + 11%](https://www.economist.com/graphic-detail/coronavirus-excess-deaths-tracker) but this is the result of many factors combined e.g. increase in suicides, decrease in road fatalities during lockdowns etc.
+- [One model estimates real covid deaths at only 1.25x recorded deaths](http://www.healthdata.org/special-analysis/estimation-excess-mortality-due-covid-19-and-scalars-reported-covid-19-deaths)  
+
+# Is there a reluctance to get tested?
+
+TODO
+
+# Is testing concentrated only in some areas?
 
 During the second wave there was a worry from some that testing was only happening in SS and known clusters. I discovered a source for that data so I've aggregated this over time.
 
@@ -138,15 +208,15 @@ For the labelling of the [Thailand health districts](https://en.wikipedia.org/wi
 
 [[ tests_area_daily_all.png ]]
 
-# Where are the cases/positive results
+## Where are the cases/positive results
 
-I don't yet have a source for confirmed cases by area over time. This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place. It's possible some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
+This graph comes from the public MOPH testing data. It's not clear if this is where the people who tested positive live or just where the labs where the testing took place. It's possible some tests were sent to labs in different areas to be processed. The high number of positives in Bangkok during jan/feb suggest that some tests might have related to cases in other provinces?
 
 [[ pos_area_daily_all.png ]]
 
 As previously noted this seems to be missing positive results and tests from Feb due to the not included antibody data so this time period is inaccurate.
 
-# Is enough testing being done in each part of thailand?
+## Is enough testing being done in each part of thailand?
 
 Positive rate is calculated as pos/tests for each area and then scaled according to the total positive rate for that time period.
 
