@@ -141,16 +141,23 @@ Also, as of June 2021, Walk-ins are going down, Proactive testing is going up an
 
 TLDR; Maybe but it's hard to tell
 
-If there was a testing capacity problem you would expect to see
+If there was a testing capacity problem you might expect to see
 - Positive rate increase
    - Assumes those more at risk are more likely to be prioritised
    - it did increase but stayed below 4% which still seems a reasonable number
+- Different positive rate between private and public hospitals
+   - Assumes private hospitals will test lower risk people so private positive rate would be lower
+   - Positive rate between private and public labs is almost the same in the 3rd wave. However it's unclear if public hospitals can use private labs
 - deaths not matching cases
    - TODO
-- greater proportion of symptomatic cases than asympotamatic than other times
+- greater proportion of symptomatic cases than asymptomatic than other times
    - TODO
 - There are 314 labs (and rising). 
    - but we don't know estimated capacity
+
+Private hospitals do put limits on free tests e.g. [BangkokHospital limits free tests to 50/day](https://www.bangkokhospital.com/en/package/covid-19-testing-package) and by appointment only which implies it's based on first in first served, not based on risk.
+
+- TODO: plot testing rates of top public hospitals to see if they reach a limit taken up by others.
 
 # Are there a lot more infections than confirmed cases?
 
