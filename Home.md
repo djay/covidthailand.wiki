@@ -131,7 +131,7 @@ Note OurWorldInData seems to be [using both the public and private testing data 
 
 TLDR; No. This happens in many countries when the interventions are not enough to bring the cases down but are enough to stop increasing. 
 
-This results in an r0 of 1 and means on average 1 person will on average infect 1 other person. Of course this virus is very clustered so 1 person might give it to 20 and 19 more give it to no one and we would still see flat daily cases.
+r0 is many much each person spreads the virus too if no one changes their behaviour. Interventions reduce that so the r-number becomes r(eff) r effective. That can be 1 or (close to it) and means on average 1 person will on average infect 1 other person leading to stable case numbers. Of course this virus is very clustered so 1 person might give it to 20 and 19 more give it to no one and we would still see flat daily cases when averaged out.
 
 Also, as of June 2021, Walk-ins are going down, Proactive testing is going up and overall cases are going up. Nothing is staying very flat. What can seem like the same numbers at the small scale can hide a large trend viewed over time.
 
@@ -166,7 +166,7 @@ A very simple model can be used to get a lower estimate by taking global researc
 
 However the following would all push up the infections estimate
 - many untested covid deaths
-- the elderly in thailand being less exposed than the global average
+- the elderly in thailand being less exposed than the global average.
 - lower prevalence of diseases that increase the risk of dying
 - better health care and quicker detection than global average
 - less deadly virus variants being dominant
@@ -181,11 +181,21 @@ It's unclear how much, if at all the specifics of the way thailand does its test
 
 [Testing wastewater is another way to estimate infections](https://pubmed.ncbi.nlm.nih.gov/33989774/). 
 
+- TODO: use case ages to refine model (assumes case ages more closely represents infected ages than population). 
+- TODO: use extrapolated IFR model rather than steps. so far this [almost doubles the IFR](https://colab.research.google.com/drive/1PKiMzdEff1ZQUMqJzfo1vwBOs2i7oUEO#scrollTo=wfUYK3muOlCj) but not sure its correct yet. Depends a lot on how much the rate increases over 85. Some estimates its doubling every 8 years.
+
 # Why is the median age so low?
 
 Estimates of IFR applied to Thailands population result in a predicted median age of around 80. The median age during the 3rd wave seems to 65-70. Why?
 
 ![Age of covid related deaths](https://github.com/djay/covidthailand/wiki/deaths_age_3.png)
+
+Not really sure why this is yet. 
+
+- TODO: Use the age IFR to estimate deaths from cases and compare to actual deaths. Should be able to see how factory and prison clusters might reduce the deaths. Would also result in a different estimate of median age as it will be based on cases ages, not the population.
+
+There is some interesting info in situation-no515-010664.pdf showing CFR for different ages groups across different periods. The ratio for elderly was lower in wave 2 than wave 1 or 3 which perhaps reflects the worker related cases found. The time to treatment was also shorter. Given the small sample sizes and potential issues with testing it probably just shows that the latest wave as more useful data.
+
 
 # Are covid deaths undercounted?
 
