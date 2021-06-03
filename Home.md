@@ -182,7 +182,7 @@ It's unclear how much, if at all the specifics of the way thailand does its test
 [Testing wastewater is another way to estimate infections](https://pubmed.ncbi.nlm.nih.gov/33989774/). 
 
 - TODO: use case ages to refine model (assumes case ages more closely represents infected ages than population). 
-- TODO: use extrapolated IFR model rather than steps. so far this [almost doubles the IFR](https://colab.research.google.com/drive/1PKiMzdEff1ZQUMqJzfo1vwBOs2i7oUEO#scrollTo=wfUYK3muOlCj) but not sure its correct yet. Depends a lot on how much the rate increases over 85. Some estimates its doubling every 8 years.
+- TODO: use extrapolated IFR model rather than steps. so far this [almost doubles the IFR 0.9-1.1%](https://colab.research.google.com/drive/1PKiMzdEff1ZQUMqJzfo1vwBOs2i7oUEO#scrollTo=wfUYK3muOlCj) but not sure its correct yet. Depends a lot on how much the rate increases over 85. Some estimates its doubling every 8 years. This would bring the estimated infections close to confirmed cases (but with a higher median age).
 
 # Why is the median age so low?
 
