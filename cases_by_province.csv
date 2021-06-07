@@ -2973,7 +2973,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-02-26,Uttaradit,0.0,,,,2
 2021-02-27,Amnat Charoen,0.0,,,,10
 2021-02-27,Ang Thong,0.0,,,,4
-2021-02-27,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-02-27,Bangkok,5.0,,5.0,,13
 2021-02-27,Buriram,0.0,,,,9
 2021-02-27,Chachoengsao,0.0,,,,6
@@ -3163,7 +3162,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-01,Uttaradit,0.0,,,,2
 2021-03-02,Amnat Charoen,0.0,,,,10
 2021-03-02,Ang Thong,0.0,,,,4
-2021-03-02,Bangkok,1.0,1.0,,,13
+2021-03-02,Bangkok,1.0,,,,13
 2021-03-02,Buriram,0.0,,,,9
 2021-03-02,Chachoengsao,0.0,,,,6
 2021-03-02,Chai Nat,0.0,,,,3
@@ -3192,7 +3191,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-02,Nong Bua Lamphu,0.0,,,,8
 2021-03-02,Nong Khai,0.0,,,,8
 2021-03-02,Nonthaburi,1.0,,1.0,,4
-2021-03-02,Pathum Thani,8.0,3.0,5.0,,4
+2021-03-02,Pathum Thani,8.0,,5.0,,4
 2021-03-02,Phatthalung,0.0,,,,12
 2021-03-02,Phetchabun,0.0,,,,2
 2021-03-02,Phetchaburi,0.0,,,,5
@@ -3226,7 +3225,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-02,Uttaradit,0.0,,,,2
 2021-03-03,Amnat Charoen,0.0,,,,10
 2021-03-03,Ang Thong,0.0,,,,4
-2021-03-03,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-03-03,Bangkok,3.0,,3.0,,13
 2021-03-03,Buriram,0.0,,,,9
 2021-03-03,Chachoengsao,0.0,,,,6
@@ -3476,7 +3474,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-06,Uttaradit,0.0,,,,2
 2021-03-07,Amnat Charoen,0.0,,,,10
 2021-03-07,Ang Thong,0.0,,,,4
-2021-03-07,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-03-07,Bangkok,2.0,,2.0,,13
 2021-03-07,Buriram,0.0,,,,9
 2021-03-07,Chachoengsao,0.0,,,,6
@@ -3666,7 +3663,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-09,Uttaradit,0.0,,,,2
 2021-03-10,Amnat Charoen,0.0,,,,10
 2021-03-10,Ang Thong,1.0,,1.0,,4
-2021-03-10,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-03-10,Bangkok,1.0,,1.0,,13
 2021-03-10,Buriram,0.0,,,,9
 2021-03-10,Chachoengsao,0.0,,,,6
@@ -4040,7 +4036,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-15,Songkhla,0.0,,,,12
 2021-03-15,Sukhothai,0.0,,,,2
 2021-03-15,Suphan Buri,1.0,,1.0,,5
-2021-03-15,Suphan Buri,,,1.0,,5
 2021-03-15,Surat Thani,0.0,,,,11
 2021-03-15,Surin,0.0,,,,9
 2021-03-15,Tak,9.0,,9.0,,2
@@ -4172,7 +4167,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-17,Songkhla,1.0,,2.0,,12
 2021-03-17,Sukhothai,0.0,,,,2
 2021-03-17,Suphan Buri,3.0,,3.0,,5
-2021-03-17,Suphan Buri,,,3.0,,5
 2021-03-17,Surat Thani,0.0,,,,11
 2021-03-17,Surin,0.0,,,,9
 2021-03-17,Tak,9.0,,9.0,,2
@@ -4184,7 +4178,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-17,Yasothon,0.0,,,,10
 2021-03-18,Amnat Charoen,0.0,,,,10
 2021-03-18,Ang Thong,0.0,,,,4
-2021-03-18,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-03-18,Bangkok,21.0,1.0,20.0,,13
 2021-03-18,Buriram,0.0,,,,9
 2021-03-18,Chachoengsao,0.0,,,,6
@@ -4215,7 +4208,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-18,Nong Bua Lamphu,0.0,,,,8
 2021-03-18,Nong Khai,0.0,,,,8
 2021-03-18,Nonthaburi,1.0,,1.0,,4
-2021-03-18,Pathum Thani,,,1.0,,4
 2021-03-18,Pathum Thani,2.0,1.0,1.0,,4
 2021-03-18,Phatthalung,0.0,,,,12
 2021-03-18,Phetchabun,0.0,,,,2
@@ -4241,7 +4233,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-18,Songkhla,0.0,,,,12
 2021-03-18,Sukhothai,0.0,,,,2
 2021-03-18,Suphan Buri,2.0,,2.0,,5
-2021-03-18,Suphan Buri,,,2.0,,5
 2021-03-18,Surat Thani,0.0,,,,11
 2021-03-18,Surin,0.0,,,,9
 2021-03-18,Tak,0.0,,,,2
@@ -4253,7 +4244,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-18,Yasothon,0.0,,,,10
 2021-03-19,Amnat Charoen,0.0,,,,10
 2021-03-19,Ang Thong,0.0,,,,4
-2021-03-19,Phra Nakhon Si Ayutthaya,,2.0,,,4
 2021-03-19,Bangkok,22.0,14.0,8.0,,13
 2021-03-19,Buriram,0.0,,,,9
 2021-03-19,Chachoengsao,0.0,,,,6
@@ -4309,7 +4299,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-19,Songkhla,0.0,,,,12
 2021-03-19,Sukhothai,0.0,,,,2
 2021-03-19,Suphan Buri,1.0,,1.0,,5
-2021-03-19,Suphan Buri,,,1.0,,5
 2021-03-19,Surat Thani,0.0,,,,11
 2021-03-19,Surin,0.0,,,,9
 2021-03-19,Tak,0.0,,,,2
@@ -4321,7 +4310,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-19,Yasothon,0.0,,,,10
 2021-03-20,Amnat Charoen,0.0,,,,10
 2021-03-20,Ang Thong,0.0,,,,4
-2021-03-20,Phra Nakhon Si Ayutthaya,,,3.0,,4
 2021-03-20,Bangkok,38.0,19.0,19.0,,13
 2021-03-20,Buriram,0.0,,,,9
 2021-03-20,Chachoengsao,0.0,,,,6
@@ -4377,7 +4365,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-20,Songkhla,0.0,,,,12
 2021-03-20,Sukhothai,0.0,,,,2
 2021-03-20,Suphan Buri,1.0,1.0,,,5
-2021-03-20,Suphan Buri,,1.0,,,5
 2021-03-20,Surat Thani,0.0,,,,11
 2021-03-20,Surin,0.0,,,,9
 2021-03-20,Tak,2.0,,2.0,,2
@@ -4709,7 +4696,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-03-25,Songkhla,0.0,,,,12
 2021-03-25,Sukhothai,0.0,,,,2
 2021-03-25,Suphan Buri,1.0,,1.0,,5
-2021-03-25,Suphan Buri,,,1.0,,5
 2021-03-25,Surat Thani,0.0,,,,11
 2021-03-25,Surin,0.0,,,,9
 2021-03-25,Tak,0.0,,,,2
@@ -5316,7 +5302,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-03,Songkhla,0.0,,,,12
 2021-04-03,Sukhothai,0.0,,,,2
 2021-04-03,Suphan Buri,9.0,,9.0,,5
-2021-04-03,Suphan Buri,,,9.0,,5
 2021-04-03,Surat Thani,0.0,,,,11
 2021-04-03,Surin,0.0,,,,9
 2021-04-03,Tak,1.0,,1.0,,2
@@ -5328,7 +5313,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-03,Yasothon,0.0,,,,10
 2021-04-04,Amnat Charoen,0.0,,,,10
 2021-04-04,Ang Thong,0.0,,,,4
-2021-04-04,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-04-04,Bangkok,35.0,1.0,34.0,,13
 2021-04-04,Buriram,0.0,,,,9
 2021-04-04,Chachoengsao,0.0,,,,6
@@ -5386,7 +5370,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-04,Songkhla,0.0,,,,12
 2021-04-04,Sukhothai,0.0,,,,2
 2021-04-04,Suphan Buri,5.0,,5.0,,5
-2021-04-04,Suphan Buri,,,5.0,,5
 2021-04-04,Surat Thani,6.0,,6.0,,11
 2021-04-04,Surin,0.0,,,,9
 2021-04-04,Tak,0.0,,,,2
@@ -5431,7 +5414,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-05,Nong Khai,0.0,,,,8
 2021-04-05,Nonthaburi,4.0,,4.0,,4
 2021-04-05,Pathum Thani,2.0,1.0,1.0,,4
-2021-04-05,Pathum Thani,,,1.0,,4
 2021-04-05,Phatthalung,0.0,,,,12
 2021-04-05,Phetchabun,0.0,,,,2
 2021-04-05,Phetchaburi,0.0,,,,5
@@ -5456,7 +5438,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-05,Songkhla,0.0,,,,12
 2021-04-05,Sukhothai,0.0,,,,2
 2021-04-05,Suphan Buri,7.0,,7.0,,5
-2021-04-05,Suphan Buri,,,7.0,,5
 2021-04-05,Surat Thani,0.0,,,,11
 2021-04-05,Surin,0.0,,,,9
 2021-04-05,Tak,1.0,,1.0,,2
@@ -5468,7 +5449,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-05,Yasothon,0.0,,,,10
 2021-04-06,Amnat Charoen,0.0,,,,10
 2021-04-06,Ang Thong,0.0,,,,4
-2021-04-06,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-04-06,Bangkok,156.0,119.0,37.0,,13
 2021-04-06,Buriram,0.0,,,,9
 2021-04-06,Chachoengsao,0.0,,,,6
@@ -5541,7 +5521,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-06,Yasothon,0.0,,,,10
 2021-04-07,Amnat Charoen,0.0,,,,10
 2021-04-07,Ang Thong,0.0,,,,4
-2021-04-07,Phra Nakhon Si Ayutthaya,,,1.0,,4
 2021-04-07,Bangkok,216.0,133.0,83.0,,13
 2021-04-07,Bueng Kan,0.0,,,,8
 2021-04-07,Buriram,0.0,,,,9
@@ -5576,7 +5555,7 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-07,Nong Bua Lamphu,0.0,,,,8
 2021-04-07,Nong Khai,0.0,,,,8
 2021-04-07,Nonthaburi,8.0,,8.0,,4
-2021-04-07,Pathum Thani,3.0,5.0,3.0,,4
+2021-04-07,Pathum Thani,3.0,,3.0,,4
 2021-04-07,Phatthalung,0.0,,,,12
 2021-04-07,Phayao,0.0,,,,1
 2021-04-07,Phetchabun,0.0,,,,2
@@ -5604,7 +5583,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-07,Songkhla,1.0,,1.0,,12
 2021-04-07,Sukhothai,0.0,,,,2
 2021-04-07,Suphan Buri,8.0,,8.0,,5
-2021-04-07,Suphan Buri,,,8.0,,5
 2021-04-07,Surat Thani,0.0,,,,11
 2021-04-07,Surin,0.0,,,,9
 2021-04-07,Tak,0.0,,,,2
@@ -5617,7 +5595,6 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-07,Yasothon,0.0,,,,10
 2021-04-08,Amnat Charoen,0.0,,,,10
 2021-04-08,Ang Thong,0.0,,,,4
-2021-04-08,Phra Nakhon Si Ayutthaya,,,2.0,,4
 2021-04-08,Bangkok,95.0,47.0,48.0,,13
 2021-04-08,Bueng Kan,0.0,,,,8
 2021-04-08,Buriram,2.0,,2.0,,9
@@ -5682,14 +5659,12 @@ Date,Province,Cases,Cases Proactive,Cases Walkin,Deaths,Health District Number
 2021-04-08,Songkhla,2.0,,2.0,,12
 2021-04-08,Sukhothai,0.0,,,,2
 2021-04-08,Suphan Buri,2.0,,2.0,,5
-2021-04-08,Suphan Buri,,,2.0,,5
 2021-04-08,Surat Thani,0.0,,,,11
 2021-04-08,Surin,0.0,,,,9
 2021-04-08,Tak,0.0,,,,2
 2021-04-08,Trang,0.0,,,,12
 2021-04-08,Trat,0.0,,,,6
 2021-04-08,Ubon Ratchathani,0.0,,,,10
-2021-04-08,Udon Thani,,,7.0,,8
 2021-04-08,Udon Thani,7.0,,7.0,,8
 2021-04-08,Uthai Thani,0.0,,,,3
 2021-04-08,Uttaradit,0.0,,,,2

@@ -26767,15 +26767,6 @@
    },
    {
       "Date":"2021-02-27",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-02-27",
       "Province":"Bangkok",
       "Cases":5.0,
       "Cases Proactive":null,
@@ -28479,7 +28470,7 @@
       "Date":"2021-03-02",
       "Province":"Bangkok",
       "Cases":1.0,
-      "Cases Proactive":1.0,
+      "Cases Proactive":null,
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":"13"
@@ -28740,7 +28731,7 @@
       "Date":"2021-03-02",
       "Province":"Pathum Thani",
       "Cases":8.0,
-      "Cases Proactive":3.0,
+      "Cases Proactive":null,
       "Cases Walkin":5.0,
       "Deaths":null,
       "Health District Number":"4"
@@ -29039,15 +29030,6 @@
       "Cases":0.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-03",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
       "Deaths":null,
       "Health District Number":"4"
    },
@@ -31294,15 +31276,6 @@
    },
    {
       "Date":"2021-03-07",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-07",
       "Province":"Bangkok",
       "Cases":2.0,
       "Cases Proactive":null,
@@ -32997,15 +32970,6 @@
       "Date":"2021-03-10",
       "Province":"Ang Thong",
       "Cases":1.0,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-10",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
       "Cases Proactive":null,
       "Cases Walkin":1.0,
       "Deaths":null,
@@ -36370,15 +36334,6 @@
    },
    {
       "Date":"2021-03-15",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-03-15",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -37558,15 +37513,6 @@
    },
    {
       "Date":"2021-03-17",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":3.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-03-17",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -37661,15 +37607,6 @@
       "Cases":0.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-18",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
       "Deaths":null,
       "Health District Number":"4"
    },
@@ -37946,15 +37883,6 @@
    {
       "Date":"2021-03-18",
       "Province":"Pathum Thani",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-18",
-      "Province":"Pathum Thani",
       "Cases":2.0,
       "Cases Proactive":1.0,
       "Cases Walkin":1.0,
@@ -38179,15 +38107,6 @@
    },
    {
       "Date":"2021-03-18",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":2.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-03-18",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -38281,15 +38200,6 @@
       "Province":"Ang Thong",
       "Cases":0.0,
       "Cases Proactive":null,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-19",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":2.0,
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":"4"
@@ -38791,15 +38701,6 @@
    },
    {
       "Date":"2021-03-19",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-03-19",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -38894,15 +38795,6 @@
       "Cases":0.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-03-20",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":3.0,
       "Deaths":null,
       "Health District Number":"4"
    },
@@ -39396,15 +39288,6 @@
       "Date":"2021-03-20",
       "Province":"Suphan Buri",
       "Cases":1.0,
-      "Cases Proactive":1.0,
-      "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-03-20",
-      "Province":"Suphan Buri",
-      "Cases":null,
       "Cases Proactive":1.0,
       "Cases Walkin":null,
       "Deaths":null,
@@ -42384,15 +42267,6 @@
       "Date":"2021-03-25",
       "Province":"Suphan Buri",
       "Cases":1.0,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-03-25",
-      "Province":"Suphan Buri",
-      "Cases":null,
       "Cases Proactive":null,
       "Cases Walkin":1.0,
       "Deaths":null,
@@ -47854,15 +47728,6 @@
    },
    {
       "Date":"2021-04-03",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":9.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-04-03",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -47957,15 +47822,6 @@
       "Cases":0.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-04-04",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
       "Deaths":null,
       "Health District Number":"4"
    },
@@ -48484,15 +48340,6 @@
    },
    {
       "Date":"2021-04-04",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":5.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-04-04",
       "Province":"Surat Thani",
       "Cases":6.0,
       "Cases Proactive":null,
@@ -48889,15 +48736,6 @@
    },
    {
       "Date":"2021-04-05",
-      "Province":"Pathum Thani",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-04-05",
       "Province":"Phatthalung",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -49114,15 +48952,6 @@
    },
    {
       "Date":"2021-04-05",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":7.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-04-05",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -49217,15 +49046,6 @@
       "Cases":0.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-04-06",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
       "Deaths":null,
       "Health District Number":"4"
    },
@@ -49879,15 +49699,6 @@
    },
    {
       "Date":"2021-04-07",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":1.0,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-04-07",
       "Province":"Bangkok",
       "Cases":216.0,
       "Cases Proactive":133.0,
@@ -50196,7 +50007,7 @@
       "Date":"2021-04-07",
       "Province":"Pathum Thani",
       "Cases":3.0,
-      "Cases Proactive":5.0,
+      "Cases Proactive":null,
       "Cases Walkin":3.0,
       "Deaths":null,
       "Health District Number":"4"
@@ -50446,15 +50257,6 @@
    },
    {
       "Date":"2021-04-07",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":8.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-04-07",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -50558,15 +50360,6 @@
       "Cases":0.0,
       "Cases Proactive":null,
       "Cases Walkin":null,
-      "Deaths":null,
-      "Health District Number":"4"
-   },
-   {
-      "Date":"2021-04-08",
-      "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":2.0,
       "Deaths":null,
       "Health District Number":"4"
    },
@@ -51148,15 +50941,6 @@
    },
    {
       "Date":"2021-04-08",
-      "Province":"Suphan Buri",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":2.0,
-      "Deaths":null,
-      "Health District Number":"5"
-   },
-   {
-      "Date":"2021-04-08",
       "Province":"Surat Thani",
       "Cases":0.0,
       "Cases Proactive":null,
@@ -51208,15 +50992,6 @@
       "Cases Walkin":null,
       "Deaths":null,
       "Health District Number":"10"
-   },
-   {
-      "Date":"2021-04-08",
-      "Province":"Udon Thani",
-      "Cases":null,
-      "Cases Proactive":null,
-      "Cases Walkin":7.0,
-      "Deaths":null,
-      "Health District Number":"8"
    },
    {
       "Date":"2021-04-08",
