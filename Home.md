@@ -54,7 +54,14 @@ From the situation reports you can also get a breakdown of cases that helps us u
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
 
-In the 3rd wave a cases were again higher than positive tests but then in a later update more tests where added that seem to be 2 weeks delayed from the spike in cases, raising even more questions.
+In the 3rd wave a cases were again higher than positive tests but then in a later update more tests where added that seem to be 2 weeks delayed from the spike in cases, raising even more questions. If we look at cumulative figures since 1st April 2021 the positive tests is more than cases but only just. 
+
+[[ cases_tests_cum3_3.png ]]
+
+We can also try to smooth out the data by using a 21 day moving average.
+
+[[ cases_tests_3.png ]]
+
 
 From the test data by area we can see which areas have more cases than public positive test results. A positive value means more cases than tests. *NOTE* the district testing data averaged over a week so comparing it on a day basis like this might not be accurate. In addition prison cases are separated out of the province data but the test data just has health districts and if prisons are included its not clear where which health districts.
 
