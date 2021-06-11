@@ -22,49 +22,37 @@ I'm not sure why they use the wording "Total number of laboratory tests" but the
 # How much testing in thailand?
 
 
-## Finding a source of actual PCR test data
+## MOPH PCR Test reports
 
-After this I discovered OurWorldInData was also graphing Thailand testing data. However at that time it was at least a month out of date.
+
+Our World In Data (OWID) graphs Thailand testing data. In Jan it was a month out of date.
 
 [Our World in Data Testing Graphs](https://ourworldindata.org/grapher/daily-tests-per-thousand-people-smoothed-7-day?tab=chart&stackMode=absolute&time=earliest..latest&country=~THA&region=World)
 
+From OWID I found [DMSC: Thailand Laboratory testing data - weekly summary reports](https://djay.github.io/covidthailand/#dl-testing)
 
-After talking to OurWorldInData about if they could use the PUI numbers instead to get more up to date testing data they said that MOPH had made available an XLSX on their site previously that had actual testing data and this is what they preferred to use.
-
-Note they are using the XLSX data which is turns out is only the public testing data. Private tests would include quarantine hotels and anyone paying for a test for fit to fly or because they don't qualify as a PUI.
-
-A few days later they let me know the XLSX data was available again and updated.
-
-
-## MOPH PCR Test reports
-
-Next I parsed the XLSX with testing data from the MOPH shared folder. It contains a Pos number (presumably Positive test results) and a Total number (presumably total number of tests performed. In also also numbers for data that didn't have an assigned date up until the 3rd April. In the tests graph above I've included this data by distributing it relative to existing data before the 3rd of April.
+I parsed the XLSX with testing data from the MOPH shared folder. It contains a Pos number (presumably Positive test results) and a Total number (presumably total number of tests performed. In also also numbers for data that didn't have an assigned date up until the 3rd April. In the tests graph above I've included this data by distributing it relative to existing data before the 3rd of April.
 
 [[ tests_all.png ]]
 
-Next I discovered there was additional testing information is a series of powerpoints (in both PPTX and PDF formats). This broke the tests down by health area and by private vs public. It also includes information of which hospitals performed the tests (not yet parsed). Due to missing files I ended up having to parse all these different formats.
+I discovered there was additional testing information is a series of powerpoints (in both PPTX and PDF formats). This broke the tests down by health area and by private vs public. It also includes information of which hospitals performed the tests (not yet parsed). Due to missing files I ended up having to parse all these different formats.
 
-# Understanding the testing data.
+The PUI's follow the testing numbers reasonably well (except for April and Jan which we will discuss later), but there are a lot more tests performed than PUI. Even during the period between the waves, PUI's numbers dropped but tests remained at about 8000 a day. In the graph above I've included the total tests (public+private) and just the private for comparison.
 
-The PUI's follow the testing numbers reasonably well (except for April and Jan which we will discuss later), but there are a lot more tests performed than PUI. Even during the period between the waves, PUI's numbers dropped but tests remained at about 8000 a day. In the graph above I've included the total tests (public+private) and just the private for comparison. The situation report "tests" number (blue) is mostly hidden as its the same as the PUI each day except for a couple of "catch-up" periods?
-
-
-# How many confirmed cases and positive tests?
+# More cases than positive results?
 
 You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
-[[ cases_all.png ]] 
+[[ cases_1.png ]] 
+
+[[ cases_2.png ]] 
+
+[[ cases_3.png ]] 
 
 From the situation reports you can also get a breakdown of cases that helps us understand what is going on
 
 [[ cases_types_all.png ]] 
 
-
-## April: Why so many more positive results than confirmed cases?
-
-In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
-
-## More cases than positive results?
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
 
@@ -107,7 +95,20 @@ It's hard to draw a conclusion but it seems more probably that antibody tests we
 
 It does mean however that the actual number of tests is higher than this data shows.
 
+
+## 1st Wave: Why so many more positive results than confirmed cases?
+
+
+[[ cases_1.png ]] 
+
+
+In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
+
+
 # Is enough testing being done (Positive Rate)?
+
+[[ positivity_3.png ]]
+
 
 One way to work out if enough testing is being done is to measure positive rate, or the share of positive results of tests being performed. Since we also have an idea of the share of positive people compared to the people who were tested (at least for free/public) we can also compare this rate. This should answer the question "if we test more will we find more", because if we are currently testing and only finding 1 in 100 positive then testing more might not that much more.  
 
@@ -126,6 +127,12 @@ Note OurWorldInData seems to be [using both the public and private testing data 
 [[ positivity_all.png ]]
 
 # Is it suspicious cases aren't going down/up?
+
+In particular this questions gets asked a lot during later parts of 3rd wave.
+
+
+[[ cases_types_3.png ]] 
+
 
 TLDR; No. This happens in many countries when the interventions are not enough to bring the cases down but are enough to stop increasing. 
 
