@@ -43,8 +43,6 @@ The PUI's follow the testing numbers reasonably well (except for April and Jan w
 
 You'd think this number would be the easiest to get and understand but there seems to be some big differences between positive tests and confirmed cases. 
 
-[[ cases_1.png ]] 
-
 [[ cases_2.png ]] 
 
 [[ cases_3.png ]] 
