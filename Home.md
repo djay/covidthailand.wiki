@@ -1,25 +1,26 @@
 
-# Understanding Thailands Covid Positive Rate
-This is the rabbit hole I went down to answer the question, what is thailands positive rate and how much testing is actually happening. The end result is a [daily automated scrape of all the various sources of Covid data](https://github.com/djay/covidthailand) combined and downloadable for you convenience. 
+# Summary
+This is the rabbit hole I went down to answer the question, what is thailands positive rate and how much testing is actually happening. The end result is a [daily automated scrape of all the various sources of Covid data](https://github.com/djay/covidthailand) combined and downloadable for you convenience. This resulted in even more quesitons, which I've collected here.
 
-My conclusions are
-- ["Total number of laboratory tests" in Situation reports is mislabelled](#total-number-of-laboratory-tests-in-situation-reports-is-mislabelled)
-- [More confirmed cases than positive PCR tests](#more-cases-than-positive-results) is strange and unexplained. 
-- Only PCR testing data is available and cases have been confirmed in the past without PCR tests. It's unclear if this will continue to be the case. There is however an argument that proactive testing shouldn't be included in a positive rate as its not random.
-- Positive rate should tell you if enough testing is happening but if the sick aren't equally likely to get tested then it becomes less of a useful measure.
-- Thailand 2nd wave occurred in part because of groups that were less likely to get tested (Migrant workers)
-- Not all provinces have the same positive rate, esp over time.
+# "Total number of laboratory tests" in Situation reports is mislabelled
 
-[[positivity_2.png]]
+The first data I found (and others) is the [Daily Situation Reports](https://djay.github.io/covidthailand/#daily-situation-reports-), especially as they are translated into english. Parsing these you can get data going back to April 2020.
 
-## "Total number of laboratory tests" in Situation reports is mislabelled
+"Total number of laboratory tests" stands out as an interesting number however once you plot this its clear that this number is now just incremented by the same amount as the PUI number each day. PUI stands for Person Under Investigation and represents someone MOPH has determined is a high risk of having Covid. There is a formal criteria which is available and is a mix of symptoms and who you have had contact with. I think only walk-in cases can be PUI. 
+It also becomes clear that most of the other numbers like proactive tests are no longer updated so also meaningless. The only numbers that are useful are 
+  - Tested PUI: People Classified as Person Under Investigation.
+  - Tested PUI Walkin Public: "Sought medical services on their own at hospitals"/Public
+  - Tested PUI Walkin Private: "Sought medical services on their own at hospitals"/Private
 
-I'd long suspected PUI counts is a good proxy for testing numbers. PUI stands for Person Under Investigation and represents someone MOPH has determined is a high risk of having Covid. There is a formal criteria which is available and is a mix of symptoms and who you have had contact with. 
-Then I started seeing Test numbers appear next to daily PUI numbers so I started by trying find an existing graph or data source for these daily reported numbers. MOPH apis don't report this. Just cases, deaths, hospitalisations and recoveries. Turns out that there is a daily situation report in PDF format with tables a cumulative PUI number among other data. There are Thai versions and English translations (delayed by a few days). I'm parsing both getting numbers back to April 2020. 
 
 [[tested_pui_all.png]]
 
-It turns out the "Tests" number in the situation reports is unlikely to mean "Tests Performed" but rather a measure of the number people tested including those who did not meet PUI criteria. This number is not very useful as it seems to just be the daily PUI number with a couple of dumps additional numbers mid year (possibly everyone privately tested up to that point). 
+I'm not sure why they use the wording "Total number of laboratory tests" but the number doesn't match actual testing data found elsewhere and wouldn't match total number of people tested either. I suspect they intended for it to be for people tested but couldn't update all the numbers so the calculation is done on a sum of numbers that aren't accurate.
+
+
+
+# How much testing in thailand?
+
 
 ## Finding a source of actual PCR test data
 
@@ -65,13 +66,15 @@ In the first wave (April) there seemed to be a lot more positive test results th
 
 ## More cases than positive results?
 
-
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
 
-From the test data by area we can see which areas have more cases than public positive test results. A positive value means more cases than tests. *NOTE* the district testing data averaged over a week so comparing it on a day basis like this might not be accurate.
+In the 3rd wave a cases were again higher than positive tests but then in a later update more tests where added that seem to be 2 weeks delayed from the spike in cases, raising even more questions.
+
+From the test data by area we can see which areas have more cases than public positive test results. A positive value means more cases than tests. *NOTE* the district testing data averaged over a week so comparing it on a day basis like this might not be accurate. In addition prison cases are separated out of the province data but the test data just has health districts and if prisons are included its not clear where which health districts.
 
 [[ cases_from_positives_area_2.png ]] 
 
+### Possible reasons why
 
 There are few possibilities
 - Maybe some Anit-body tests were used without PCR test confirmation afterwards
@@ -85,6 +88,11 @@ There are few possibilities
    - [WHO report on 31 Jan 2020](https://reliefweb.int/report/thailand/coronavirus-disease-2019-covid-19-who-thailand-situation-report-31-january-2021-enth) seems to indicate antibody tests were used to confirm cases in migrant workers
      > The high daily case count of around 700 new cases per day for the last 6 days reflects the surveillance strategy of targeted active surveillance amongst the workers in the 4,000 plus factories located in Samut Sakhon. These large counts reflect the testing methods (see Sitrep 123 for an explanation) and represent both current and historical infections, and therefore the large daily case counts are not necessarily all new infections.
 
+- Maybe some proactive tests are excluded from Test reports deliberately
+   - Since positive rate is reported in these reports and proactive testing results in a misleading higher positive rate than a more random walk-in approach perhaps the decision was made to exclude some test results? OWID for example try to exclude proactive testing from positive rate calculation.
+      > OWID: "we don't think it is necessary to include tests or cases from proactive test finding in our calculation of the Positive Rate. This is because we use the Positive Rate as an estimator for testing capacity within a country, not the fraction of the population that is infected. Including tests from proactive case finding breaks the condition of random sampling, as they would obviously have a much higher probability of being positive, and so would lead to a biased estimator."
+   - Both tests and positives don't seem to rise during times of proactive testing.
+
 - Maybe Antigen tests were used without PCR test confirmation
    - No evidence rapid tests were used to confirm cases other than they are available and used by provinces for allowing travel in some circumstances.
 - Maybe [Combinational Group Testing](https://en.wikipedia.org/wiki/Group_testing#Combinatorial_group_testing) was sometimes used
@@ -94,20 +102,10 @@ There are few possibilities
    - Thailand doesn't appear on the list of [List of countries implementing pool testing strategy against COVID-19](https://en.wikipedia.org/wiki/List_of_countries_implementing_pool_testing_strategy_against_COVID-19)
 - Maybe Simple [Group Testing](https://en.wikipedia.org/wiki/Group_testing) was used
    - This seems unlikely since a positive group result means further followup testing of each patient in the group.
-- Maybe Proactive PCR tests are excluded from Test reports completely
-   - Since positive rate is reported in these reports and proactive testing results in a "false" positive rate than a more random walk-in approach perhaps the decision was made to exclude some test results? OWID for example try to exclude proactive testing from positive rate calculation.
-      > "we don't think it is necessary to include tests or cases from proactive test finding in our calculation of the Positive Rate. This is because we use the Positive Rate as an estimator for testing capacity within a country, not the fraction of the population that is infected. Including tests from proactive case finding breaks the condition of random sampling, as they would obviously have a much higher probability of being positive, and so would lead to a biased estimator."
-   - Both tests and positives don't seem to rise during times of proactive testing.
    
+It's hard to draw a conclusion but it seems more probably that antibody tests were used in Samut Sakhon proactive tests or there was a deliberate decision to exclude some proactive data. Any of the other reasons could also turn out to be true however.
 
-At the moment my conclusion is that most likely antibody tests since there is some evidence this in Samut Sakhon but there is little evidence for or against any of these possibilities.
-
-This means a few things
-- if antibody tests were used this would be unusual to confirm a case without an additional PCR test
-- if antibody tests were used the confirmed cases are not correct. Historical cases could have occurred months earlier
-- if antigen tests were used and not verified using PCR then this could have been done to save money. The positive rate is still inaccurate.
-- There is an argument that proactive testing should be excluded from a positive rate for example, as a positive rate is meant to represent a random sampling to show what the likelihood of finding more if you tested more. Proactive testing isn't random. It's generally done when you know there is a cluster and are expecting to find lots of cases in a specific location. 
-- Our world in data exclude proactive testing for this reason
+It does mean however that the actual number of tests is higher than this data shows.
 
 # Is enough testing being done (Positive Rate)?
 
