@@ -100,7 +100,7 @@ It does mean however that the actual number of tests is higher than this data sh
 [[ cases_1.png ]] 
 
 
-In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 8 times higher (if including public and private results).
+In the first wave (April) there seemed to be a lot more positive test results than confirmed cases. Even the number of private positive results was greater than confirmed cases. A single case could be tested multiple times so you would expect positive results to be larger than confirmed cases, however in April it was up 5 times higher which you wouldn't expect. There are few possible reasons for this.
 
 
 # Is enough testing being done (Positive Rate)?
