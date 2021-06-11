@@ -196,13 +196,14 @@ However the following would all push up the infections estimate
 - Bangkok's real mean age being younger than the 2019 census data
 
 Other [more in depth models](https://ourworldindata.org/covid-models) estimate infections to be higher
-- [IHME Model](https://covid19.healthdata.org/thailand) estimates around 6x.
+- [IHME Model](https://covid19.healthdata.org/thailand).
   - uses estimated total deaths
-- [ICL Model](https://mrc-ide.github.io/global-lmic-reports/THA/) estimates around 4x.
+- [ICL Model](https://mrc-ide.github.io/global-lmic-reports/THA/).
   - uses reported deaths
-It's unclear how much, if at all the specifics of the way thailand does its testing and reports its numbers is taken into account. It's not clear which extra factors result in the much higher estimates than the simpler IFR model above.
+- Both models tend to fluctuate a lot in their infection predictions for thailand between 4x-6x the confirmed cases.
+- It's unclear how much, if at all the specifics of the way thailand does its testing and reports its numbers is taken into account. For example Prisons infections are not a good measure of wide spread community spread. It's not clear which extra factors result in the much higher estimates than the simpler IFR model above.
 
-[Testing wastewater is another way to estimate infections](https://pubmed.ncbi.nlm.nih.gov/33989774/). 
+[Testing wastewater is another way to estimate infections](https://pubmed.ncbi.nlm.nih.gov/33989774/) and showed that infections were present in and around Bangkok from Oct 2020 before cases were discovered in Dec 2020.
 
 - TODO: use case ages to refine model (assumes case ages more closely represents infected ages than population). 
 - TODO: use extrapolated IFR model rather than steps. so far this [almost doubles the IFR 0.9-1.1%](https://colab.research.google.com/drive/1PKiMzdEff1ZQUMqJzfo1vwBOs2i7oUEO#scrollTo=wfUYK3muOlCj) but not sure its correct yet. Depends a lot on how much the rate increases over 85. Some estimates its doubling every 8 years. This would bring the estimated infections close to confirmed cases (but with a higher median age).
