@@ -197,7 +197,7 @@ However the following would all push up the infections estimate
 
 Other [more in depth models](https://ourworldindata.org/covid-models) estimate infections to be higher
 - [IHME Model](https://covid19.healthdata.org/thailand).
-  - uses estimated total deaths
+  - estimates deaths including untested to be around 1-1.2x reported covid deaths
 - [ICL Model](https://mrc-ide.github.io/global-lmic-reports/THA/).
   - uses reported deaths
 - Both models tend to fluctuate a lot in their infection predictions for thailand between 4x-6x the confirmed cases.
