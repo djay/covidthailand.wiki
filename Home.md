@@ -129,7 +129,7 @@ Note OurWorldInData seems to be [using both the public and private testing data 
 In particular this questions gets asked a lot during later parts of 3rd wave.
 
 
-[[ cases_types_3.png ]] 
+[[ cases_types_2.png ]] 
 
 
 TLDR; No. This happens in many countries when the interventions are not enough to bring the cases down but are enough to stop increasing. 
@@ -138,11 +138,14 @@ r0 is many much each person spreads the virus too if no one changes their behavi
 
 Also, as of June 2021, Walk-ins are going down, Proactive testing is going up and overall cases are going up. Nothing is staying very flat. What can seem like the same numbers at the small scale can hide a large trend viewed over time.
 
-![Cases by where tested](https://github.com/djay/covidthailand/wiki/cases_types_2.png)
 
 # Is there a testing capacity problem?
 
-TLDR; Maybe but it's hard to tell
+TLDR; Maybe but it's hard to tell. 3rd Wave tests do seem to max out at 75k/day but that could also be due to demand. We also know some proactive tests seem to be missing from these numbers.
+
+[[tests_2.png]]
+
+Together with hospital/proactive testing logistics and lab throughput there are multiple places there could be a bottleneck. Budget put towards free tests could be another constraint. MOPH gives a list of labs used for PCR covid tests but not the capacity of each. 
 
 If there was a testing capacity problem you might expect to see
 - Positive rate increase
@@ -151,10 +154,13 @@ If there was a testing capacity problem you might expect to see
 - Different positive rate between private and public hospitals
    - Assumes private hospitals will test lower risk people so private positive rate would be lower
    - Positive rate between private and public labs is almost the same in the 3rd wave. However it's unclear if public hospitals can use private labs
-- deaths not matching cases
-   - TODO
-- greater proportion of symptomatic cases than asymptomatic than other times
-   - TODO
+- death trends to not match case trends
+   - [[ cases_infections_estimate_2.png ]]
+   - This infections estimate is almost the same curve as the deaths. This curve matches the cases reasonably well (though obviously higher). 
+   - This does assume there is not a lot of deaths that go untested and that an critical patients aren't more likely to get tested.
+- change in ratio of symptomatic/asymptomatic cases
+   - If testing is prioritised based on symptoms (either deliberately or because symptomatic people are more motivated to get tested) then you'd expect to see the proportion of asymtamic cases to go up.
+   - Unfortunately this data is no longer available in reports I've found so far.
 - There are 314 labs (and rising). 
    - but we don't know estimated capacity
 
