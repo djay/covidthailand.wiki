@@ -54,7 +54,7 @@ From the situation reports you can also get a breakdown of cases that helps us u
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
 
-In the 3rd wave a cases were again higher than positive tests but then in a later update more tests where added that seem to be 2 weeks delayed from the spike in cases, raising even more questions. If we look at cumulative figures since 1st April 2021 the positive tests is more than cases but only just. 
+In the 3rd wave cases were again higher than positive tests. It appeared proactive and prison testing might not have been included. The initial large announcement of prison cases was on the 17th May. Curiously the 27th May was a large spike in positive test results, about ~7k greater than average for this time. There wasn't a spike in tests at the same time. If we look at cumulative figures since 1st April 2021 the positive tests is more than cases but only just. 
 
 [[ cases_tests_cum3_3.png ]]
 
