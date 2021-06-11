@@ -49,7 +49,7 @@ You'd think this number would be the easiest to get and understand but there see
 
 From the situation reports you can also get a breakdown of cases that helps us understand what is going on
 
-[[ cases_types_all.png ]] 
+[[ cases_types_2.png ]] 
 
 
 During the second wave positive results and cases were closer up until early February. At this time there was a government initiative to do large amounts of proactive testing in factories with migrant workers. This resulted in a big jump in confirmed cases however it didn't seem to result in a similar jump in positive test results. For some reason these tests seem to be excluded from the testing data. At the same time there isn't a large jump in numbers of tests either. 
