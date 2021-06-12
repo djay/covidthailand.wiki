@@ -78,7 +78,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-17",
@@ -159,7 +159,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-22",
@@ -240,7 +240,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-24",
@@ -321,7 +321,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-25",
@@ -402,7 +402,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-26",
@@ -483,7 +483,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-28",
@@ -564,7 +564,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-01-31",
@@ -645,7 +645,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-04",
@@ -726,7 +726,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-08",
@@ -807,7 +807,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-11",
@@ -888,7 +888,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-15",
@@ -969,7 +969,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-17",
@@ -1050,7 +1050,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-25",
@@ -1131,7 +1131,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-26",
@@ -1212,7 +1212,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-28",
@@ -1293,7 +1293,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-02-29",
@@ -1374,7 +1374,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-02",
@@ -1455,7 +1455,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-05",
@@ -1536,7 +1536,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-06",
@@ -1617,7 +1617,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-07",
@@ -1698,7 +1698,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-10",
@@ -1779,7 +1779,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-11",
@@ -1860,7 +1860,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-12",
@@ -1941,7 +1941,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-13",
@@ -2022,7 +2022,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-14",
@@ -2103,7 +2103,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-15",
@@ -2184,7 +2184,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-16",
@@ -2265,7 +2265,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-17",
@@ -2346,7 +2346,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-18",
@@ -2427,7 +2427,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-19",
@@ -2508,7 +2508,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-20",
@@ -2589,7 +2589,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-21",
@@ -2670,7 +2670,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-22",
@@ -2751,7 +2751,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-23",
@@ -2832,7 +2832,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-24",
@@ -2913,7 +2913,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-25",
@@ -2994,7 +2994,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-26",
@@ -3075,7 +3075,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-27",
@@ -3156,7 +3156,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-28",
@@ -3237,7 +3237,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-29",
@@ -3318,7 +3318,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-30",
@@ -3399,7 +3399,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-03-31",
@@ -3480,7 +3480,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-01",
@@ -3561,7 +3561,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-02",
@@ -3642,7 +3642,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-03",
@@ -3723,7 +3723,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-04",
@@ -3804,7 +3804,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-05",
@@ -3885,7 +3885,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-06",
@@ -3966,7 +3966,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-07",
@@ -4047,7 +4047,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-08",
@@ -4128,7 +4128,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-09",
@@ -4209,7 +4209,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-10",
@@ -4290,7 +4290,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-11",
@@ -4371,7 +4371,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-12",
@@ -4452,7 +4452,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-13",
@@ -4533,7 +4533,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-14",
@@ -4614,7 +4614,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-15",
@@ -4695,7 +4695,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-16",
@@ -4776,7 +4776,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-17",
@@ -4857,7 +4857,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-18",
@@ -4938,7 +4938,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-19",
@@ -5019,7 +5019,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-20",
@@ -5100,7 +5100,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-21",
@@ -5181,7 +5181,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-22",
@@ -5262,7 +5262,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-23",
@@ -5343,7 +5343,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-24",
@@ -5424,7 +5424,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-25",
@@ -5505,7 +5505,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-26",
@@ -5586,7 +5586,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-27",
@@ -5667,7 +5667,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-28",
@@ -5748,7 +5748,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-29",
@@ -5829,7 +5829,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-04-30",
@@ -5910,7 +5910,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-01",
@@ -5991,7 +5991,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-02",
@@ -6072,7 +6072,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-03",
@@ -6153,7 +6153,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-04",
@@ -6234,7 +6234,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-05",
@@ -6315,7 +6315,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-06",
@@ -6396,7 +6396,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-07",
@@ -6477,7 +6477,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-08",
@@ -6558,7 +6558,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-09",
@@ -6639,7 +6639,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-10",
@@ -6720,7 +6720,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-11",
@@ -6801,7 +6801,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-12",
@@ -6882,7 +6882,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-14",
@@ -6963,7 +6963,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-15",
@@ -7044,7 +7044,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-17",
@@ -7125,7 +7125,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-18",
@@ -7206,7 +7206,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-19",
@@ -7287,7 +7287,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-20",
@@ -7368,7 +7368,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-21",
@@ -7449,7 +7449,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-23",
@@ -7530,7 +7530,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-25",
@@ -7611,7 +7611,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-26",
@@ -7692,7 +7692,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-27",
@@ -7773,7 +7773,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-28",
@@ -7854,7 +7854,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-29",
@@ -7935,7 +7935,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-30",
@@ -8016,7 +8016,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-05-31",
@@ -8097,7 +8097,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-01",
@@ -8178,7 +8178,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-02",
@@ -8259,7 +8259,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-03",
@@ -8340,7 +8340,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-04",
@@ -8421,7 +8421,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-05",
@@ -8502,7 +8502,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-06",
@@ -8583,7 +8583,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-07",
@@ -8664,7 +8664,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-08",
@@ -8745,7 +8745,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-09",
@@ -8826,7 +8826,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-10",
@@ -8907,7 +8907,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-12",
@@ -8988,7 +8988,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-13",
@@ -9069,7 +9069,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-14",
@@ -9150,7 +9150,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-18",
@@ -9231,7 +9231,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-19",
@@ -9312,7 +9312,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-20",
@@ -9393,7 +9393,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-21",
@@ -9474,7 +9474,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-22",
@@ -9555,7 +9555,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-23",
@@ -9636,7 +9636,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-24",
@@ -9717,7 +9717,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-26",
@@ -9798,7 +9798,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-29",
@@ -9879,7 +9879,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-06-30",
@@ -9960,7 +9960,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-02",
@@ -10041,7 +10041,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-03",
@@ -10122,7 +10122,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-04",
@@ -10203,7 +10203,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-05",
@@ -10284,7 +10284,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-06",
@@ -10365,7 +10365,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-08",
@@ -10446,7 +10446,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-09",
@@ -10527,7 +10527,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-11",
@@ -10608,7 +10608,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-12",
@@ -10689,7 +10689,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-13",
@@ -10770,7 +10770,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-14",
@@ -10851,7 +10851,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-15",
@@ -10932,7 +10932,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-16",
@@ -11013,7 +11013,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-17",
@@ -11094,7 +11094,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-18",
@@ -11175,7 +11175,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-19",
@@ -11256,7 +11256,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-20",
@@ -11337,7 +11337,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-21",
@@ -11418,7 +11418,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-22",
@@ -11499,7 +11499,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-23",
@@ -11580,7 +11580,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-24",
@@ -11661,7 +11661,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-25",
@@ -11742,7 +11742,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-26",
@@ -11823,7 +11823,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-27",
@@ -11904,7 +11904,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-28",
@@ -11985,7 +11985,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-29",
@@ -12066,7 +12066,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-30",
@@ -12147,7 +12147,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-07-31",
@@ -12228,7 +12228,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-01",
@@ -12309,7 +12309,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-02",
@@ -12390,7 +12390,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-03",
@@ -12471,7 +12471,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-04",
@@ -12552,7 +12552,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-05",
@@ -12633,7 +12633,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-06",
@@ -12714,7 +12714,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-07",
@@ -12795,7 +12795,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-08",
@@ -12876,7 +12876,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-09",
@@ -12957,7 +12957,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-12",
@@ -13038,7 +13038,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-13",
@@ -13119,7 +13119,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-14",
@@ -13200,7 +13200,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-16",
@@ -13281,7 +13281,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-17",
@@ -13362,7 +13362,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-18",
@@ -13443,7 +13443,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-19",
@@ -13524,7 +13524,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-20",
@@ -13605,7 +13605,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-21",
@@ -13686,7 +13686,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-23",
@@ -13767,7 +13767,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-24",
@@ -13848,7 +13848,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-25",
@@ -13929,7 +13929,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-26",
@@ -14010,7 +14010,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-27",
@@ -14091,7 +14091,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-28",
@@ -14172,7 +14172,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-29",
@@ -14253,7 +14253,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-08-31",
@@ -14334,7 +14334,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-01",
@@ -14415,7 +14415,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-02",
@@ -14496,7 +14496,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-03",
@@ -14577,7 +14577,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-04",
@@ -14658,7 +14658,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-05",
@@ -14739,7 +14739,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-06",
@@ -14820,7 +14820,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-07",
@@ -14901,7 +14901,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-08",
@@ -14982,7 +14982,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-09",
@@ -15063,7 +15063,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-10",
@@ -15144,7 +15144,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-11",
@@ -15225,7 +15225,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-12",
@@ -15306,7 +15306,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-13",
@@ -15387,7 +15387,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-14",
@@ -15468,7 +15468,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-15",
@@ -15549,7 +15549,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-16",
@@ -15630,7 +15630,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-18",
@@ -15711,7 +15711,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-19",
@@ -15792,7 +15792,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-20",
@@ -15873,7 +15873,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-22",
@@ -15954,7 +15954,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-23",
@@ -16035,7 +16035,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-24",
@@ -16116,7 +16116,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-25",
@@ -16197,7 +16197,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-26",
@@ -16278,7 +16278,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-27",
@@ -16359,7 +16359,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-28",
@@ -16440,7 +16440,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-29",
@@ -16521,7 +16521,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-09-30",
@@ -16602,7 +16602,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-01",
@@ -16683,7 +16683,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-02",
@@ -16764,7 +16764,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-03",
@@ -16845,7 +16845,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-04",
@@ -16926,7 +16926,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-05",
@@ -17007,7 +17007,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-06",
@@ -17088,7 +17088,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-07",
@@ -17169,7 +17169,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-08",
@@ -17250,7 +17250,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-09",
@@ -17331,7 +17331,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-10",
@@ -17412,7 +17412,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-11",
@@ -17493,7 +17493,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-12",
@@ -17574,7 +17574,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-13",
@@ -17655,7 +17655,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-14",
@@ -17736,7 +17736,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-15",
@@ -17817,7 +17817,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-16",
@@ -17898,7 +17898,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-17",
@@ -17979,7 +17979,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-18",
@@ -18060,7 +18060,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-19",
@@ -18141,7 +18141,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-20",
@@ -18222,7 +18222,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-21",
@@ -18303,7 +18303,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-22",
@@ -18384,7 +18384,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-23",
@@ -18465,7 +18465,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-24",
@@ -18546,7 +18546,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-25",
@@ -18627,7 +18627,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-26",
@@ -18708,7 +18708,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-27",
@@ -18789,7 +18789,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-28",
@@ -18870,7 +18870,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-29",
@@ -18951,7 +18951,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-30",
@@ -19032,7 +19032,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-10-31",
@@ -19113,7 +19113,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-01",
@@ -19194,7 +19194,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-02",
@@ -19275,7 +19275,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-03",
@@ -19356,7 +19356,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-04",
@@ -19437,7 +19437,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-05",
@@ -19518,7 +19518,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-06",
@@ -19599,7 +19599,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-07",
@@ -19680,7 +19680,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-08",
@@ -19761,7 +19761,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-09",
@@ -19842,7 +19842,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-10",
@@ -19923,7 +19923,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-11",
@@ -20004,7 +20004,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-12",
@@ -20085,7 +20085,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-13",
@@ -20166,7 +20166,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-14",
@@ -20247,7 +20247,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-15",
@@ -20328,7 +20328,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-16",
@@ -20409,7 +20409,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-17",
@@ -20490,7 +20490,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-18",
@@ -20571,7 +20571,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-19",
@@ -20652,7 +20652,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-20",
@@ -20733,7 +20733,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-21",
@@ -20814,7 +20814,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-22",
@@ -20895,7 +20895,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-23",
@@ -20976,7 +20976,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-24",
@@ -21057,7 +21057,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-25",
@@ -21138,7 +21138,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-26",
@@ -21219,7 +21219,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-27",
@@ -21300,7 +21300,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-28",
@@ -21381,7 +21381,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-29",
@@ -21462,7 +21462,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-11-30",
@@ -21543,7 +21543,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-01",
@@ -21624,7 +21624,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-02",
@@ -21705,7 +21705,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-03",
@@ -21786,7 +21786,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-04",
@@ -21867,7 +21867,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-05",
@@ -21948,7 +21948,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-06",
@@ -22029,7 +22029,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-07",
@@ -22110,7 +22110,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-08",
@@ -22191,7 +22191,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-09",
@@ -22272,7 +22272,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-10",
@@ -22353,7 +22353,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-11",
@@ -22434,7 +22434,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-12",
@@ -22515,7 +22515,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-13",
@@ -22596,7 +22596,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-14",
@@ -22677,7 +22677,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-15",
@@ -22758,7 +22758,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-16",
@@ -22839,7 +22839,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-17",
@@ -22920,7 +22920,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-18",
@@ -23001,7 +23001,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-19",
@@ -23082,7 +23082,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-20",
@@ -23163,7 +23163,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-21",
@@ -23244,7 +23244,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-22",
@@ -23325,7 +23325,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-23",
@@ -23406,7 +23406,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-24",
@@ -23487,7 +23487,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-25",
@@ -23568,7 +23568,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":1
+      "Unknown":1.0
    },
    {
       "Date":"2020-12-26",
@@ -23649,7 +23649,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-27",
@@ -23730,7 +23730,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-28",
@@ -23811,7 +23811,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-29",
@@ -23892,7 +23892,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-30",
@@ -23973,7 +23973,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2020-12-31",
@@ -24054,7 +24054,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-01",
@@ -24135,7 +24135,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-02",
@@ -24216,7 +24216,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-03",
@@ -24297,7 +24297,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-04",
@@ -24378,7 +24378,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-05",
@@ -24459,7 +24459,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-06",
@@ -24540,7 +24540,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-07",
@@ -24621,7 +24621,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-08",
@@ -24702,7 +24702,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-09",
@@ -24783,7 +24783,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-10",
@@ -24864,7 +24864,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-11",
@@ -24945,7 +24945,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-12",
@@ -25026,7 +25026,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-13",
@@ -25107,7 +25107,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-14",
@@ -25188,7 +25188,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-15",
@@ -25269,7 +25269,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-16",
@@ -25350,7 +25350,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-17",
@@ -25431,7 +25431,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-18",
@@ -25512,7 +25512,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-19",
@@ -25593,7 +25593,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-20",
@@ -25674,7 +25674,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-21",
@@ -25755,7 +25755,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-22",
@@ -25836,7 +25836,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-23",
@@ -25917,7 +25917,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-24",
@@ -25998,7 +25998,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-25",
@@ -26079,7 +26079,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-26",
@@ -26160,7 +26160,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-27",
@@ -26241,7 +26241,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-28",
@@ -26322,7 +26322,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-29",
@@ -26403,7 +26403,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-30",
@@ -26484,7 +26484,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-01-31",
@@ -26565,7 +26565,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-01",
@@ -26646,7 +26646,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-02",
@@ -26727,7 +26727,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-03",
@@ -26808,7 +26808,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-04",
@@ -26889,7 +26889,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-05",
@@ -26970,7 +26970,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":533.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-06",
@@ -27051,7 +27051,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":943.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-07",
@@ -27132,7 +27132,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":668.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-08",
@@ -27213,7 +27213,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":468.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-09",
@@ -27294,7 +27294,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":956.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-10",
@@ -27375,7 +27375,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":548.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-11",
@@ -27456,7 +27456,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":885.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-12",
@@ -27537,7 +27537,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":411.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-13",
@@ -27618,7 +27618,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":970.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-14",
@@ -27699,7 +27699,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":931.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-15",
@@ -27780,7 +27780,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":772.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-16",
@@ -27861,7 +27861,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":680.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-17",
@@ -27942,7 +27942,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":134.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-18",
@@ -28023,7 +28023,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":249.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-19",
@@ -28104,7 +28104,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":124.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-20",
@@ -28185,7 +28185,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":59.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-21",
@@ -28266,7 +28266,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":156.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-22",
@@ -28347,7 +28347,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":76.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-23",
@@ -28428,7 +28428,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":85.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-24",
@@ -28509,7 +28509,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":null,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-25",
@@ -28590,7 +28590,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":192.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-26",
@@ -28671,7 +28671,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":218.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-27",
@@ -28752,7 +28752,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":70.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-02-28",
@@ -28833,7 +28833,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":106.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-01",
@@ -28914,7 +28914,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":196.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-02",
@@ -28995,7 +28995,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":96.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-03",
@@ -29076,7 +29076,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":63.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-04",
@@ -29157,7 +29157,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":79.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-05",
@@ -29238,7 +29238,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":79.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-06",
@@ -29319,7 +29319,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":45.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-07",
@@ -29400,7 +29400,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":58.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-08",
@@ -29481,7 +29481,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":33.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-09",
@@ -29562,7 +29562,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":74.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-10",
@@ -29643,7 +29643,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":95.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-11",
@@ -29724,7 +29724,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":54.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-12",
@@ -29805,7 +29805,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":56.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-13",
@@ -29886,7 +29886,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":30.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-14",
@@ -29967,7 +29967,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":68.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-15",
@@ -30048,7 +30048,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":80.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-16",
@@ -30129,7 +30129,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":65.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-17",
@@ -30210,7 +30210,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":40.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-18",
@@ -30291,7 +30291,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":38.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-19",
@@ -30372,7 +30372,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":73.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-20",
@@ -30453,7 +30453,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":62.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-21",
@@ -30534,7 +30534,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":86.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-22",
@@ -30615,7 +30615,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":65.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-23",
@@ -30696,7 +30696,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":103.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-24",
@@ -30777,7 +30777,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":107.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-25",
@@ -30858,7 +30858,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":73.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-26",
@@ -30939,7 +30939,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":86.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-27",
@@ -31020,7 +31020,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":104.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-28",
@@ -31101,7 +31101,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":103.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-29",
@@ -31182,7 +31182,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":74.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-30",
@@ -31263,7 +31263,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":66.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-03-31",
@@ -31344,7 +31344,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":47.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-01",
@@ -31425,7 +31425,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":122.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-02",
@@ -31506,7 +31506,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":58.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-03",
@@ -31587,7 +31587,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":62.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-04",
@@ -31668,7 +31668,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":106.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-05",
@@ -31749,7 +31749,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":66.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-06",
@@ -31830,7 +31830,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":108.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-07",
@@ -31911,7 +31911,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":121.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-08",
@@ -31992,7 +31992,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":32.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-09",
@@ -32073,7 +32073,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":27.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-10",
@@ -32154,7 +32154,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":33.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-11",
@@ -32235,7 +32235,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":53.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-12",
@@ -32316,7 +32316,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":34.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-13",
@@ -32397,7 +32397,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":40.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-14",
@@ -32478,7 +32478,7 @@
       "Hospitalized Respirator":9.0,
       "Hospitalized Severe":36.0,
       "Recovered":34.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-15",
@@ -32559,7 +32559,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":61.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-16",
@@ -32640,7 +32640,7 @@
       "Hospitalized Respirator":16.0,
       "Hospitalized Severe":67.0,
       "Recovered":97.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-17",
@@ -32721,7 +32721,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":90.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-18",
@@ -32802,7 +32802,7 @@
       "Hospitalized Respirator":28.0,
       "Hospitalized Severe":128.0,
       "Recovered":113.0,
-      "Unknown":1
+      "Unknown":1.0
    },
    {
       "Date":"2021-04-19",
@@ -32883,7 +32883,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":104.0,
-      "Unknown":2
+      "Unknown":2.0
    },
    {
       "Date":"2021-04-20",
@@ -32964,7 +32964,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":171.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-21",
@@ -33045,7 +33045,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":413.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-22",
@@ -33126,7 +33126,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":477.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-23",
@@ -33207,7 +33207,7 @@
       "Hospitalized Respirator":null,
       "Hospitalized Severe":null,
       "Recovered":341.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-24",
@@ -33288,7 +33288,7 @@
       "Hospitalized Respirator":113.0,
       "Hospitalized Severe":418.0,
       "Recovered":377.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-25",
@@ -33369,7 +33369,7 @@
       "Hospitalized Respirator":142.0,
       "Hospitalized Severe":510.0,
       "Recovered":547.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-26",
@@ -33450,7 +33450,7 @@
       "Hospitalized Respirator":150.0,
       "Hospitalized Severe":563.0,
       "Recovered":480.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-27",
@@ -33531,7 +33531,7 @@
       "Hospitalized Respirator":169.0,
       "Hospitalized Severe":628.0,
       "Recovered":1958.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-28",
@@ -33612,7 +33612,7 @@
       "Hospitalized Respirator":199.0,
       "Hospitalized Severe":695.0,
       "Recovered":851.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-29",
@@ -33693,7 +33693,7 @@
       "Hospitalized Respirator":230.0,
       "Hospitalized Severe":786.0,
       "Recovered":992.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-04-30",
@@ -33774,7 +33774,7 @@
       "Hospitalized Respirator":250.0,
       "Hospitalized Severe":871.0,
       "Recovered":860.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-01",
@@ -33855,7 +33855,7 @@
       "Hospitalized Respirator":270.0,
       "Hospitalized Severe":829.0,
       "Recovered":1821.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-02",
@@ -33936,7 +33936,7 @@
       "Hospitalized Respirator":270.0,
       "Hospitalized Severe":954.0,
       "Recovered":1183.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-03",
@@ -34017,7 +34017,7 @@
       "Hospitalized Respirator":278.0,
       "Hospitalized Severe":981.0,
       "Recovered":1726.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-04",
@@ -34098,7 +34098,7 @@
       "Hospitalized Respirator":311.0,
       "Hospitalized Severe":1009.0,
       "Recovered":1490.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-05",
@@ -34179,7 +34179,7 @@
       "Hospitalized Respirator":343.0,
       "Hospitalized Severe":1042.0,
       "Recovered":1886.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-06",
@@ -34260,7 +34260,7 @@
       "Hospitalized Respirator":356.0,
       "Hospitalized Severe":1073.0,
       "Recovered":2435.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-07",
@@ -34341,7 +34341,7 @@
       "Hospitalized Respirator":367.0,
       "Hospitalized Severe":1170.0,
       "Recovered":2377.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-08",
@@ -34422,7 +34422,7 @@
       "Hospitalized Respirator":380.0,
       "Hospitalized Severe":1138.0,
       "Recovered":2247.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-09",
@@ -34503,7 +34503,7 @@
       "Hospitalized Respirator":394.0,
       "Hospitalized Severe":1442.0,
       "Recovered":2186.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-10",
@@ -34584,7 +34584,7 @@
       "Hospitalized Respirator":389.0,
       "Hospitalized Severe":1151.0,
       "Recovered":1603.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-11",
@@ -34665,7 +34665,7 @@
       "Hospitalized Respirator":390.0,
       "Hospitalized Severe":1207.0,
       "Recovered":1829.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-12",
@@ -34746,7 +34746,7 @@
       "Hospitalized Respirator":401.0,
       "Hospitalized Severe":1226.0,
       "Recovered":2006.0,
-      "Unknown":2
+      "Unknown":2.0
    },
    {
       "Date":"2021-05-13",
@@ -34827,7 +34827,7 @@
       "Hospitalized Respirator":406.0,
       "Hospitalized Severe":1209.0,
       "Recovered":1572.0,
-      "Unknown":2
+      "Unknown":2.0
    },
    {
       "Date":"2021-05-14",
@@ -34908,7 +34908,7 @@
       "Hospitalized Respirator":408.0,
       "Hospitalized Severe":1203.0,
       "Recovered":1701.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-15",
@@ -34989,7 +34989,7 @@
       "Hospitalized Respirator":415.0,
       "Hospitalized Severe":1234.0,
       "Recovered":1351.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-16",
@@ -35070,7 +35070,7 @@
       "Hospitalized Respirator":408.0,
       "Hospitalized Severe":1228.0,
       "Recovered":2136.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-17",
@@ -35151,7 +35151,7 @@
       "Hospitalized Respirator":400.0,
       "Hospitalized Severe":1226.0,
       "Recovered":1397.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-18",
@@ -35232,7 +35232,7 @@
       "Hospitalized Respirator":384.0,
       "Hospitalized Severe":1150.0,
       "Recovered":2718.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-19",
@@ -35313,7 +35313,7 @@
       "Hospitalized Respirator":402.0,
       "Hospitalized Severe":1210.0,
       "Recovered":4450.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-20",
@@ -35394,7 +35394,7 @@
       "Hospitalized Respirator":405.0,
       "Hospitalized Severe":1213.0,
       "Recovered":2268.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-21",
@@ -35475,7 +35475,7 @@
       "Hospitalized Respirator":408.0,
       "Hospitalized Severe":1248.0,
       "Recovered":2868.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-22",
@@ -35556,7 +35556,7 @@
       "Hospitalized Respirator":409.0,
       "Hospitalized Severe":1216.0,
       "Recovered":2900.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-23",
@@ -35637,7 +35637,7 @@
       "Hospitalized Respirator":412.0,
       "Hospitalized Severe":1210.0,
       "Recovered":2131.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-24",
@@ -35718,7 +35718,7 @@
       "Hospitalized Respirator":406.0,
       "Hospitalized Severe":1169.0,
       "Recovered":1565.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-25",
@@ -35799,7 +35799,7 @@
       "Hospitalized Respirator":399.0,
       "Hospitalized Severe":1187.0,
       "Recovered":3094.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-26",
@@ -35880,7 +35880,7 @@
       "Hospitalized Respirator":402.0,
       "Hospitalized Severe":1210.0,
       "Recovered":2571.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-27",
@@ -35961,7 +35961,7 @@
       "Hospitalized Respirator":399.0,
       "Hospitalized Severe":1201.0,
       "Recovered":2063.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-28",
@@ -36042,7 +36042,7 @@
       "Hospitalized Respirator":405.0,
       "Hospitalized Severe":1226.0,
       "Recovered":4044.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-29",
@@ -36123,7 +36123,7 @@
       "Hospitalized Respirator":406.0,
       "Hospitalized Severe":1221.0,
       "Recovered":4439.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-30",
@@ -36204,7 +36204,7 @@
       "Hospitalized Respirator":389.0,
       "Hospitalized Severe":1209.0,
       "Recovered":2933.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-05-31",
@@ -36285,7 +36285,7 @@
       "Hospitalized Respirator":390.0,
       "Hospitalized Severe":1233.0,
       "Recovered":3101.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-01",
@@ -36366,7 +36366,7 @@
       "Hospitalized Respirator":378.0,
       "Hospitalized Severe":1236.0,
       "Recovered":3390.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-02",
@@ -36447,7 +36447,7 @@
       "Hospitalized Respirator":381.0,
       "Hospitalized Severe":1247.0,
       "Recovered":2843.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-03",
@@ -36528,7 +36528,7 @@
       "Hospitalized Respirator":373.0,
       "Hospitalized Severe":1208.0,
       "Recovered":3626.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-04",
@@ -36609,7 +36609,7 @@
       "Hospitalized Respirator":376.0,
       "Hospitalized Severe":1182.0,
       "Recovered":2493.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-05",
@@ -36690,7 +36690,7 @@
       "Hospitalized Respirator":361.0,
       "Hospitalized Severe":1195.0,
       "Recovered":3396.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-06",
@@ -36771,7 +36771,7 @@
       "Hospitalized Respirator":361.0,
       "Hospitalized Severe":1209.0,
       "Recovered":2242.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-07",
@@ -36852,7 +36852,7 @@
       "Hospitalized Respirator":355.0,
       "Hospitalized Severe":1233.0,
       "Recovered":2999.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-08",
@@ -36933,7 +36933,7 @@
       "Hospitalized Respirator":359.0,
       "Hospitalized Severe":1281.0,
       "Recovered":2483.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-09",
@@ -37014,7 +37014,7 @@
       "Hospitalized Respirator":355.0,
       "Hospitalized Severe":1286.0,
       "Recovered":4253.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-10",
@@ -37095,7 +37095,7 @@
       "Hospitalized Respirator":359.0,
       "Hospitalized Severe":1295.0,
       "Recovered":3035.0,
-      "Unknown":0
+      "Unknown":0.0
    },
    {
       "Date":"2021-06-11",
@@ -37176,6 +37176,87 @@
       "Hospitalized Respirator":352.0,
       "Hospitalized Severe":1287.0,
       "Recovered":5711.0,
-      "Unknown":0
+      "Unknown":0.0
+   },
+   {
+      "Date":"2021-06-12",
+      "Cases":3277.0,
+      "Cases Area 1":null,
+      "Cases Area 10":null,
+      "Cases Area 11":null,
+      "Cases Area 12":null,
+      "Cases Area 13":null,
+      "Cases Area 2":null,
+      "Cases Area 3":null,
+      "Cases Area 4":null,
+      "Cases Area 5":null,
+      "Cases Area 6":null,
+      "Cases Area 7":null,
+      "Cases Area 8":null,
+      "Cases Area 9":null,
+      "Cases Area Prison":892.0,
+      "Cases Asymptomatic":null,
+      "Cases Imported":null,
+      "Cases Local Transmission":null,
+      "Cases Proactive":null,
+      "Cases Proactive Area 1":null,
+      "Cases Proactive Area 10":null,
+      "Cases Proactive Area 11":null,
+      "Cases Proactive Area 12":null,
+      "Cases Proactive Area 13":null,
+      "Cases Proactive Area 2":null,
+      "Cases Proactive Area 3":null,
+      "Cases Proactive Area 4":null,
+      "Cases Proactive Area 5":null,
+      "Cases Proactive Area 6":null,
+      "Cases Proactive Area 7":null,
+      "Cases Proactive Area 8":null,
+      "Cases Proactive Area 9":null,
+      "Cases Proactive Area Prison":null,
+      "Cases Symptomatic":null,
+      "Cases Walkin":null,
+      "Cases Walkin Area 1":null,
+      "Cases Walkin Area 10":null,
+      "Cases Walkin Area 11":null,
+      "Cases Walkin Area 12":null,
+      "Cases Walkin Area 13":null,
+      "Cases Walkin Area 2":null,
+      "Cases Walkin Area 3":null,
+      "Cases Walkin Area 4":null,
+      "Cases Walkin Area 5":null,
+      "Cases Walkin Area 6":null,
+      "Cases Walkin Area 7":null,
+      "Cases Walkin Area 8":null,
+      "Cases Walkin Area 9":null,
+      "Cases Walkin Area Prison":null,
+      "Deaths":29.0,
+      "Deaths Age Max":null,
+      "Deaths Age Median":null,
+      "Deaths Age Min":null,
+      "Deaths Area 1":null,
+      "Deaths Area 10":null,
+      "Deaths Area 11":null,
+      "Deaths Area 12":null,
+      "Deaths Area 13":null,
+      "Deaths Area 2":null,
+      "Deaths Area 3":null,
+      "Deaths Area 4":null,
+      "Deaths Area 5":null,
+      "Deaths Area 6":null,
+      "Deaths Area 7":null,
+      "Deaths Area 8":null,
+      "Deaths Area 9":null,
+      "Deaths Area Prison":null,
+      "Deaths Comorbidity None":null,
+      "Deaths Female":null,
+      "Deaths Male":null,
+      "Deaths Risk Family":null,
+      "Hospitalized":null,
+      "Hospitalized Field":null,
+      "Hospitalized Hospital":null,
+      "Hospitalized Respirator":null,
+      "Hospitalized Severe":null,
+      "Recovered":null,
+      "Unknown":null
    }
 ]
