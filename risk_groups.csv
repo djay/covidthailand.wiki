@@ -1,29 +1,29 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,56925
-อยู่ระหว่างการสอบสวน,Investigating,22289
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,18911
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,58039
+อยู่ระหว่างการสอบสวน,Investigating,22576
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,19382
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,7984
-อื่นๆ,Unknown,6084
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,8121
+อื่นๆ,Unknown,6274
 สถานบันเทิง,Entertainment,4751
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2164
-ระบุไม่ได้,Unknown,1243
+State Quarantine,Imported,2173
+ระบุไม่ได้,Unknown,1280
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1161
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,856
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,858
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,653
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,590
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,654
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,574
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Entertainment,482
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,468
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,476
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
-ตรวจก่อนทำหัตถการ,Unknown,242
+ตรวจก่อนทำหัตถการ,Unknown,268
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,191
 Cluster สมุทรปราการ GRP Hightech,Work,130
 ปอดอักเสบ (Pneumonia),Pneumonia,129
@@ -32,7 +32,6 @@ Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 Cluster ตลาดนนทบุรี,Community,85
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,79
 Cluster จันทบุรี,Entertainment,75
-อื่น ๆ,Unknown,75
 Cluster โรงงาน QPP ประจวบฯ,Work,69
 Cluster บ่อนไก่อ่างทอง,Entertainment,69
 Cluster โรงงาน Big Star,Work,64
@@ -53,7 +52,6 @@ Cluster สมุทรปราการ (โรงงาน บริษัท
 ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,17
 Cluster บริษัทศรีสวัสดิ์,Work,16
 Cluster ตลาดบางพลี,Work,15
-อื่น,Unknown,15
 Cluster จันทบุรี (ชาวกินี ),Entertainment,12
 Cluster บ่อนเทพารักษ์,Community,12
 Cluster Icon siam,Community,11
@@ -65,37 +63,37 @@ Cluster โรงงาน standard can,Work,7
 "อยู่ระหว่างการสอบสวน
 ",Investigating,7
 Cluster ตราด,Community,6
-Cluster เรือนจำพิเศษมีนบุรี,Prison,5
 สัมผัสผู้ติดเชื้อยืนยัน อยู่ระหว่างสอบสวน,Contact,5
-สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
+Cluster เรือนจำพิเศษมีนบุรี,Prison,5
 Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
+สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
+Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
 "สัมผัสผู้ป่วยยืนยัน 
  อยู่ระหว่างสอบสวน",Contact,3
-Cluster ตราด ,Community,3
-Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
-ไปยังพื้นที่ที่มีการระบาด,Community,3
 Cluster ชลบุรี บริษัทไดกิ้น,Work,3
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
-ร้านอาหาร,Entertainment,2
+ไปยังพื้นที่ที่มีการระบาด,Community,3
+Cluster ตราด ,Community,3
 ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
 Cluster ปากช่อง,Entertainment,2
-อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+ร้านอาหาร,Entertainment,2
 ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานครมหานคร,Community,1
+อาศัย/เดินทางไปในพื้นที่ที่มีการระบาด,Community,1
 เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
 Cluster กรุงเทพมหานคร. คลองเตย,Community,1
 คนไทยเดินทางมาจากต่างประเทศ,Imported,1
 อยุ่ระหว่างสอบสวน,Unknown,1
 Cluster ตลาดบางแค,Community,1
-Cluster ตลาดบางแค/คลองขวาง,Work,1
+สัมผัสผู้ป่วยยืนยัน อยุ๋ระหว่างสอบสวน,Contact,1
 คนไทยมาจากพื้นที่เสี่ยง,Community,1
 "สัมผัสผู้ติดเชื้อยืนยัน
 อยู่ระหว่างสอบสวน",Contact,1
-Cluster ระยอง วิริยะประกันภัย,Entertainment,1
 ระหว่างสอบสวน,Investigating,1
 ระหว่างการสอบสวนโรค,Investigating,1
+Cluster ระยอง วิริยะประกันภัย,Entertainment,1
 Cluster สมุทรปราการ ตลาดเคหะบางพลี,Work,1
 Cluster โรงงาน  Big Star,Work,1
 ปอดอักเสบ Pneumonia,Pneumonia,1
 "cluster ชลบุรี
 (อยู่ระหว่างการสอบสวน)",Investigating,1
-สัมผัสผู้ป่วยยืนยัน อยุ๋ระหว่างสอบสวน,Contact,1
+Cluster ตลาดบางแค/คลองขวาง,Work,1
