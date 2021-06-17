@@ -1,32 +1,32 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,59131
-อยู่ระหว่างการสอบสวน,Investigating,22900
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,19728
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,60311
+อยู่ระหว่างการสอบสวน,Investigating,23176
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,20076
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,8198
-อื่นๆ,Unknown,6370
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,8284
+อื่นๆ,Unknown,6406
 สถานบันเทิง,Entertainment,4751
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2175
-ระบุไม่ได้,Unknown,1290
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1164
+State Quarantine,Imported,2202
+ระบุไม่ได้,Unknown,1308
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1166
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,871
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,884
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,654
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,586
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,593
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Entertainment,482
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,477
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,482
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
 Cluster ตลาดสี่มุมเมือง,Community,344
+ตรวจก่อนทำหัตถการ,Unknown,279
 สนามมวย,Entertainment,277
-ตรวจก่อนทำหัตถการ,Unknown,274
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,191
+ปอดอักเสบ (Pneumonia),Pneumonia,131
 Cluster สมุทรปราการ GRP Hightech,Work,130
-ปอดอักเสบ (Pneumonia),Pneumonia,129
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 Cluster ตลาดนนทบุรี,Community,85
