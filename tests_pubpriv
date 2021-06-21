@@ -5817,5 +5817,82 @@
       "Tests Private":16836.0,
       "Pos Public":1583.0,
       "Tests Public":34153.0
+   },
+   {
+      "Date":"2021-06-13",
+      "% Detection":5.8793494705,
+      "% Detection Private":6.9422063499,
+      "Pos":3109.0,
+      "Pos Private":1594.0,
+      "Tests":52880.0,
+      "Tests Private":22961.0,
+      "Pos Public":1515.0,
+      "Tests Public":29919.0
+   },
+   {
+      "Date":"2021-06-14",
+      "% Detection":5.5347384856,
+      "% Detection Private":5.128852956,
+      "Pos":2836.0,
+      "Pos Private":1015.0,
+      "Tests":51240.0,
+      "Tests Private":19790.0,
+      "Pos Public":1821.0,
+      "Tests Public":31450.0
+   },
+   {
+      "Date":"2021-06-15",
+      "% Detection":5.4091539528,
+      "% Detection Private":8.1048560378,
+      "Pos":3588.0,
+      "Pos Private":1886.0,
+      "Tests":66332.0,
+      "Tests Private":23270.0,
+      "Pos Public":1702.0,
+      "Tests Public":43062.0
+   },
+   {
+      "Date":"2021-06-16",
+      "% Detection":5.5904581221,
+      "% Detection Private":7.5107125853,
+      "Pos":3595.0,
+      "Pos Private":1893.0,
+      "Tests":64306.0,
+      "Tests Private":25204.0,
+      "Pos Public":1702.0,
+      "Tests Public":39102.0
+   },
+   {
+      "Date":"2021-06-17",
+      "% Detection":5.9783562445,
+      "% Detection Private":7.1526876647,
+      "Pos":4088.0,
+      "Pos Private":1819.0,
+      "Tests":68380.0,
+      "Tests Private":25431.0,
+      "Pos Public":2269.0,
+      "Tests Public":42949.0
+   },
+   {
+      "Date":"2021-06-18",
+      "% Detection":6.1599469161,
+      "% Detection Private":7.1891753893,
+      "Pos":3899.0,
+      "Pos Private":1408.0,
+      "Tests":63296.0,
+      "Tests Private":19585.0,
+      "Pos Public":2491.0,
+      "Tests Public":43711.0
+   },
+   {
+      "Date":"2021-06-19",
+      "% Detection":6.3498012123,
+      "% Detection Private":7.4346306784,
+      "Pos":3897.0,
+      "Pos Private":1851.0,
+      "Tests":61372.0,
+      "Tests Private":24897.0,
+      "Pos Public":2046.0,
+      "Tests Public":36475.0
    }
 ]
