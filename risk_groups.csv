@@ -1,31 +1,31 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,62867
-อยู่ระหว่างการสอบสวน,Investigating,23689
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,20811
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,67802
+อยู่ระหว่างการสอบสวน,Investigating,25422
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,23313
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,8529
-อื่นๆ,Unknown,6648
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,9098
+อื่นๆ,Unknown,7201
 สถานบันเทิง,Entertainment,4751
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2232
-ระบุไม่ได้,Unknown,1330
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1170
+State Quarantine,Imported,2307
+ระบุไม่ได้,Unknown,1443
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1184
 Cluster ผับ Thonglor,Entertainment,1093
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,896
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,887
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,715
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,710
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,662
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,615
 Cluster ตลาดพรพัฒน์,Community,559
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,487
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,511
 Cluster ระยอง,Entertainment,482
-ศูนย์กักกัน ผู้ต้องกัก,Prison,454
+ศูนย์กักกัน ผู้ต้องกัก,Prison,455
 Cluster ตลาดสี่มุมเมือง,Community,344
-ตรวจก่อนทำหัตถการ,Unknown,298
+ตรวจก่อนทำหัตถการ,Unknown,311
 สนามมวย,Entertainment,277
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,191
-ปอดอักเสบ (Pneumonia),Pneumonia,152
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,192
+ปอดอักเสบ (Pneumonia),Pneumonia,175
 Cluster สมุทรปราการ GRP Hightech,Work,130
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
@@ -41,7 +41,7 @@ Cluster ชลบุรี,Entertainment,62
 สัมผัสผู้ป่วยยืนยัน,Contact,43
 Cluster เรือนจำพิเศษธนบุรี,Prison,41
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
-อยู่ระหว่างสอบสวน,Unknown,32
+อยู่ระหว่างสอบสวน,Unknown,33
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,24
 Cluster มหาสารคาม,Entertainment,23
