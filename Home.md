@@ -1,7 +1,7 @@
 
 # Summary
 This is the rabbit hole I went down to answer the question, what is thailands positive rate and how much testing is actually happening. The end result is a [daily automated scrape of all the various sources of Covid data](https://github.com/djay/covidthailand) combined and downloadable for you convenience. This resulted in even more quesitons, which I've collected here.
-
+m
 # "Total number of laboratory tests" in Situation reports is mislabelled
 
 The first data I found (and others) is the [Daily Situation Reports](https://djay.github.io/covidthailand/#daily-situation-reports-), especially as they are translated into english. Parsing these you can get data going back to April 2020.
@@ -197,13 +197,15 @@ However the following would all push up the infections estimate
 - less deadly virus variants being dominant
 - Bangkok's real mean age being younger than the 2019 census data
 
-Other [more in depth models](https://ourworldindata.org/covid-models) estimate infections to be higher
-- [IHME Model](https://covid19.healthdata.org/thailand).
-  - estimates deaths including untested to be around 1-1.2x reported covid deaths
-- [ICL Model](https://mrc-ide.github.io/global-lmic-reports/THA/).
-  - uses reported deaths
-- Both models tend to fluctuate a lot in their infection predictions for thailand between 4x-6x the confirmed cases.
-- It's unclear how much, if at all the specifics of the way thailand does its testing and reports its numbers is taken into account. For example Prisons infections are not a good measure of wide spread community spread. It's not clear which extra factors result in the much higher estimates than the simpler IFR model above.
+
+More detail models with predictions that take into account factors like [Goggle mobility data](https://ourworldindata.org/grapher/changes-visitors-covid?time=2021-04-01..latest&country=~THA) to predict infections based on adherence to social distancing measures.
+   - [ICL Covid Model Thailand](https://mrc-ide.github.io/global-lmic-reports/THA/) ([OWID ICL](https://ourworldindata.org/grapher/daily-new-estimated-covid-19-infections-icl-model?country=~THA)), 
+   - [IHME Covid Model: Thailand](https://covid19.healthdata.org/thailand) 
+([OWID IHME](https://ourworldindata.org/grapher/daily-new-estimated-covid-19-infections-ihme-model?country=~THA)) 
+   - [LSHTM Model: Thailand](https://epiforecasts.io/covid/posts/national/thailand/).
+   - [OWID Covid Models for Thailand](https://ourworldindata.org/grapher/daily-new-estimated-infections-of-covid-19?country=~THA) lets you compare these infection estimates.
+   - These models tend to fluctuate a lot in their infection estimates for thailand and have high upper and lower bounds (error) so it's not clear how seriously they should be taken.
+   - It's unclear how much, if at all the specifics of the way thailand does its testing and reports its numbers is taken into account. For example Prisons infections are not a good measure of wide spread community spread. It's not clear which extra factors result in the much higher estimates than the simpler IFR model above.
 
 [Testing wastewater is another way to estimate infections](https://pubmed.ncbi.nlm.nih.gov/33989774/) and showed that infections were present in and around Bangkok from Oct 2020 before cases were discovered in Dec 2020.
 
