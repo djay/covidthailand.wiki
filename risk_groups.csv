@@ -1,32 +1,32 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,72987
-ทัณฑสถาน/เรือนจำ,Prison,32479
-อยู่ระหว่างการสอบสวน,Investigating,26380
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,24838
-สถานที่ทำงาน,Work,18914
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,74943
+ทัณฑสถาน/เรือนจำ,Prison,32551
+อยู่ระหว่างการสอบสวน,Investigating,26687
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,25579
+สถานที่ทำงาน,Work,19294
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,9580
-อื่นๆ,Unknown,8174
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,9758
+อื่นๆ,Unknown,8555
 สถานบันเทิง,Entertainment,4752
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2379
-ระบุไม่ได้,Unknown,1576
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1187
+State Quarantine,Imported,2396
+ระบุไม่ได้,Unknown,1653
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1188
 Cluster ผับ Thonglor,Entertainment,1093
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,919
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,920
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,772
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,788
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,706
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 Cluster ตลาดพรพัฒน์,Community,559
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,516
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,528
 Cluster ระยอง,Community,482
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
+ตรวจก่อนทำหัตถการ,Unknown,348
 Cluster ตลาดสี่มุมเมือง,Community,344
-ตรวจก่อนทำหัตถการ,Unknown,340
 สนามมวย,Entertainment,277
-ปอดอักเสบ (Pneumonia),Pneumonia,196
+ปอดอักเสบ (Pneumonia),Pneumonia,209
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,192
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
@@ -49,7 +49,7 @@ Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 อยู่ระหว่างสอบสวน,Unknown,32
 Cluster ทัณฑสถานโรงพยาบาลราชทัณฑ์,Prison,30
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,24
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,25
 ACF รองเมือง,Entertainment,24
 Cluster มหาสารคาม,Entertainment,23
 ACF สนามกีฬาธูปะเตมีย์,Entertainment,23
