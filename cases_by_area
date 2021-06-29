@@ -245,10 +245,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-17",
@@ -496,10 +498,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-22",
@@ -747,10 +751,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-24",
@@ -998,10 +1004,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-25",
@@ -1249,10 +1257,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-26",
@@ -1500,10 +1510,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-28",
@@ -1751,10 +1763,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-01-31",
@@ -2002,10 +2016,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-04",
@@ -2253,10 +2269,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":2.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-08",
@@ -2504,10 +2522,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-11",
@@ -2755,10 +2775,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-15",
@@ -3006,10 +3028,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-17",
@@ -3257,10 +3281,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-25",
@@ -3508,10 +3534,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-26",
@@ -3759,10 +3787,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-28",
@@ -4010,10 +4040,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-02-29",
@@ -4261,10 +4293,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-02",
@@ -4512,10 +4546,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-05",
@@ -4763,10 +4799,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-06",
@@ -5014,10 +5052,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-07",
@@ -5265,10 +5305,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-10",
@@ -5516,10 +5558,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-11",
@@ -5767,10 +5811,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-12",
@@ -6018,10 +6064,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-13",
@@ -6269,10 +6317,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-14",
@@ -6520,10 +6570,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-15",
@@ -6771,10 +6823,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":4.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-16",
@@ -7022,10 +7076,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":5.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-17",
@@ -7273,10 +7329,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-18",
@@ -7524,10 +7582,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-19",
@@ -7775,10 +7835,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-20",
@@ -8026,10 +8088,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":2.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-21",
@@ -8277,10 +8341,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":5.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-22",
@@ -8528,10 +8594,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":15.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-23",
@@ -8779,10 +8847,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":18.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-24",
@@ -9030,10 +9100,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-25",
@@ -9281,10 +9353,12 @@
       "Risk: Unknown":5.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-26",
@@ -9532,10 +9606,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-27",
@@ -9783,10 +9859,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":10.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-28",
@@ -10034,10 +10112,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-29",
@@ -10285,10 +10365,12 @@
       "Risk: Unknown":9.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-30",
@@ -10536,10 +10618,12 @@
       "Risk: Unknown":4.0,
       "Risk: Work":20.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-03-31",
@@ -10787,10 +10871,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":14.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-01",
@@ -11038,10 +11124,12 @@
       "Risk: Unknown":4.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-02",
@@ -11289,10 +11377,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":10.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-03",
@@ -11540,10 +11630,12 @@
       "Risk: Unknown":7.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-04",
@@ -11791,10 +11883,12 @@
       "Risk: Unknown":6.0,
       "Risk: Work":12.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-05",
@@ -12042,10 +12136,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":24.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-06",
@@ -12293,10 +12389,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":15.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-07",
@@ -12544,10 +12642,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":10.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-08",
@@ -12795,10 +12895,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-09",
@@ -13046,10 +13148,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":12.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-10",
@@ -13297,10 +13401,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":14.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-11",
@@ -13548,10 +13654,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-12",
@@ -13799,10 +13907,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":8.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-13",
@@ -14050,10 +14160,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":4.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-14",
@@ -14301,10 +14413,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-15",
@@ -14552,10 +14666,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-16",
@@ -14803,10 +14919,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-17",
@@ -15054,10 +15172,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":5.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-18",
@@ -15305,10 +15425,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":4.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-19",
@@ -15556,10 +15678,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-20",
@@ -15807,10 +15931,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-21",
@@ -16058,10 +16184,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-22",
@@ -16309,10 +16437,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-23",
@@ -16560,10 +16690,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":2.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-24",
@@ -16811,10 +16943,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-25",
@@ -17062,10 +17196,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-26",
@@ -17313,10 +17449,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-27",
@@ -17564,10 +17702,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-28",
@@ -17815,10 +17955,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-29",
@@ -18066,10 +18208,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":2.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-04-30",
@@ -18317,10 +18461,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-01",
@@ -18568,10 +18714,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-02",
@@ -18819,10 +18967,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-03",
@@ -19070,10 +19220,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-04",
@@ -19321,10 +19473,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-05",
@@ -19572,10 +19726,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-06",
@@ -19823,10 +19979,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-07",
@@ -20074,10 +20232,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-08",
@@ -20325,10 +20485,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-09",
@@ -20576,10 +20738,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-10",
@@ -20827,10 +20991,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-11",
@@ -21078,10 +21244,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":3.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-12",
@@ -21329,10 +21497,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-14",
@@ -21580,10 +21750,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-15",
@@ -21831,10 +22003,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-17",
@@ -22082,10 +22256,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-18",
@@ -22333,10 +22509,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-19",
@@ -22584,10 +22762,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-20",
@@ -22835,10 +23015,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-21",
@@ -23086,10 +23268,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-23",
@@ -23337,10 +23521,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-25",
@@ -23588,10 +23774,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-26",
@@ -23839,10 +24027,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-27",
@@ -24090,10 +24280,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-28",
@@ -24341,10 +24533,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-29",
@@ -24592,10 +24786,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-30",
@@ -24843,10 +25039,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-05-31",
@@ -25094,10 +25292,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-01",
@@ -25345,10 +25545,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-02",
@@ -25596,10 +25798,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-03",
@@ -25847,10 +26051,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-04",
@@ -26098,10 +26304,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-05",
@@ -26349,10 +26557,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-06",
@@ -26600,10 +26810,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-07",
@@ -26851,10 +27063,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-08",
@@ -27102,10 +27316,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-09",
@@ -27353,10 +27569,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-10",
@@ -27604,10 +27822,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-12",
@@ -27855,10 +28075,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-13",
@@ -28106,10 +28328,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-14",
@@ -28357,10 +28581,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-18",
@@ -28608,10 +28834,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-19",
@@ -28859,10 +29087,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-20",
@@ -29110,10 +29340,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-21",
@@ -29361,10 +29593,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-22",
@@ -29612,10 +29846,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-23",
@@ -29863,10 +30099,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-24",
@@ -30114,10 +30352,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-25",
@@ -30365,10 +30605,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":null,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-26",
@@ -30616,10 +30858,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-29",
@@ -30867,10 +31111,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-06-30",
@@ -31118,10 +31364,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-01",
@@ -31369,10 +31617,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":null,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-02",
@@ -31620,10 +31870,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-03",
@@ -31871,10 +32123,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-04",
@@ -32122,10 +32376,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-05",
@@ -32373,10 +32629,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-06",
@@ -32624,10 +32882,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-08",
@@ -32875,10 +33135,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-09",
@@ -33126,10 +33388,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-11",
@@ -33377,10 +33641,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-12",
@@ -33628,10 +33894,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-13",
@@ -33879,10 +34147,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-14",
@@ -34130,10 +34400,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-15",
@@ -34381,10 +34653,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-16",
@@ -34632,10 +34906,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-17",
@@ -34883,10 +35159,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-18",
@@ -35134,10 +35412,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-19",
@@ -35385,10 +35665,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-20",
@@ -35636,10 +35918,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-21",
@@ -35887,10 +36171,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-22",
@@ -36138,10 +36424,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-23",
@@ -36389,10 +36677,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-24",
@@ -36640,10 +36930,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-25",
@@ -36891,10 +37183,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-26",
@@ -37142,10 +37436,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-27",
@@ -37393,10 +37689,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-28",
@@ -37644,10 +37942,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-29",
@@ -37895,10 +38195,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-30",
@@ -38146,10 +38448,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-07-31",
@@ -38397,10 +38701,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-01",
@@ -38648,10 +38954,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-02",
@@ -38899,10 +39207,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-03",
@@ -39150,10 +39460,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-04",
@@ -39401,10 +39713,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-05",
@@ -39652,10 +39966,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-06",
@@ -39903,10 +40219,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-07",
@@ -40154,10 +40472,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-08",
@@ -40405,10 +40725,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-09",
@@ -40656,10 +40978,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-12",
@@ -40907,10 +41231,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-13",
@@ -41158,10 +41484,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-14",
@@ -41409,10 +41737,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-16",
@@ -41660,10 +41990,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-17",
@@ -41911,10 +42243,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-18",
@@ -42162,10 +42496,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-19",
@@ -42413,10 +42749,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-20",
@@ -42664,10 +43002,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-21",
@@ -42915,10 +43255,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-23",
@@ -43166,10 +43508,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-24",
@@ -43417,10 +43761,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-25",
@@ -43668,10 +44014,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-26",
@@ -43919,10 +44267,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-27",
@@ -44170,10 +44520,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-28",
@@ -44421,10 +44773,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-29",
@@ -44672,10 +45026,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-08-31",
@@ -44923,10 +45279,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-01",
@@ -45174,10 +45532,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-02",
@@ -45425,10 +45785,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-03",
@@ -45676,10 +46038,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-04",
@@ -45927,10 +46291,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-05",
@@ -46178,10 +46544,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-06",
@@ -46429,10 +46797,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-07",
@@ -46680,10 +47050,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-08",
@@ -46931,10 +47303,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-09",
@@ -47182,10 +47556,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-10",
@@ -47433,10 +47809,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-11",
@@ -47684,10 +48062,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-12",
@@ -47935,10 +48315,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-13",
@@ -48186,10 +48568,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-14",
@@ -48437,10 +48821,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-15",
@@ -48688,10 +49074,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-16",
@@ -48939,10 +49327,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-18",
@@ -49190,10 +49580,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-19",
@@ -49441,10 +49833,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-20",
@@ -49692,10 +50086,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-22",
@@ -49943,10 +50339,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-23",
@@ -50194,10 +50592,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-24",
@@ -50445,10 +50845,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-25",
@@ -50696,10 +51098,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-26",
@@ -50947,10 +51351,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-27",
@@ -51198,10 +51604,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-28",
@@ -51449,10 +51857,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-29",
@@ -51700,10 +52110,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-09-30",
@@ -51951,10 +52363,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-01",
@@ -52202,10 +52616,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-02",
@@ -52453,10 +52869,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-03",
@@ -52704,10 +53122,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-04",
@@ -52955,10 +53375,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-05",
@@ -53206,10 +53628,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-06",
@@ -53457,10 +53881,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-07",
@@ -53708,10 +54134,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-08",
@@ -53959,10 +54387,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-09",
@@ -54210,10 +54640,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-10",
@@ -54461,10 +54893,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-11",
@@ -54712,10 +55146,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-12",
@@ -54963,10 +55399,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-13",
@@ -55214,10 +55652,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-14",
@@ -55465,10 +55905,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-15",
@@ -55716,10 +56158,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-16",
@@ -55967,10 +56411,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-17",
@@ -56218,10 +56664,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-18",
@@ -56469,10 +56917,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-19",
@@ -56720,10 +57170,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-20",
@@ -56971,10 +57423,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-21",
@@ -57222,10 +57676,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-22",
@@ -57473,10 +57929,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-23",
@@ -57724,10 +58182,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-24",
@@ -57975,10 +58435,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-25",
@@ -58226,10 +58688,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-26",
@@ -58477,10 +58941,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-27",
@@ -58728,10 +59194,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-28",
@@ -58979,10 +59447,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-29",
@@ -59230,10 +59700,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-30",
@@ -59481,10 +59953,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-10-31",
@@ -59732,10 +60206,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-01",
@@ -59983,10 +60459,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-02",
@@ -60234,10 +60712,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-03",
@@ -60485,10 +60965,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-04",
@@ -60736,10 +61218,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-05",
@@ -60987,10 +61471,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-06",
@@ -61238,10 +61724,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-07",
@@ -61489,10 +61977,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-08",
@@ -61740,10 +62230,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-09",
@@ -61991,10 +62483,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-10",
@@ -62242,10 +62736,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-11",
@@ -62493,10 +62989,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-12",
@@ -62744,10 +63242,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-13",
@@ -62995,10 +63495,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-14",
@@ -63246,10 +63748,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-15",
@@ -63497,10 +64001,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-16",
@@ -63748,10 +64254,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-17",
@@ -63999,10 +64507,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-18",
@@ -64250,10 +64760,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-19",
@@ -64501,10 +65013,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-20",
@@ -64752,10 +65266,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-21",
@@ -65003,10 +65519,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-22",
@@ -65254,10 +65772,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-23",
@@ -65505,10 +66025,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-24",
@@ -65756,10 +66278,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-25",
@@ -66007,10 +66531,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-26",
@@ -66258,10 +66784,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-27",
@@ -66509,10 +67037,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-28",
@@ -66760,10 +67290,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-29",
@@ -67011,10 +67543,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-11-30",
@@ -67262,10 +67796,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-01",
@@ -67513,10 +68049,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-02",
@@ -67764,10 +68302,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-03",
@@ -68015,10 +68555,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-04",
@@ -68266,10 +68808,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-05",
@@ -68517,10 +69061,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-06",
@@ -68768,10 +69314,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-07",
@@ -69019,10 +69567,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-08",
@@ -69270,10 +69820,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":4.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-09",
@@ -69521,10 +70073,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-10",
@@ -69772,10 +70326,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-11",
@@ -70023,10 +70579,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-12",
@@ -70274,10 +70832,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-13",
@@ -70525,10 +71085,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-14",
@@ -70776,10 +71338,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-15",
@@ -71027,10 +71591,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-16",
@@ -71278,10 +71844,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-17",
@@ -71529,10 +72097,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":0.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-18",
@@ -71780,10 +72350,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":1.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-19",
@@ -72031,10 +72603,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":12.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-20",
@@ -72282,10 +72856,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":535.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-21",
@@ -72533,10 +73109,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":372.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-22",
@@ -72784,10 +73362,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":413.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-23",
@@ -73035,10 +73615,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":33.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-24",
@@ -73286,10 +73868,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":55.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-25",
@@ -73537,10 +74121,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":71.0,
       "Unknown":1.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-26",
@@ -73788,10 +74374,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":90.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-27",
@@ -74039,10 +74627,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":62.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-28",
@@ -74290,10 +74880,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":57.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-29",
@@ -74541,10 +75133,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-30",
@@ -74792,10 +75386,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":23.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2020-12-31",
@@ -75043,10 +75639,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":41.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-01",
@@ -75294,10 +75892,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":7.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-02",
@@ -75545,10 +76145,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":85.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-03",
@@ -75796,10 +76398,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":60.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-04",
@@ -76047,10 +76651,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":545.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-05",
@@ -76298,10 +76904,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":474.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-06",
@@ -76549,10 +77157,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":85.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-07",
@@ -76800,10 +77410,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":154.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-08",
@@ -77051,10 +77663,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":62.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-09",
@@ -77302,10 +77916,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":48.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-10",
@@ -77553,10 +78169,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":79.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-11",
@@ -77804,10 +78422,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":94.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-12",
@@ -78055,10 +78675,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":180.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-13",
@@ -78306,10 +78928,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":39.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-14",
@@ -78557,10 +79181,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":211.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-15",
@@ -78808,10 +79434,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":105.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-16",
@@ -79059,10 +79687,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":165.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-17",
@@ -79310,10 +79940,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":338.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-18",
@@ -79561,10 +80193,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":328.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-19",
@@ -79812,10 +80446,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":142.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-20",
@@ -80063,10 +80699,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":33.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-21",
@@ -80314,10 +80952,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":95.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-22",
@@ -80565,10 +81205,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":273.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-23",
@@ -80816,10 +81458,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":172.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-24",
@@ -81067,10 +81711,12 @@
       "Risk: Unknown":4.0,
       "Risk: Work":150.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-25",
@@ -81318,10 +81964,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":152.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-26",
@@ -81569,10 +82217,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":913.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-27",
@@ -81820,10 +82470,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":794.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-28",
@@ -82071,10 +82723,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":735.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-29",
@@ -82322,10 +82976,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":767.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-30",
@@ -82573,10 +83229,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":904.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-01-31",
@@ -82824,10 +83482,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":808.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-01",
@@ -83075,10 +83735,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":821.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-02",
@@ -83326,10 +83988,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":814.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-03",
@@ -83577,10 +84241,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":760.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-04",
@@ -83828,10 +84494,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":756.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-05",
@@ -84079,10 +84747,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":537.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-06",
@@ -84330,10 +85000,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":463.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-07",
@@ -84581,10 +85253,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":202.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-08",
@@ -84832,10 +85506,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":168.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-09",
@@ -85083,10 +85759,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":167.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-10",
@@ -85334,10 +86012,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":136.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-11",
@@ -85585,10 +86265,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":133.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-12",
@@ -85836,10 +86518,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":100.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-13",
@@ -86087,10 +86771,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":58.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-14",
@@ -86338,10 +87024,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":45.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-15",
@@ -86589,10 +87277,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":70.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-16",
@@ -86840,10 +87530,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-17",
@@ -87091,10 +87783,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":74.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-18",
@@ -87342,10 +88036,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":89.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-19",
@@ -87593,10 +88289,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":71.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-20",
@@ -87844,10 +88542,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":37.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-21",
@@ -88095,10 +88795,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":62.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-22",
@@ -88346,10 +89048,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":36.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-23",
@@ -88597,10 +89301,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":54.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-24",
@@ -88848,10 +89554,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":56.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-25",
@@ -89099,10 +89807,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":32.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-26",
@@ -89350,10 +90060,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-27",
@@ -89601,10 +90313,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":37.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-02-28",
@@ -89852,10 +90566,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":49.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-01",
@@ -90103,10 +90819,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":20.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-02",
@@ -90354,10 +91072,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":24.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-03",
@@ -90605,10 +91325,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":12.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-04",
@@ -90856,10 +91578,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":36.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-05",
@@ -91107,10 +91831,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":53.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-06",
@@ -91358,10 +92084,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":48.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-07",
@@ -91609,10 +92337,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":48.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-08",
@@ -91860,10 +92590,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":40.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-09",
@@ -92111,10 +92843,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":38.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-10",
@@ -92362,10 +93096,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-11",
@@ -92613,10 +93349,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":38.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-12",
@@ -92864,10 +93602,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":35.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-13",
@@ -93115,10 +93855,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":52.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-14",
@@ -93366,10 +94108,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":43.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-15",
@@ -93617,10 +94361,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":39.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-16",
@@ -93868,10 +94614,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":34.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-17",
@@ -94119,10 +94867,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":34.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-18",
@@ -94370,10 +95120,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":41.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-19",
@@ -94621,10 +95373,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":49.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-20",
@@ -94872,10 +95626,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":41.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-21",
@@ -95123,10 +95879,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":40.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-22",
@@ -95374,10 +96132,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":33.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-23",
@@ -95625,10 +96385,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-24",
@@ -95876,10 +96638,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":9.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-25",
@@ -96127,10 +96891,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-26",
@@ -96378,10 +97144,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-27",
@@ -96629,10 +97397,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-28",
@@ -96880,10 +97650,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":19.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-29",
@@ -97131,10 +97903,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":10.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-30",
@@ -97382,10 +98156,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":8.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-03-31",
@@ -97633,10 +98409,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-01",
@@ -97884,10 +98662,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-02",
@@ -98135,10 +98915,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":16.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-03",
@@ -98386,10 +99168,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":15.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-04",
@@ -98637,10 +99421,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":18.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-05",
@@ -98888,10 +99674,12 @@
       "Risk: Unknown":0.0,
       "Risk: Work":7.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-06",
@@ -99139,10 +99927,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":8.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-07",
@@ -99390,10 +100180,12 @@
       "Risk: Unknown":3.0,
       "Risk: Work":13.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-08",
@@ -99641,10 +100433,12 @@
       "Risk: Unknown":4.0,
       "Risk: Work":7.0,
       "Unknown":0.0,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    },
    {
       "Date":"2021-04-09",
@@ -99892,10 +100686,12 @@
       "Risk: Unknown":7.0,
       "Risk: Work":6.0,
       "Unknown":0.0,
+      "Vac Given":71006.0,
       "Vac Given 1":64390.0,
       "Vac Given 1 Cum":470301.0,
       "Vac Given 2":6616.0,
-      "Vac Given 2 Cum":67079.0
+      "Vac Given 2 Cum":67079.0,
+      "Vac Given Cum":537380.0
    },
    {
       "Date":"2021-04-10",
@@ -100143,10 +100939,12 @@
       "Risk: Unknown":1.0,
       "Risk: Work":16.0,
       "Unknown":0.0,
+      "Vac Given":18016.0,
       "Vac Given 1":15656.0,
       "Vac Given 1 Cum":485957.0,
       "Vac Given 2":2360.0,
-      "Vac Given 2 Cum":69439.0
+      "Vac Given 2 Cum":69439.0,
+      "Vac Given Cum":555396.0
    },
    {
       "Date":"2021-04-11",
@@ -100394,10 +101192,12 @@
       "Risk: Unknown":15.0,
       "Risk: Work":26.0,
       "Unknown":0.0,
+      "Vac Given":14656.0,
       "Vac Given 1":12834.0,
       "Vac Given 1 Cum":498791.0,
       "Vac Given 2":1822.0,
-      "Vac Given 2 Cum":71261.0
+      "Vac Given 2 Cum":71261.0,
+      "Vac Given Cum":570052.0
    },
    {
       "Date":"2021-04-12",
@@ -100645,10 +101445,12 @@
       "Risk: Unknown":19.0,
       "Risk: Work":26.0,
       "Unknown":0.0,
+      "Vac Given":8480.0,
       "Vac Given 1":6424.0,
       "Vac Given 1 Cum":505215.0,
       "Vac Given 2":2056.0,
-      "Vac Given 2 Cum":73317.0
+      "Vac Given 2 Cum":73317.0,
+      "Vac Given Cum":578532.0
    },
    {
       "Date":"2021-04-13",
@@ -100896,10 +101698,12 @@
       "Risk: Unknown":10.0,
       "Risk: Work":43.0,
       "Unknown":0.0,
+      "Vac Given":773.0,
       "Vac Given 1":529.0,
       "Vac Given 1 Cum":505744.0,
       "Vac Given 2":244.0,
-      "Vac Given 2 Cum":73561.0
+      "Vac Given 2 Cum":73561.0,
+      "Vac Given Cum":579305.0
    },
    {
       "Date":"2021-04-14",
@@ -101147,10 +101951,12 @@
       "Risk: Unknown":11.0,
       "Risk: Work":28.0,
       "Unknown":0.0,
+      "Vac Given":2006.0,
       "Vac Given 1":1618.0,
       "Vac Given 1 Cum":507362.0,
       "Vac Given 2":388.0,
-      "Vac Given 2 Cum":73949.0
+      "Vac Given 2 Cum":73949.0,
+      "Vac Given Cum":581311.0
    },
    {
       "Date":"2021-04-15",
@@ -101398,10 +102204,12 @@
       "Risk: Unknown":7.0,
       "Risk: Work":58.0,
       "Unknown":0.0,
+      "Vac Given":4724.0,
       "Vac Given 1":3096.0,
       "Vac Given 1 Cum":510456.0,
       "Vac Given 2":1628.0,
-      "Vac Given 2 Cum":75576.0
+      "Vac Given 2 Cum":75576.0,
+      "Vac Given Cum":586032.0
    },
    {
       "Date":"2021-04-16",
@@ -101649,10 +102457,12 @@
       "Risk: Unknown":2.0,
       "Risk: Work":21.0,
       "Unknown":0.0,
+      "Vac Given":19227.0,
       "Vac Given 1":13374.0,
       "Vac Given 1 Cum":523830.0,
       "Vac Given 2":5853.0,
-      "Vac Given 2 Cum":81429.0
+      "Vac Given 2 Cum":81429.0,
+      "Vac Given Cum":605259.0
    },
    {
       "Date":"2021-04-17",
@@ -101900,10 +102710,12 @@
       "Risk: Unknown":11.0,
       "Risk: Work":8.0,
       "Unknown":0.0,
+      "Vac Given":3262.0,
       "Vac Given 1":2876.0,
       "Vac Given 1 Cum":526706.0,
       "Vac Given 2":386.0,
-      "Vac Given 2 Cum":81815.0
+      "Vac Given 2 Cum":81815.0,
+      "Vac Given Cum":608521.0
    },
    {
       "Date":"2021-04-18",
@@ -102151,10 +102963,12 @@
       "Risk: Unknown":16.0,
       "Risk: Work":18.0,
       "Unknown":1.0,
+      "Vac Given":10062.0,
       "Vac Given 1":9219.0,
       "Vac Given 1 Cum":535925.0,
       "Vac Given 2":843.0,
-      "Vac Given 2 Cum":82658.0
+      "Vac Given 2 Cum":82658.0,
+      "Vac Given Cum":618583.0
    },
    {
       "Date":"2021-04-19",
@@ -102402,10 +103216,12 @@
       "Risk: Unknown":6.0,
       "Risk: Work":3.0,
       "Unknown":2.0,
+      "Vac Given":47627.0,
       "Vac Given 1":35900.0,
       "Vac Given 1 Cum":571825.0,
       "Vac Given 2":11727.0,
-      "Vac Given 2 Cum":94385.0
+      "Vac Given 2 Cum":94385.0,
+      "Vac Given Cum":666210.0
    },
    {
       "Date":"2021-04-20",
@@ -102653,10 +103469,12 @@
       "Risk: Unknown":32.0,
       "Risk: Work":55.0,
       "Unknown":0.0,
+      "Vac Given":46401.0,
       "Vac Given 1":33122.0,
       "Vac Given 1 Cum":604947.0,
       "Vac Given 2":13279.0,
-      "Vac Given 2 Cum":107663.0
+      "Vac Given 2 Cum":107663.0,
+      "Vac Given Cum":712610.0
    },
    {
       "Date":"2021-04-21",
@@ -102904,10 +103722,12 @@
       "Risk: Unknown":57.0,
       "Risk: Work":21.0,
       "Unknown":0.0,
+      "Vac Given":152230.0,
       "Vac Given 1":141670.0,
       "Vac Given 1 Cum":746617.0,
       "Vac Given 2":10560.0,
-      "Vac Given 2 Cum":118223.0
+      "Vac Given 2 Cum":118223.0,
+      "Vac Given Cum":864840.0
    },
    {
       "Date":"2021-04-22",
@@ -103155,10 +103975,12 @@
       "Risk: Unknown":63.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":99985.0,
       "Vac Given 1":87465.0,
       "Vac Given 1 Cum":834082.0,
       "Vac Given 2":12520.0,
-      "Vac Given 2 Cum":130743.0
+      "Vac Given 2 Cum":130743.0,
+      "Vac Given Cum":964825.0
    },
    {
       "Date":"2021-04-23",
@@ -103406,10 +104228,12 @@
       "Risk: Unknown":34.0,
       "Risk: Work":26.0,
       "Unknown":0.0,
+      "Vac Given":130620.0,
       "Vac Given 1":100367.0,
       "Vac Given 1 Cum":934449.0,
       "Vac Given 2":30253.0,
-      "Vac Given 2 Cum":160996.0
+      "Vac Given 2 Cum":160996.0,
+      "Vac Given Cum":1095445.0
    },
    {
       "Date":"2021-04-24",
@@ -103657,10 +104481,12 @@
       "Risk: Unknown":50.0,
       "Risk: Work":32.0,
       "Unknown":0.0,
+      "Vac Given":28708.0,
       "Vac Given 1":14675.0,
       "Vac Given 1 Cum":949124.0,
       "Vac Given 2":14033.0,
-      "Vac Given 2 Cum":175029.0
+      "Vac Given 2 Cum":175029.0,
+      "Vac Given Cum":1124153.0
    },
    {
       "Date":"2021-04-25",
@@ -103908,10 +104734,12 @@
       "Risk: Unknown":622.0,
       "Risk: Work":9.0,
       "Unknown":0.0,
+      "Vac Given":25513.0,
       "Vac Given 1":23080.0,
       "Vac Given 1 Cum":972204.0,
       "Vac Given 2":2433.0,
-      "Vac Given 2 Cum":177462.0
+      "Vac Given 2 Cum":177462.0,
+      "Vac Given Cum":1149666.0
    },
    {
       "Date":"2021-04-26",
@@ -104159,10 +104987,12 @@
       "Risk: Unknown":620.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":77366.0,
       "Vac Given 1":40184.0,
       "Vac Given 1 Cum":1012388.0,
       "Vac Given 2":37182.0,
-      "Vac Given 2 Cum":214644.0
+      "Vac Given 2 Cum":214644.0,
+      "Vac Given Cum":1227032.0
    },
    {
       "Date":"2021-04-27",
@@ -104410,10 +105240,12 @@
       "Risk: Unknown":702.0,
       "Risk: Work":64.0,
       "Unknown":0.0,
+      "Vac Given":52681.0,
       "Vac Given 1":26572.0,
       "Vac Given 1 Cum":1038960.0,
       "Vac Given 2":26109.0,
-      "Vac Given 2 Cum":240753.0
+      "Vac Given 2 Cum":240753.0,
+      "Vac Given Cum":1279713.0
    },
    {
       "Date":"2021-04-28",
@@ -104661,10 +105493,12 @@
       "Risk: Unknown":131.0,
       "Risk: Work":70.0,
       "Unknown":0.0,
+      "Vac Given":64933.0,
       "Vac Given 1":20761.0,
       "Vac Given 1 Cum":1059721.0,
       "Vac Given 2":44172.0,
-      "Vac Given 2 Cum":284925.0
+      "Vac Given 2 Cum":284925.0,
+      "Vac Given Cum":1344646.0
    },
    {
       "Date":"2021-04-29",
@@ -104912,10 +105746,12 @@
       "Risk: Unknown":37.0,
       "Risk: Work":41.0,
       "Unknown":0.0,
+      "Vac Given":66968.0,
       "Vac Given 1":16035.0,
       "Vac Given 1 Cum":1075756.0,
       "Vac Given 2":50933.0,
-      "Vac Given 2 Cum":335858.0
+      "Vac Given 2 Cum":335858.0,
+      "Vac Given Cum":1411614.0
    },
    {
       "Date":"2021-04-30",
@@ -105163,10 +105999,12 @@
       "Risk: Unknown":26.0,
       "Risk: Work":53.0,
       "Unknown":0.0,
+      "Vac Given":65464.0,
       "Vac Given 1":19474.0,
       "Vac Given 1 Cum":1095230.0,
       "Vac Given 2":45990.0,
-      "Vac Given 2 Cum":381848.0
+      "Vac Given 2 Cum":381848.0,
+      "Vac Given Cum":1477078.0
    },
    {
       "Date":"2021-05-01",
@@ -105414,10 +106252,12 @@
       "Risk: Unknown":68.0,
       "Risk: Work":38.0,
       "Unknown":0.0,
+      "Vac Given":7487.0,
       "Vac Given 1":2632.0,
       "Vac Given 1 Cum":1097862.0,
       "Vac Given 2":4855.0,
-      "Vac Given 2 Cum":386703.0
+      "Vac Given 2 Cum":386703.0,
+      "Vac Given Cum":1484565.0
    },
    {
       "Date":"2021-05-02",
@@ -105665,10 +106505,12 @@
       "Risk: Unknown":9.0,
       "Risk: Work":59.0,
       "Unknown":0.0,
+      "Vac Given":2342.0,
       "Vac Given 1":1598.0,
       "Vac Given 1 Cum":1099460.0,
       "Vac Given 2":744.0,
-      "Vac Given 2 Cum":387447.0
+      "Vac Given 2 Cum":387447.0,
+      "Vac Given Cum":1486907.0
    },
    {
       "Date":"2021-05-03",
@@ -105916,10 +106758,12 @@
       "Risk: Unknown":529.0,
       "Risk: Work":58.0,
       "Unknown":0.0,
+      "Vac Given":11710.0,
       "Vac Given 1":6611.0,
       "Vac Given 1 Cum":1106071.0,
       "Vac Given 2":5099.0,
-      "Vac Given 2 Cum":392546.0
+      "Vac Given 2 Cum":392546.0,
+      "Vac Given Cum":1498617.0
    },
    {
       "Date":"2021-05-04",
@@ -106167,10 +107011,12 @@
       "Risk: Unknown":68.0,
       "Risk: Work":21.0,
       "Unknown":0.0,
+      "Vac Given":74458.0,
       "Vac Given 1":44493.0,
       "Vac Given 1 Cum":1150564.0,
       "Vac Given 2":29965.0,
-      "Vac Given 2 Cum":422511.0
+      "Vac Given 2 Cum":422511.0,
+      "Vac Given Cum":1573075.0
    },
    {
       "Date":"2021-05-05",
@@ -106418,10 +107264,12 @@
       "Risk: Unknown":54.0,
       "Risk: Work":11.0,
       "Unknown":0.0,
+      "Vac Given":28758.0,
       "Vac Given 1":17155.0,
       "Vac Given 1 Cum":1167719.0,
       "Vac Given 2":11603.0,
-      "Vac Given 2 Cum":434114.0
+      "Vac Given 2 Cum":434114.0,
+      "Vac Given Cum":1601833.0
    },
    {
       "Date":"2021-05-06",
@@ -106669,10 +107517,12 @@
       "Risk: Unknown":9.0,
       "Risk: Work":16.0,
       "Unknown":0.0,
+      "Vac Given":49949.0,
       "Vac Given 1":33539.0,
       "Vac Given 1 Cum":1201258.0,
       "Vac Given 2":16410.0,
-      "Vac Given 2 Cum":450524.0
+      "Vac Given 2 Cum":450524.0,
+      "Vac Given Cum":1651782.0
    },
    {
       "Date":"2021-05-07",
@@ -106920,10 +107770,12 @@
       "Risk: Unknown":57.0,
       "Risk: Work":17.0,
       "Unknown":0.0,
+      "Vac Given":78706.0,
       "Vac Given 1":61445.0,
       "Vac Given 1 Cum":1262703.0,
       "Vac Given 2":17261.0,
-      "Vac Given 2 Cum":467785.0
+      "Vac Given 2 Cum":467785.0,
+      "Vac Given Cum":1730488.0
    },
    {
       "Date":"2021-05-08",
@@ -107171,10 +108023,12 @@
       "Risk: Unknown":47.0,
       "Risk: Work":23.0,
       "Unknown":0.0,
+      "Vac Given":13232.0,
       "Vac Given 1":10963.0,
       "Vac Given 1 Cum":1273666.0,
       "Vac Given 2":2269.0,
-      "Vac Given 2 Cum":470054.0
+      "Vac Given 2 Cum":470054.0,
+      "Vac Given Cum":1743720.0
    },
    {
       "Date":"2021-05-09",
@@ -107422,10 +108276,12 @@
       "Risk: Unknown":88.0,
       "Risk: Work":16.0,
       "Unknown":0.0,
+      "Vac Given":66174.0,
       "Vac Given 1":22774.0,
       "Vac Given 1 Cum":1296440.0,
       "Vac Given 2":43400.0,
-      "Vac Given 2 Cum":513454.0
+      "Vac Given 2 Cum":513454.0,
+      "Vac Given Cum":1809894.0
    },
    {
       "Date":"2021-05-10",
@@ -107673,10 +108529,12 @@
       "Risk: Unknown":145.0,
       "Risk: Work":16.0,
       "Unknown":0.0,
+      "Vac Given":88560.0,
       "Vac Given 1":69552.0,
       "Vac Given 1 Cum":1365992.0,
       "Vac Given 2":19008.0,
-      "Vac Given 2 Cum":532462.0
+      "Vac Given 2 Cum":532462.0,
+      "Vac Given Cum":1898454.0
    },
    {
       "Date":"2021-05-11",
@@ -107924,10 +108782,12 @@
       "Risk: Unknown":72.0,
       "Risk: Work":12.0,
       "Unknown":0.0,
+      "Vac Given":37111.0,
       "Vac Given 1":6021.0,
       "Vac Given 1 Cum":1372013.0,
       "Vac Given 2":31090.0,
-      "Vac Given 2 Cum":563552.0
+      "Vac Given 2 Cum":563552.0,
+      "Vac Given Cum":1935565.0
    },
    {
       "Date":"2021-05-12",
@@ -108175,10 +109035,12 @@
       "Risk: Unknown":76.0,
       "Risk: Work":18.0,
       "Unknown":2.0,
+      "Vac Given":104282.0,
       "Vac Given 1":22753.0,
       "Vac Given 1 Cum":1395130.0,
       "Vac Given 2":81529.0,
-      "Vac Given 2 Cum":645233.0
+      "Vac Given 2 Cum":645233.0,
+      "Vac Given Cum":2040363.0
    },
    {
       "Date":"2021-05-13",
@@ -108426,10 +109288,12 @@
       "Risk: Unknown":56.0,
       "Risk: Work":184.0,
       "Unknown":2.0,
+      "Vac Given":84369.0,
       "Vac Given 1":21302.0,
       "Vac Given 1 Cum":1416432.0,
       "Vac Given 2":63067.0,
-      "Vac Given 2 Cum":708300.0
+      "Vac Given 2 Cum":708300.0,
+      "Vac Given Cum":2124732.0
    },
    {
       "Date":"2021-05-14",
@@ -108677,10 +109541,12 @@
       "Risk: Unknown":455.0,
       "Risk: Work":66.0,
       "Unknown":0.0,
+      "Vac Given":93688.0,
       "Vac Given 1":28996.0,
       "Vac Given 1 Cum":1445428.0,
       "Vac Given 2":64692.0,
-      "Vac Given 2 Cum":772992.0
+      "Vac Given 2 Cum":772992.0,
+      "Vac Given Cum":2218420.0
    },
    {
       "Date":"2021-05-15",
@@ -108928,10 +109794,12 @@
       "Risk: Unknown":48.0,
       "Risk: Work":40.0,
       "Unknown":0.0,
+      "Vac Given":23730.0,
       "Vac Given 1":17334.0,
       "Vac Given 1 Cum":1462762.0,
       "Vac Given 2":6396.0,
-      "Vac Given 2 Cum":779388.0
+      "Vac Given 2 Cum":779388.0,
+      "Vac Given Cum":2242150.0
    },
    {
       "Date":"2021-05-16",
@@ -109179,10 +110047,12 @@
       "Risk: Unknown":65.0,
       "Risk: Work":88.0,
       "Unknown":0.0,
+      "Vac Given":22158.0,
       "Vac Given 1":19940.0,
       "Vac Given 1 Cum":1482702.0,
       "Vac Given 2":2218.0,
-      "Vac Given 2 Cum":781606.0
+      "Vac Given 2 Cum":781606.0,
+      "Vac Given Cum":2264308.0
    },
    {
       "Date":"2021-05-17",
@@ -109430,10 +110300,12 @@
       "Risk: Unknown":698.0,
       "Risk: Work":81.0,
       "Unknown":0.0,
+      "Vac Given":76687.0,
       "Vac Given 1":38332.0,
       "Vac Given 1 Cum":1521034.0,
       "Vac Given 2":38355.0,
-      "Vac Given 2 Cum":819961.0
+      "Vac Given 2 Cum":819961.0,
+      "Vac Given Cum":2340995.0
    },
    {
       "Date":"2021-05-18",
@@ -109681,10 +110553,12 @@
       "Risk: Unknown":20.0,
       "Risk: Work":87.0,
       "Unknown":0.0,
+      "Vac Given":104650.0,
       "Vac Given 1":64739.0,
       "Vac Given 1 Cum":1585773.0,
       "Vac Given 2":39911.0,
-      "Vac Given 2 Cum":859872.0
+      "Vac Given 2 Cum":859872.0,
+      "Vac Given Cum":2445645.0
    },
    {
       "Date":"2021-05-19",
@@ -109932,10 +110806,12 @@
       "Risk: Unknown":36.0,
       "Risk: Work":102.0,
       "Unknown":0.0,
+      "Vac Given":94471.0,
       "Vac Given 1":62098.0,
       "Vac Given 1 Cum":1647871.0,
       "Vac Given 2":32373.0,
-      "Vac Given 2 Cum":892245.0
+      "Vac Given 2 Cum":892245.0,
+      "Vac Given Cum":2540116.0
    },
    {
       "Date":"2021-05-20",
@@ -110183,10 +111059,12 @@
       "Risk: Unknown":35.0,
       "Risk: Work":31.0,
       "Unknown":0.0,
+      "Vac Given":108140.0,
       "Vac Given 1":78560.0,
       "Vac Given 1 Cum":1726431.0,
       "Vac Given 2":29580.0,
-      "Vac Given 2 Cum":921825.0
+      "Vac Given 2 Cum":921825.0,
+      "Vac Given Cum":2648256.0
    },
    {
       "Date":"2021-05-21",
@@ -110434,10 +111312,12 @@
       "Risk: Unknown":23.0,
       "Risk: Work":423.0,
       "Unknown":0.0,
+      "Vac Given":163293.0,
       "Vac Given 1":122962.0,
       "Vac Given 1 Cum":1849393.0,
       "Vac Given 2":40331.0,
-      "Vac Given 2 Cum":962156.0
+      "Vac Given 2 Cum":962156.0,
+      "Vac Given Cum":2811549.0
    },
    {
       "Date":"2021-05-22",
@@ -110685,10 +111565,12 @@
       "Risk: Unknown":52.0,
       "Risk: Work":48.0,
       "Unknown":0.0,
+      "Vac Given":53542.0,
       "Vac Given 1":48939.0,
       "Vac Given 1 Cum":1898332.0,
       "Vac Given 2":4603.0,
-      "Vac Given 2 Cum":966759.0
+      "Vac Given 2 Cum":966759.0,
+      "Vac Given Cum":2865091.0
    },
    {
       "Date":"2021-05-23",
@@ -110936,10 +111818,12 @@
       "Risk: Unknown":66.0,
       "Risk: Work":1166.0,
       "Unknown":0.0,
+      "Vac Given":45573.0,
       "Vac Given 1":43233.0,
       "Vac Given 1 Cum":1941565.0,
       "Vac Given 2":2340.0,
-      "Vac Given 2 Cum":969099.0
+      "Vac Given 2 Cum":969099.0,
+      "Vac Given Cum":2910664.0
    },
    {
       "Date":"2021-05-24",
@@ -111187,10 +112071,12 @@
       "Risk: Unknown":34.0,
       "Risk: Work":883.0,
       "Unknown":0.0,
+      "Vac Given":113649.0,
       "Vac Given 1":102558.0,
       "Vac Given 1 Cum":2044123.0,
       "Vac Given 2":11091.0,
-      "Vac Given 2 Cum":980190.0
+      "Vac Given 2 Cum":980190.0,
+      "Vac Given Cum":3024313.0
    },
    {
       "Date":"2021-05-25",
@@ -111438,10 +112324,12 @@
       "Risk: Unknown":260.0,
       "Risk: Work":834.0,
       "Unknown":0.0,
+      "Vac Given":122914.0,
       "Vac Given 1":113486.0,
       "Vac Given 1 Cum":2157609.0,
       "Vac Given 2":9428.0,
-      "Vac Given 2 Cum":989618.0
+      "Vac Given 2 Cum":989618.0,
+      "Vac Given Cum":3147227.0
    },
    {
       "Date":"2021-05-26",
@@ -111689,10 +112577,12 @@
       "Risk: Unknown":97.0,
       "Risk: Work":362.0,
       "Unknown":0.0,
+      "Vac Given":61655.0,
       "Vac Given 1":57112.0,
       "Vac Given 1 Cum":2214721.0,
       "Vac Given 2":4543.0,
-      "Vac Given 2 Cum":994161.0
+      "Vac Given 2 Cum":994161.0,
+      "Vac Given Cum":3208882.0
    },
    {
       "Date":"2021-05-27",
@@ -111940,10 +112830,12 @@
       "Risk: Unknown":243.0,
       "Risk: Work":277.0,
       "Unknown":0.0,
+      "Vac Given":138168.0,
       "Vac Given 1":104583.0,
       "Vac Given 1 Cum":2319304.0,
       "Vac Given 2":33585.0,
-      "Vac Given 2 Cum":1027746.0
+      "Vac Given 2 Cum":1027746.0,
+      "Vac Given Cum":3347050.0
    },
    {
       "Date":"2021-05-28",
@@ -112191,10 +113083,12 @@
       "Risk: Unknown":137.0,
       "Risk: Work":605.0,
       "Unknown":0.0,
+      "Vac Given":157075.0,
       "Vac Given 1":96599.0,
       "Vac Given 1 Cum":2415903.0,
       "Vac Given 2":60476.0,
-      "Vac Given 2 Cum":1088222.0
+      "Vac Given 2 Cum":1088222.0,
+      "Vac Given Cum":3504125.0
    },
    {
       "Date":"2021-05-29",
@@ -112442,10 +113336,12 @@
       "Risk: Unknown":117.0,
       "Risk: Work":352.0,
       "Unknown":0.0,
+      "Vac Given":44205.0,
       "Vac Given 1":37904.0,
       "Vac Given 1 Cum":2453807.0,
       "Vac Given 2":6301.0,
-      "Vac Given 2 Cum":1094523.0
+      "Vac Given 2 Cum":1094523.0,
+      "Vac Given Cum":3548330.0
    },
    {
       "Date":"2021-05-30",
@@ -112693,10 +113589,12 @@
       "Risk: Unknown":109.0,
       "Risk: Work":705.0,
       "Unknown":0.0,
+      "Vac Given":61552.0,
       "Vac Given 1":45122.0,
       "Vac Given 1 Cum":2498929.0,
       "Vac Given 2":16430.0,
-      "Vac Given 2 Cum":1110953.0
+      "Vac Given 2 Cum":1110953.0,
+      "Vac Given Cum":3609882.0
    },
    {
       "Date":"2021-05-31",
@@ -112944,10 +113842,12 @@
       "Risk: Unknown":94.0,
       "Risk: Work":1185.0,
       "Unknown":0.0,
+      "Vac Given":54977.0,
       "Vac Given 1":40562.0,
       "Vac Given 1 Cum":2539491.0,
       "Vac Given 2":14415.0,
-      "Vac Given 2 Cum":1125368.0
+      "Vac Given 2 Cum":1125368.0,
+      "Vac Given Cum":3664859.0
    },
    {
       "Date":"2021-06-01",
@@ -113195,10 +114095,12 @@
       "Risk: Unknown":56.0,
       "Risk: Work":492.0,
       "Unknown":0.0,
+      "Vac Given":88859.0,
       "Vac Given 1":51881.0,
       "Vac Given 1 Cum":2591372.0,
       "Vac Given 2":36978.0,
-      "Vac Given 2 Cum":1162346.0
+      "Vac Given 2 Cum":1162346.0,
+      "Vac Given Cum":3753718.0
    },
    {
       "Date":"2021-06-02",
@@ -113446,10 +114348,12 @@
       "Risk: Unknown":42.0,
       "Risk: Work":780.0,
       "Unknown":0.0,
+      "Vac Given":205638.0,
       "Vac Given 1":146917.0,
       "Vac Given 1 Cum":2738289.0,
       "Vac Given 2":58721.0,
-      "Vac Given 2 Cum":1221067.0
+      "Vac Given 2 Cum":1221067.0,
+      "Vac Given Cum":3959356.0
    },
    {
       "Date":"2021-06-03",
@@ -113697,10 +114601,12 @@
       "Risk: Unknown":59.0,
       "Risk: Work":600.0,
       "Unknown":0.0,
+      "Vac Given":56019.0,
       "Vac Given 1":24786.0,
       "Vac Given 1 Cum":2727759.0,
       "Vac Given 2":31233.0,
-      "Vac Given 2 Cum":1233830.0
+      "Vac Given 2 Cum":1233830.0,
+      "Vac Given Cum":3961589.0
    },
    {
       "Date":"2021-06-04",
@@ -113948,10 +114854,12 @@
       "Risk: Unknown":79.0,
       "Risk: Work":752.0,
       "Unknown":0.0,
+      "Vac Given":181355.0,
       "Vac Given 1":90917.0,
       "Vac Given 1 Cum":2818676.0,
       "Vac Given 2":90438.0,
-      "Vac Given 2 Cum":1324268.0
+      "Vac Given 2 Cum":1324268.0,
+      "Vac Given Cum":4142944.0
    },
    {
       "Date":"2021-06-05",
@@ -114199,10 +115107,12 @@
       "Risk: Unknown":203.0,
       "Risk: Work":798.0,
       "Unknown":0.0,
+      "Vac Given":47559.0,
       "Vac Given 1":26611.0,
       "Vac Given 1 Cum":2845287.0,
       "Vac Given 2":20948.0,
-      "Vac Given 2 Cum":1345216.0
+      "Vac Given 2 Cum":1345216.0,
+      "Vac Given Cum":4190503.0
    },
    {
       "Date":"2021-06-06",
@@ -114450,10 +115360,12 @@
       "Risk: Unknown":102.0,
       "Risk: Work":615.0,
       "Unknown":0.0,
+      "Vac Given":27591.0,
       "Vac Given 1":9754.0,
       "Vac Given 1 Cum":2855041.0,
       "Vac Given 2":17837.0,
-      "Vac Given 2 Cum":1363053.0
+      "Vac Given 2 Cum":1363053.0,
+      "Vac Given Cum":4218094.0
    },
    {
       "Date":"2021-06-07",
@@ -114701,10 +115613,12 @@
       "Risk: Unknown":93.0,
       "Risk: Work":412.0,
       "Unknown":0.0,
+      "Vac Given":416847.0,
       "Vac Given 1":388872.0,
       "Vac Given 1 Cum":3243913.0,
       "Vac Given 2":27975.0,
-      "Vac Given 2 Cum":1391028.0
+      "Vac Given 2 Cum":1391028.0,
+      "Vac Given Cum":4634941.0
    },
    {
       "Date":"2021-06-08",
@@ -114952,10 +115866,12 @@
       "Risk: Unknown":65.0,
       "Risk: Work":271.0,
       "Unknown":0.0,
+      "Vac Given":472128.0,
       "Vac Given 1":428459.0,
       "Vac Given 1 Cum":3672372.0,
       "Vac Given 2":43669.0,
-      "Vac Given 2 Cum":1434697.0
+      "Vac Given 2 Cum":1434697.0,
+      "Vac Given Cum":5107069.0
    },
    {
       "Date":"2021-06-09",
@@ -115203,10 +116119,12 @@
       "Risk: Unknown":88.0,
       "Risk: Work":494.0,
       "Unknown":0.0,
+      "Vac Given":336674.0,
       "Vac Given 1":293719.0,
       "Vac Given 1 Cum":3966097.0,
       "Vac Given 2":42955.0,
-      "Vac Given 2 Cum":1477652.0
+      "Vac Given 2 Cum":1477652.0,
+      "Vac Given Cum":5443749.0
    },
    {
       "Date":"2021-06-10",
@@ -115454,10 +116372,12 @@
       "Risk: Unknown":103.0,
       "Risk: Work":539.0,
       "Unknown":0.0,
+      "Vac Given":223315.0,
       "Vac Given 1":177353.0,
       "Vac Given 1 Cum":4143444.0,
       "Vac Given 2":45962.0,
-      "Vac Given 2 Cum":1523614.0
+      "Vac Given 2 Cum":1523614.0,
+      "Vac Given Cum":5667058.0
    },
    {
       "Date":"2021-06-11",
@@ -115705,10 +116625,12 @@
       "Risk: Unknown":105.0,
       "Risk: Work":311.0,
       "Unknown":0.0,
+      "Vac Given":308012.0,
       "Vac Given 1":219241.0,
       "Vac Given 1 Cum":4362685.0,
       "Vac Given 2":88771.0,
-      "Vac Given 2 Cum":1612385.0
+      "Vac Given 2 Cum":1612385.0,
+      "Vac Given Cum":5975070.0
    },
    {
       "Date":"2021-06-12",
@@ -115956,10 +116878,12 @@
       "Risk: Unknown":153.0,
       "Risk: Work":215.0,
       "Unknown":0.0,
+      "Vac Given":108204.0,
       "Vac Given 1":66037.0,
       "Vac Given 1 Cum":4456786.0,
       "Vac Given 2":42167.0,
-      "Vac Given 2 Cum":1624456.0
+      "Vac Given 2 Cum":1624456.0,
+      "Vac Given Cum":6081242.0
    },
    {
       "Date":"2021-06-13",
@@ -116207,10 +117131,12 @@
       "Risk: Unknown":51.0,
       "Risk: Work":378.0,
       "Unknown":0.0,
+      "Vac Given":106882.0,
       "Vac Given 1":75128.0,
       "Vac Given 1 Cum":4531914.0,
       "Vac Given 2":31754.0,
-      "Vac Given 2 Cum":1656210.0
+      "Vac Given 2 Cum":1656210.0,
+      "Vac Given Cum":6188124.0
    },
    {
       "Date":"2021-06-14",
@@ -116458,10 +117384,12 @@
       "Risk: Unknown":162.0,
       "Risk: Work":412.0,
       "Unknown":0.0,
+      "Vac Given":323060.0,
       "Vac Given 1":230149.0,
       "Vac Given 1 Cum":4762063.0,
       "Vac Given 2":92911.0,
-      "Vac Given 2 Cum":1749121.0
+      "Vac Given 2 Cum":1749121.0,
+      "Vac Given Cum":6511184.0
    },
    {
       "Date":"2021-06-15",
@@ -116709,10 +117637,12 @@
       "Risk: Unknown":113.0,
       "Risk: Work":400.0,
       "Unknown":0.0,
+      "Vac Given":269632.0,
       "Vac Given 1":186164.0,
       "Vac Given 1 Cum":4948227.0,
       "Vac Given 2":83468.0,
-      "Vac Given 2 Cum":1832589.0
+      "Vac Given 2 Cum":1832589.0,
+      "Vac Given Cum":6780816.0
    },
    {
       "Date":"2021-06-16",
@@ -116960,10 +117890,12 @@
       "Risk: Unknown":59.0,
       "Risk: Work":320.0,
       "Unknown":0.0,
+      "Vac Given":222967.0,
       "Vac Given 1":166528.0,
       "Vac Given 1 Cum":5114755.0,
       "Vac Given 2":56439.0,
-      "Vac Given 2 Cum":1889028.0
+      "Vac Given 2 Cum":1889028.0,
+      "Vac Given Cum":7003783.0
    },
    {
       "Date":"2021-06-17",
@@ -117211,10 +118143,12 @@
       "Risk: Unknown":189.0,
       "Risk: Work":444.0,
       "Unknown":0.0,
+      "Vac Given":215885.0,
       "Vac Given 1":137776.0,
       "Vac Given 1 Cum":5252531.0,
       "Vac Given 2":78109.0,
-      "Vac Given 2 Cum":1967137.0
+      "Vac Given 2 Cum":1967137.0,
+      "Vac Given Cum":7219668.0
    },
    {
       "Date":"2021-06-18",
@@ -117462,10 +118396,12 @@
       "Risk: Unknown":95.0,
       "Risk: Work":251.0,
       "Unknown":0.0,
+      "Vac Given":263415.0,
       "Vac Given 1":181588.0,
       "Vac Given 1 Cum":5434119.0,
       "Vac Given 2":81827.0,
-      "Vac Given 2 Cum":2048964.0
+      "Vac Given 2 Cum":2048964.0,
+      "Vac Given Cum":7483083.0
    },
    {
       "Date":"2021-06-19",
@@ -117713,10 +118649,12 @@
       "Risk: Unknown":136.0,
       "Risk: Work":577.0,
       "Unknown":0.0,
+      "Vac Given":104095.0,
       "Vac Given 1":51973.0,
       "Vac Given 1 Cum":5486092.0,
       "Vac Given 2":52122.0,
-      "Vac Given 2 Cum":2101086.0
+      "Vac Given 2 Cum":2101086.0,
+      "Vac Given Cum":7587178.0
    },
    {
       "Date":"2021-06-20",
@@ -117964,10 +118902,12 @@
       "Risk: Unknown":139.0,
       "Risk: Work":511.0,
       "Unknown":0.0,
+      "Vac Given":91879.0,
       "Vac Given 1":39947.0,
       "Vac Given 1 Cum":5526039.0,
       "Vac Given 2":51932.0,
-      "Vac Given 2 Cum":2153018.0
+      "Vac Given 2 Cum":2153018.0,
+      "Vac Given Cum":7679057.0
    },
    {
       "Date":"2021-06-21",
@@ -118215,10 +119155,12 @@
       "Risk: Unknown":118.0,
       "Risk: Work":613.0,
       "Unknown":0.0,
+      "Vac Given":227639.0,
       "Vac Given 1":152809.0,
       "Vac Given 1 Cum":5678848.0,
       "Vac Given 2":74830.0,
-      "Vac Given 2 Cum":2227848.0
+      "Vac Given 2 Cum":2227848.0,
+      "Vac Given Cum":7906696.0
    },
    {
       "Date":"2021-06-22",
@@ -118466,10 +119408,12 @@
       "Risk: Unknown":288.0,
       "Risk: Work":1050.0,
       "Unknown":0.0,
+      "Vac Given":241639.0,
       "Vac Given 1":165673.0,
       "Vac Given 1 Cum":5844521.0,
       "Vac Given 2":75966.0,
-      "Vac Given 2 Cum":2303814.0
+      "Vac Given 2 Cum":2303814.0,
+      "Vac Given Cum":8148335.0
    },
    {
       "Date":"2021-06-23",
@@ -118717,10 +119661,12 @@
       "Risk: Unknown":303.0,
       "Risk: Work":423.0,
       "Unknown":0.0,
+      "Vac Given":251985.0,
       "Vac Given 1":172903.0,
       "Vac Given 1 Cum":6017424.0,
       "Vac Given 2":79082.0,
-      "Vac Given 2 Cum":2382896.0
+      "Vac Given 2 Cum":2382896.0,
+      "Vac Given Cum":8400320.0
    },
    {
       "Date":"2021-06-24",
@@ -118968,10 +119914,12 @@
       "Risk: Unknown":506.0,
       "Risk: Work":302.0,
       "Unknown":0.0,
+      "Vac Given":257103.0,
       "Vac Given 1":188929.0,
       "Vac Given 1 Cum":6206353.0,
       "Vac Given 2":68174.0,
-      "Vac Given 2 Cum":2451070.0
+      "Vac Given 2 Cum":2451070.0,
+      "Vac Given Cum":8657423.0
    },
    {
       "Date":"2021-06-25",
@@ -119219,10 +120167,12 @@
       "Risk: Unknown":324.0,
       "Risk: Work":392.0,
       "Unknown":0.0,
+      "Vac Given":324055.0,
       "Vac Given 1":228955.0,
       "Vac Given 1 Cum":6435308.0,
       "Vac Given 2":95100.0,
-      "Vac Given 2 Cum":2546170.0
+      "Vac Given 2 Cum":2546170.0,
+      "Vac Given Cum":8981478.0
    },
    {
       "Date":"2021-06-26",
@@ -119470,10 +120420,12 @@
       "Risk: Unknown":466.0,
       "Risk: Work":397.0,
       "Unknown":0.0,
+      "Vac Given":74075.0,
       "Vac Given 1":40930.0,
       "Vac Given 1 Cum":6475826.0,
       "Vac Given 2":33145.0,
-      "Vac Given 2 Cum":2579315.0
+      "Vac Given 2 Cum":2579315.0,
+      "Vac Given Cum":9055141.0
    },
    {
       "Date":"2021-06-27",
@@ -119721,10 +120673,12 @@
       "Risk: Unknown":264.0,
       "Risk: Work":567.0,
       "Unknown":0.0,
+      "Vac Given":93577.0,
       "Vac Given 1":63230.0,
       "Vac Given 1 Cum":6537851.0,
       "Vac Given 2":30347.0,
-      "Vac Given 2 Cum":2609661.0
+      "Vac Given 2 Cum":2609661.0,
+      "Vac Given Cum":9147512.0
    },
    {
       "Date":"2021-06-28",
@@ -119972,10 +120926,12 @@
       "Risk: Unknown":637.0,
       "Risk: Work":618.0,
       "Unknown":10.0,
+      "Vac Given":271534.0,
       "Vac Given 1":185261.0,
       "Vac Given 1 Cum":6721038.0,
       "Vac Given 2":86273.0,
-      "Vac Given 2 Cum":2695934.0
+      "Vac Given 2 Cum":2695934.0,
+      "Vac Given Cum":9416972.0
    },
    {
       "Date":"2021-06-29",
@@ -120223,9 +121179,11 @@
       "Risk: Unknown":null,
       "Risk: Work":null,
       "Unknown":null,
+      "Vac Given":null,
       "Vac Given 1":null,
       "Vac Given 1 Cum":null,
       "Vac Given 2":null,
-      "Vac Given 2 Cum":null
+      "Vac Given 2 Cum":null,
+      "Vac Given Cum":null
    }
 ]
