@@ -5894,5 +5894,82 @@
       "Tests Private":24897.0,
       "Pos Public":2046.0,
       "Tests Public":36475.0
+   },
+   {
+      "Date":"2021-06-20",
+      "% Detection":7.54016775,
+      "% Detection Private":9.2639525479,
+      "Pos":3515.0,
+      "Pos Private":1718.0,
+      "Tests":46617.0,
+      "Tests Private":18545.0,
+      "Pos Public":1797.0,
+      "Tests Public":28072.0
+   },
+   {
+      "Date":"2021-06-21",
+      "% Detection":7.4114858433,
+      "% Detection Private":8.3607963523,
+      "Pos":3971.0,
+      "Pos Private":1852.0,
+      "Tests":53579.0,
+      "Tests Private":22151.0,
+      "Pos Public":2119.0,
+      "Tests Public":31428.0
+   },
+   {
+      "Date":"2021-06-22",
+      "% Detection":6.3895945803,
+      "% Detection Private":7.8373051424,
+      "Pos":4829.0,
+      "Pos Private":2187.0,
+      "Tests":75576.0,
+      "Tests Private":27905.0,
+      "Pos Public":2642.0,
+      "Tests Public":47671.0
+   },
+   {
+      "Date":"2021-06-23",
+      "% Detection":6.9463724948,
+      "% Detection Private":8.1341313803,
+      "Pos":5154.0,
+      "Pos Private":2188.0,
+      "Tests":74197.0,
+      "Tests Private":26899.0,
+      "Pos Public":2966.0,
+      "Tests Public":47298.0
+   },
+   {
+      "Date":"2021-06-24",
+      "% Detection":6.9962420806,
+      "% Detection Private":8.4775199895,
+      "Pos":5157.0,
+      "Pos Private":2587.0,
+      "Tests":73711.0,
+      "Tests Private":30516.0,
+      "Pos Public":2570.0,
+      "Tests Public":43195.0
+   },
+   {
+      "Date":"2021-06-25",
+      "% Detection":6.6739195678,
+      "% Detection Private":7.9369887913,
+      "Pos":5337.0,
+      "Pos Private":2620.0,
+      "Tests":79968.0,
+      "Tests Private":33010.0,
+      "Pos Public":2717.0,
+      "Tests Public":46958.0
+   },
+   {
+      "Date":"2021-06-26",
+      "% Detection":7.4418816527,
+      "% Detection Private":9.1928067006,
+      "Pos":4901.0,
+      "Pos Private":2239.0,
+      "Tests":65857.0,
+      "Tests Private":24356.0,
+      "Pos Public":2662.0,
+      "Tests Public":41501.0
    }
 ]
