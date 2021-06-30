@@ -147,22 +147,30 @@ TLDR; Maybe but it's hard to tell. 3rd Wave tests do seem to max out at 75k/day 
 
 [[tests_2.png]]
 
-Together with hospital/proactive testing logistics and lab throughput there are multiple places there could be a bottleneck. Budget put towards free tests could be another constraint. MOPH gives a list of labs used for PCR covid tests but not the capacity of each. 
+If there are many possible limits
+- Lab testing throughput
+  - MOPH gives a list of labs used for PCR covid tests but not the capacity of each.
+- Swabs or other resources needed for testing
+- Hospital/testing location throughput
+- Bed capacity - due to compulsory hospitalisation some hospitals might limit testing because they can't take more patients. There is some anecdotal evidence for this
+- some daily budget for tests?
 
-If there was a testing capacity problem you might expect to see
+
+If there was a testing capacity problem, and there is some prioritisation/bias of testing more symptomatic cases, then you would expect to see:
+
 - Positive rate increase
    - Assumes those more at risk are more likely to be prioritised
-   - it did increase but stayed below 4% which still seems a reasonable number
+   - [[ positivity_2.png ]]
 - Different positive rate between private and public hospitals
    - Assumes private hospitals will test lower risk people so private positive rate would be lower
    - Positive rate between private and public labs is almost the same in the 3rd wave. However it's unclear if public hospitals can use private labs
 - death trends to not match case trends
    - [[ cases_infections_estimate_2.png ]]
-   - This infections estimate is almost the same curve as the deaths. This curve matches the cases reasonably well (though obviously higher). 
-   - This does assume there is not a lot of deaths that go untested and that an critical patients aren't more likely to get tested.
+   - This does assume there is not a lot of deaths that go untested and that critical patients aren't more likely to get tested.
 - change in ratio of symptomatic/asymptomatic cases
-   - If testing is prioritised based on symptoms (either deliberately or because symptomatic people are more motivated to get tested) then you'd expect to see the proportion of asymptmatic cases to go up.
+   - If testing is prioritised based on symptoms (either deliberately or because symptomatic people are more motivated to get tested) then you'd expect to see the proportion of asymptomatic cases to go up.
    - Unfortunately this data is no longer available in reports I've found so far.
+   - [[ cases_sym_3.png ]]
 
 Note: it's possible that queuing could make it random who gets tested or even disincentivize sick and elderly. In this case it would be hard to tell as positive rate and other data would look the same, esp. if suspected deaths from covid are not routinely tested.
 
@@ -171,7 +179,7 @@ Note: it's possible that queuing could make it random who gets tested or even di
 
 Private hospitals do put limits on free tests e.g. [BangkokHospital limits free tests to 50/day](https://www.bangkokhospital.com/en/package/covid-19-testing-package) and by appointment only which implies it's based on first in first served, not based on risk.
 
-- TODO: plot testing rates of top public hospitals to see if they reach a limit taken up by others.
+- TODO: plot testing rates of top public hospitals to see if they reach a limits.
 
 # Is there a reluctance to get tested?
 
