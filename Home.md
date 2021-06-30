@@ -164,9 +164,10 @@ If there was a testing capacity problem, and there is some prioritisation/bias o
 - Different positive rate between private and public hospitals
    - Assumes private hospitals will test lower risk people so private positive rate would be lower
    - Positive rate between private and public labs is almost the same in the 3rd wave. However it's unclear if public hospitals can use private labs
-- death trends to not match case trends
+- Death trends to not match case trends
+   - This plot isn't deaths but deaths adjusted by IFR per province and backshifted, but the curve is similar to deaths. The assumption is that deaths are more accurate than cases at showing the true trends with infections
    - [[ cases_infections_estimate_2.png ]]
-   - This does assume there is not a lot of deaths that go untested and that critical patients aren't more likely to get tested.
+   - There are a lot of assumptions with this however. One is that suspected covid deaths are counted/tested even if they died outside of hospital or without being tested before death. If the only covid deaths are those that got tested ahead of time and those people who die aren't any more likely to get tested than anyone else then then the curves would be the same.
 - change in ratio of symptomatic/asymptomatic cases
    - If testing is prioritised based on symptoms (either deliberately or because symptomatic people are more motivated to get tested) then you'd expect to see the proportion of asymptomatic cases to go up.
    - Unfortunately this data is no longer available in reports I've found so far.
