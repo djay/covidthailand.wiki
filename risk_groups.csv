@@ -1,30 +1,30 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,90985
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,33565
-ทัณฑสถาน/เรือนจำ,Prison,33287
-อยู่ระหว่างการสอบสวน,Investigating,31116
-สถานที่ทำงาน,Work,21922
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,93474
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,35134
+ทัณฑสถาน/เรือนจำ,Prison,33326
+อยู่ระหว่างการสอบสวน,Investigating,31533
+สถานที่ทำงาน,Work,22187
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,11031
-อื่นๆ,Unknown,10814
+อื่นๆ,Unknown,11299
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,11232
 สถานบันเทิง,Entertainment,4753
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2498
-ระบุไม่ได้,Unknown,2244
+ระบุไม่ได้,Unknown,2627
+State Quarantine,Imported,2502
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1197
 Cluster ผับ Thonglor,Entertainment,1093
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1048
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,971
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1069
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,991
 Cluster เรือนจำกลางคลองเปรม,Prison,894
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,709
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,572
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,581
 Cluster ตลาดพรพัฒน์,Community,559
-ตรวจก่อนทำหัตถการ,Unknown,489
+ตรวจก่อนทำหัตถการ,Unknown,495
 Cluster ระยอง,Community,482
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
-ปอดอักเสบ (Pneumonia),Pneumonia,349
+ปอดอักเสบ (Pneumonia),Pneumonia,355
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,194
@@ -34,7 +34,7 @@ ACF สีลม,Entertainment,110
 พิธีกรรมทางศาสนา,Community,107
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 Cluster ตลาดนนทบุรี,Community,85
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,80
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,82
 Cluster ทัณฑสถานหญิงกลาง,Prison,78
 Cluster จันทบุรี,Entertainment,75
 Cluster บ่อนไก่อ่างทอง,Entertainment,69
