@@ -225,7 +225,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-17",
@@ -453,7 +453,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-22",
@@ -681,7 +681,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-24",
@@ -909,7 +909,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-25",
@@ -1137,7 +1137,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-26",
@@ -1365,7 +1365,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-28",
@@ -1593,7 +1593,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-01-31",
@@ -1821,7 +1821,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-04",
@@ -2049,7 +2049,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-08",
@@ -2277,7 +2277,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-11",
@@ -2505,7 +2505,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-15",
@@ -2733,7 +2733,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-17",
@@ -2961,7 +2961,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-25",
@@ -3189,7 +3189,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-26",
@@ -3417,7 +3417,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-28",
@@ -3645,7 +3645,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-02-29",
@@ -3873,7 +3873,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-02",
@@ -4101,7 +4101,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-05",
@@ -4329,7 +4329,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-06",
@@ -4557,7 +4557,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-07",
@@ -4785,7 +4785,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-10",
@@ -5013,7 +5013,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-11",
@@ -5241,7 +5241,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-12",
@@ -5469,7 +5469,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-13",
@@ -5697,7 +5697,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-14",
@@ -5925,7 +5925,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-15",
@@ -6153,7 +6153,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-16",
@@ -6381,7 +6381,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-17",
@@ -6609,7 +6609,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-18",
@@ -6837,7 +6837,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-19",
@@ -7065,7 +7065,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-20",
@@ -7293,7 +7293,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-21",
@@ -7521,7 +7521,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-22",
@@ -7749,7 +7749,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-23",
@@ -7977,7 +7977,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-24",
@@ -8205,7 +8205,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-25",
@@ -8433,7 +8433,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-26",
@@ -8661,7 +8661,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-27",
@@ -8889,7 +8889,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-28",
@@ -9117,7 +9117,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-29",
@@ -9345,7 +9345,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-30",
@@ -9573,7 +9573,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-03-31",
@@ -9801,7 +9801,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-01",
@@ -10029,7 +10029,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-02",
@@ -10257,7 +10257,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-03",
@@ -10485,7 +10485,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-04",
@@ -10713,7 +10713,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-05",
@@ -10941,7 +10941,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-06",
@@ -11169,7 +11169,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-07",
@@ -11397,7 +11397,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-08",
@@ -11625,7 +11625,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-09",
@@ -11853,7 +11853,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-10",
@@ -12081,7 +12081,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-11",
@@ -12309,7 +12309,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-12",
@@ -12537,7 +12537,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-13",
@@ -12765,7 +12765,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-14",
@@ -12993,7 +12993,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-15",
@@ -13221,7 +13221,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-16",
@@ -13449,7 +13449,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-17",
@@ -13677,7 +13677,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-18",
@@ -13905,7 +13905,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-19",
@@ -14133,7 +14133,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-20",
@@ -14361,7 +14361,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-21",
@@ -14589,7 +14589,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-22",
@@ -14817,7 +14817,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-23",
@@ -15045,7 +15045,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-24",
@@ -15273,7 +15273,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-25",
@@ -15501,7 +15501,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-26",
@@ -15729,7 +15729,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-27",
@@ -15957,7 +15957,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-28",
@@ -16185,7 +16185,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-29",
@@ -16413,7 +16413,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-04-30",
@@ -16641,7 +16641,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-01",
@@ -16869,7 +16869,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-02",
@@ -17097,7 +17097,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-03",
@@ -17325,7 +17325,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-04",
@@ -17553,7 +17553,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-05",
@@ -17781,7 +17781,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-06",
@@ -18009,7 +18009,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-07",
@@ -18237,7 +18237,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-08",
@@ -18465,7 +18465,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-09",
@@ -18693,7 +18693,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-10",
@@ -18921,7 +18921,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-11",
@@ -19149,7 +19149,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-12",
@@ -19377,7 +19377,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-14",
@@ -19605,7 +19605,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-15",
@@ -19833,7 +19833,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-17",
@@ -20061,7 +20061,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-18",
@@ -20289,7 +20289,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-19",
@@ -20517,7 +20517,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-20",
@@ -20745,7 +20745,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-21",
@@ -20973,7 +20973,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-23",
@@ -21201,7 +21201,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-25",
@@ -21429,7 +21429,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-26",
@@ -21657,7 +21657,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-27",
@@ -21885,7 +21885,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-28",
@@ -22113,7 +22113,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-29",
@@ -22341,7 +22341,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-30",
@@ -22569,7 +22569,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-05-31",
@@ -22797,7 +22797,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-01",
@@ -23025,7 +23025,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-02",
@@ -23253,7 +23253,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-03",
@@ -23481,7 +23481,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-04",
@@ -23709,7 +23709,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-05",
@@ -23937,7 +23937,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-06",
@@ -24165,7 +24165,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-07",
@@ -24393,7 +24393,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-08",
@@ -24621,7 +24621,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-09",
@@ -24849,7 +24849,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-10",
@@ -25077,7 +25077,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-12",
@@ -25305,7 +25305,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-13",
@@ -25533,7 +25533,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-14",
@@ -25761,7 +25761,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-18",
@@ -25989,7 +25989,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-19",
@@ -26217,7 +26217,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-20",
@@ -26445,7 +26445,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-21",
@@ -26673,7 +26673,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-22",
@@ -26901,7 +26901,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-23",
@@ -27129,7 +27129,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-24",
@@ -27357,7 +27357,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-26",
@@ -27585,7 +27585,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-29",
@@ -27813,7 +27813,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-06-30",
@@ -28041,7 +28041,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-02",
@@ -28269,7 +28269,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-03",
@@ -28497,7 +28497,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-04",
@@ -28725,7 +28725,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-05",
@@ -28953,7 +28953,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-06",
@@ -29181,7 +29181,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-08",
@@ -29409,7 +29409,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-09",
@@ -29637,7 +29637,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-11",
@@ -29865,7 +29865,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-12",
@@ -30093,7 +30093,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-13",
@@ -30321,7 +30321,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-14",
@@ -30549,7 +30549,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-15",
@@ -30777,7 +30777,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-16",
@@ -31005,7 +31005,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-17",
@@ -31233,7 +31233,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-18",
@@ -31461,7 +31461,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-19",
@@ -31689,7 +31689,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-20",
@@ -31917,7 +31917,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-21",
@@ -32145,7 +32145,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-22",
@@ -32373,7 +32373,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-23",
@@ -32601,7 +32601,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-24",
@@ -32829,7 +32829,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-25",
@@ -33057,7 +33057,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-26",
@@ -33285,7 +33285,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-27",
@@ -33513,7 +33513,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-28",
@@ -33741,7 +33741,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-29",
@@ -33969,7 +33969,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-30",
@@ -34197,7 +34197,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-07-31",
@@ -34425,7 +34425,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-01",
@@ -34653,7 +34653,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-02",
@@ -34881,7 +34881,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-03",
@@ -35109,7 +35109,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-04",
@@ -35337,7 +35337,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-05",
@@ -35565,7 +35565,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-06",
@@ -35793,7 +35793,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-07",
@@ -36021,7 +36021,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-08",
@@ -36249,7 +36249,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-09",
@@ -36477,7 +36477,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-12",
@@ -36705,7 +36705,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-13",
@@ -36933,7 +36933,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-14",
@@ -37161,7 +37161,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-16",
@@ -37389,7 +37389,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-17",
@@ -37617,7 +37617,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-18",
@@ -37845,7 +37845,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-19",
@@ -38073,7 +38073,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-20",
@@ -38301,7 +38301,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-21",
@@ -38529,7 +38529,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-23",
@@ -38757,7 +38757,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-24",
@@ -38985,7 +38985,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-25",
@@ -39213,7 +39213,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-26",
@@ -39441,7 +39441,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-27",
@@ -39669,7 +39669,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-28",
@@ -39897,7 +39897,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-29",
@@ -40125,7 +40125,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-08-31",
@@ -40353,7 +40353,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-01",
@@ -40581,7 +40581,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-02",
@@ -40809,7 +40809,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-03",
@@ -41037,7 +41037,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-04",
@@ -41265,7 +41265,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-05",
@@ -41493,7 +41493,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-06",
@@ -41721,7 +41721,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-07",
@@ -41949,7 +41949,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-08",
@@ -42177,7 +42177,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-09",
@@ -42405,7 +42405,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-10",
@@ -42633,7 +42633,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-11",
@@ -42861,7 +42861,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-12",
@@ -43089,7 +43089,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-13",
@@ -43317,7 +43317,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-14",
@@ -43545,7 +43545,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-15",
@@ -43773,7 +43773,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-16",
@@ -44001,7 +44001,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-18",
@@ -44229,7 +44229,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-19",
@@ -44457,7 +44457,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-20",
@@ -44685,7 +44685,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-22",
@@ -44913,7 +44913,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-23",
@@ -45141,7 +45141,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-24",
@@ -45369,7 +45369,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-25",
@@ -45597,7 +45597,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-26",
@@ -45825,7 +45825,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-27",
@@ -46053,7 +46053,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-28",
@@ -46281,7 +46281,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-29",
@@ -46509,7 +46509,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-09-30",
@@ -46737,7 +46737,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-01",
@@ -46965,7 +46965,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-02",
@@ -47193,7 +47193,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-03",
@@ -47421,7 +47421,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-04",
@@ -47649,7 +47649,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-05",
@@ -47877,7 +47877,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-06",
@@ -48105,7 +48105,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-07",
@@ -48333,7 +48333,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-08",
@@ -48561,7 +48561,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-09",
@@ -48789,7 +48789,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-10",
@@ -49017,7 +49017,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-11",
@@ -49245,7 +49245,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-12",
@@ -49473,7 +49473,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-13",
@@ -49701,7 +49701,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-14",
@@ -49929,7 +49929,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-15",
@@ -50157,7 +50157,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-16",
@@ -50385,7 +50385,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-17",
@@ -50613,7 +50613,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-18",
@@ -50841,7 +50841,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-19",
@@ -51069,7 +51069,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-20",
@@ -51297,7 +51297,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-21",
@@ -51525,7 +51525,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-22",
@@ -51753,7 +51753,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-23",
@@ -51981,7 +51981,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-24",
@@ -52209,7 +52209,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-25",
@@ -52437,7 +52437,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-26",
@@ -52665,7 +52665,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-27",
@@ -52893,7 +52893,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-28",
@@ -53121,7 +53121,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-29",
@@ -53349,7 +53349,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-30",
@@ -53577,7 +53577,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-10-31",
@@ -53805,7 +53805,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-01",
@@ -54033,7 +54033,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-02",
@@ -54261,7 +54261,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-03",
@@ -54489,7 +54489,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-04",
@@ -54717,7 +54717,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-05",
@@ -54945,7 +54945,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-06",
@@ -55173,7 +55173,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-07",
@@ -55401,7 +55401,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-08",
@@ -55629,7 +55629,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-09",
@@ -55857,7 +55857,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-10",
@@ -56085,7 +56085,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-11",
@@ -56313,7 +56313,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-12",
@@ -56541,7 +56541,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-13",
@@ -56769,7 +56769,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-14",
@@ -56997,7 +56997,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-15",
@@ -57225,7 +57225,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-16",
@@ -57453,7 +57453,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-17",
@@ -57681,7 +57681,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-18",
@@ -57909,7 +57909,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-19",
@@ -58137,7 +58137,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-20",
@@ -58365,7 +58365,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-21",
@@ -58593,7 +58593,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-22",
@@ -58821,7 +58821,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-23",
@@ -59049,7 +59049,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-24",
@@ -59277,7 +59277,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-25",
@@ -59505,7 +59505,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-26",
@@ -59733,7 +59733,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-27",
@@ -59961,7 +59961,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-28",
@@ -60189,7 +60189,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-29",
@@ -60417,7 +60417,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-11-30",
@@ -60645,7 +60645,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-01",
@@ -60873,7 +60873,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-02",
@@ -61101,7 +61101,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-03",
@@ -61329,7 +61329,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-04",
@@ -61557,7 +61557,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-05",
@@ -61785,7 +61785,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-06",
@@ -62013,7 +62013,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-07",
@@ -62241,7 +62241,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-08",
@@ -62469,7 +62469,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-09",
@@ -62697,7 +62697,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-10",
@@ -62925,7 +62925,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-11",
@@ -63153,7 +63153,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-12",
@@ -63381,7 +63381,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-13",
@@ -63609,7 +63609,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-14",
@@ -63837,7 +63837,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-15",
@@ -64065,7 +64065,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-16",
@@ -64293,7 +64293,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-17",
@@ -64521,7 +64521,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-18",
@@ -64749,7 +64749,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-19",
@@ -64977,7 +64977,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-20",
@@ -65205,7 +65205,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-21",
@@ -65433,7 +65433,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-22",
@@ -65661,7 +65661,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-23",
@@ -65889,7 +65889,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-24",
@@ -66117,7 +66117,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-25",
@@ -66345,7 +66345,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":1.0
+      "Unknown":1
    },
    {
       "Date":"2020-12-26",
@@ -66573,7 +66573,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-27",
@@ -66801,7 +66801,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-28",
@@ -67029,7 +67029,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-29",
@@ -67257,7 +67257,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-30",
@@ -67485,7 +67485,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2020-12-31",
@@ -67713,7 +67713,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-01",
@@ -67941,7 +67941,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-02",
@@ -68169,7 +68169,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-03",
@@ -68397,7 +68397,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-04",
@@ -68625,7 +68625,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-05",
@@ -68853,7 +68853,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-06",
@@ -69081,7 +69081,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-07",
@@ -69309,7 +69309,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-08",
@@ -69537,7 +69537,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-09",
@@ -69765,7 +69765,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-10",
@@ -69993,7 +69993,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-11",
@@ -70221,7 +70221,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-12",
@@ -70449,7 +70449,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-13",
@@ -70677,7 +70677,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-14",
@@ -70905,7 +70905,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-15",
@@ -71133,7 +71133,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-16",
@@ -71361,7 +71361,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-17",
@@ -71589,7 +71589,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-18",
@@ -71817,7 +71817,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-19",
@@ -72045,7 +72045,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-20",
@@ -72273,7 +72273,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-21",
@@ -72501,7 +72501,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-22",
@@ -72729,7 +72729,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-23",
@@ -72957,7 +72957,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-24",
@@ -73185,7 +73185,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-25",
@@ -73413,7 +73413,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-26",
@@ -73641,7 +73641,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-27",
@@ -73869,7 +73869,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-28",
@@ -74097,7 +74097,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-29",
@@ -74325,7 +74325,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-30",
@@ -74553,7 +74553,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-01-31",
@@ -74781,7 +74781,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-01",
@@ -75009,7 +75009,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-02",
@@ -75237,7 +75237,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-03",
@@ -75465,7 +75465,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-04",
@@ -75693,7 +75693,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-05",
@@ -75921,7 +75921,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-06",
@@ -76149,7 +76149,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-07",
@@ -76377,7 +76377,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-08",
@@ -76605,7 +76605,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-09",
@@ -76833,7 +76833,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-10",
@@ -77061,7 +77061,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-11",
@@ -77289,7 +77289,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-12",
@@ -77517,7 +77517,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-13",
@@ -77745,7 +77745,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-14",
@@ -77973,7 +77973,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-15",
@@ -78201,7 +78201,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-16",
@@ -78429,7 +78429,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-17",
@@ -78657,7 +78657,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-18",
@@ -78885,7 +78885,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-19",
@@ -79113,7 +79113,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-20",
@@ -79341,7 +79341,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-21",
@@ -79569,7 +79569,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-22",
@@ -79797,7 +79797,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-23",
@@ -80025,7 +80025,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-24",
@@ -80253,7 +80253,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-25",
@@ -80481,7 +80481,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-26",
@@ -80709,7 +80709,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-27",
@@ -80937,7 +80937,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-02-28",
@@ -81165,7 +81165,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-01",
@@ -81393,7 +81393,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-02",
@@ -81621,7 +81621,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-03",
@@ -81849,7 +81849,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-04",
@@ -82077,7 +82077,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-05",
@@ -82305,7 +82305,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-06",
@@ -82533,7 +82533,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-07",
@@ -82761,7 +82761,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-08",
@@ -82989,7 +82989,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-09",
@@ -83217,7 +83217,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-10",
@@ -83445,7 +83445,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-11",
@@ -83673,7 +83673,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-12",
@@ -83901,7 +83901,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-13",
@@ -84129,7 +84129,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-14",
@@ -84357,7 +84357,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-15",
@@ -84585,7 +84585,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-16",
@@ -84813,7 +84813,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-17",
@@ -85041,7 +85041,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-18",
@@ -85269,7 +85269,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-19",
@@ -85497,7 +85497,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-20",
@@ -85725,7 +85725,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-21",
@@ -85953,7 +85953,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-22",
@@ -86181,7 +86181,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-23",
@@ -86409,7 +86409,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-24",
@@ -86637,7 +86637,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-25",
@@ -86865,7 +86865,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-26",
@@ -87093,7 +87093,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-27",
@@ -87321,7 +87321,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-28",
@@ -87549,7 +87549,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-29",
@@ -87777,7 +87777,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-30",
@@ -88005,7 +88005,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-03-31",
@@ -88233,7 +88233,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-01",
@@ -88461,7 +88461,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-02",
@@ -88689,7 +88689,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-03",
@@ -88917,7 +88917,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-04",
@@ -89145,7 +89145,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-05",
@@ -89373,7 +89373,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-06",
@@ -89601,7 +89601,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-07",
@@ -89829,7 +89829,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-08",
@@ -90057,7 +90057,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-09",
@@ -90285,7 +90285,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-10",
@@ -90513,7 +90513,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-11",
@@ -90741,7 +90741,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-12",
@@ -90969,7 +90969,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-13",
@@ -91197,7 +91197,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-14",
@@ -91425,7 +91425,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-15",
@@ -91653,7 +91653,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-16",
@@ -91881,7 +91881,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-17",
@@ -92109,7 +92109,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-18",
@@ -92337,7 +92337,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":1.0
+      "Unknown":1
    },
    {
       "Date":"2021-04-19",
@@ -92565,7 +92565,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":2.0
+      "Unknown":2
    },
    {
       "Date":"2021-04-20",
@@ -92793,7 +92793,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-21",
@@ -93021,7 +93021,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-22",
@@ -93249,7 +93249,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-23",
@@ -93477,7 +93477,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-24",
@@ -93705,7 +93705,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-25",
@@ -93933,7 +93933,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-26",
@@ -94161,7 +94161,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-27",
@@ -94389,7 +94389,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-28",
@@ -94617,7 +94617,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-29",
@@ -94845,7 +94845,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-04-30",
@@ -95073,7 +95073,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-01",
@@ -95301,7 +95301,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-02",
@@ -95529,7 +95529,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-03",
@@ -95757,7 +95757,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-04",
@@ -95985,7 +95985,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-05",
@@ -96213,7 +96213,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-06",
@@ -96441,7 +96441,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-07",
@@ -96669,7 +96669,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-08",
@@ -96897,7 +96897,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-09",
@@ -97125,7 +97125,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-10",
@@ -97353,7 +97353,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-11",
@@ -97581,7 +97581,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-12",
@@ -97809,7 +97809,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":2.0
+      "Unknown":2
    },
    {
       "Date":"2021-05-13",
@@ -98037,7 +98037,7 @@
       "Deaths Area 9":4.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":2.0
+      "Unknown":2
    },
    {
       "Date":"2021-05-14",
@@ -98265,7 +98265,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-15",
@@ -98493,7 +98493,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-16",
@@ -98721,7 +98721,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-17",
@@ -98949,7 +98949,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-18",
@@ -99177,7 +99177,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-19",
@@ -99405,7 +99405,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-20",
@@ -99633,7 +99633,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-21",
@@ -99861,7 +99861,7 @@
       "Deaths Area 9":2.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-22",
@@ -100089,7 +100089,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-23",
@@ -100317,7 +100317,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-24",
@@ -100545,7 +100545,7 @@
       "Deaths Area 9":5.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-25",
@@ -100773,7 +100773,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-26",
@@ -101001,7 +101001,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-27",
@@ -101229,7 +101229,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-28",
@@ -101457,7 +101457,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":2.0,
       "Deaths Unknown":null,
-      "Unknown":1.0
+      "Unknown":1
    },
    {
       "Date":"2021-05-29",
@@ -101685,7 +101685,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-30",
@@ -101913,7 +101913,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-05-31",
@@ -102141,7 +102141,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-01",
@@ -102369,7 +102369,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-02",
@@ -102597,7 +102597,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-03",
@@ -102825,7 +102825,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-04",
@@ -103053,7 +103053,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-05",
@@ -103281,7 +103281,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-06",
@@ -103509,7 +103509,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-07",
@@ -103737,7 +103737,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-08",
@@ -103965,7 +103965,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-09",
@@ -104193,7 +104193,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-10",
@@ -104421,7 +104421,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-11",
@@ -104649,7 +104649,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-12",
@@ -104877,7 +104877,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-13",
@@ -105105,7 +105105,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-14",
@@ -105333,7 +105333,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-15",
@@ -105561,7 +105561,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-16",
@@ -105789,7 +105789,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-17",
@@ -106017,7 +106017,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-18",
@@ -106245,7 +106245,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-19",
@@ -106473,7 +106473,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-20",
@@ -106701,7 +106701,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-21",
@@ -106929,7 +106929,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-22",
@@ -107157,7 +107157,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-23",
@@ -107385,7 +107385,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-24",
@@ -107613,7 +107613,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-25",
@@ -107841,7 +107841,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-26",
@@ -108069,7 +108069,7 @@
       "Deaths Area 9":2.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-27",
@@ -108297,7 +108297,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-28",
@@ -108525,7 +108525,7 @@
       "Deaths Area 9":2.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":10.0
+      "Unknown":10
    },
    {
       "Date":"2021-06-29",
@@ -108753,7 +108753,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-06-30",
@@ -108981,7 +108981,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-07-01",
@@ -109209,7 +109209,7 @@
       "Deaths Area 9":1.0,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-07-02",
@@ -109437,7 +109437,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":1.0
+      "Unknown":1
    },
    {
       "Date":"2021-07-03",
@@ -109665,7 +109665,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-07-04",
@@ -109893,7 +109893,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-07-05",
@@ -110121,7 +110121,7 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":0.0
+      "Unknown":0
    },
    {
       "Date":"2021-07-06",
@@ -110156,36 +110156,36 @@
       "Cases Proactive Area 9":null,
       "Cases Proactive Area Prison":null,
       "Cases Proactive Unknown":null,
-      "Cases Risk: Community":null,
+      "Cases Risk: Community":207.0,
       "Cases Risk: Community Area 1":null,
-      "Cases Risk: Community Area 10":null,
-      "Cases Risk: Community Area 11":null,
+      "Cases Risk: Community Area 10":7.0,
+      "Cases Risk: Community Area 11":4.0,
       "Cases Risk: Community Area 12":null,
-      "Cases Risk: Community Area 13":null,
+      "Cases Risk: Community Area 13":88.0,
       "Cases Risk: Community Area 2":null,
       "Cases Risk: Community Area 3":null,
-      "Cases Risk: Community Area 4":null,
-      "Cases Risk: Community Area 5":null,
-      "Cases Risk: Community Area 6":null,
+      "Cases Risk: Community Area 4":61.0,
+      "Cases Risk: Community Area 5":14.0,
+      "Cases Risk: Community Area 6":31.0,
       "Cases Risk: Community Area 7":null,
-      "Cases Risk: Community Area 8":null,
+      "Cases Risk: Community Area 8":2.0,
       "Cases Risk: Community Area 9":null,
       "Cases Risk: Community Area Prison":null,
       "Cases Risk: Community Unknown":null,
-      "Cases Risk: Contact":null,
-      "Cases Risk: Contact Area 1":null,
-      "Cases Risk: Contact Area 10":null,
-      "Cases Risk: Contact Area 11":null,
-      "Cases Risk: Contact Area 12":null,
-      "Cases Risk: Contact Area 13":null,
-      "Cases Risk: Contact Area 2":null,
-      "Cases Risk: Contact Area 3":null,
-      "Cases Risk: Contact Area 4":null,
-      "Cases Risk: Contact Area 5":null,
-      "Cases Risk: Contact Area 6":null,
-      "Cases Risk: Contact Area 7":null,
-      "Cases Risk: Contact Area 8":null,
-      "Cases Risk: Contact Area 9":null,
+      "Cases Risk: Contact":2124.0,
+      "Cases Risk: Contact Area 1":7.0,
+      "Cases Risk: Contact Area 10":11.0,
+      "Cases Risk: Contact Area 11":8.0,
+      "Cases Risk: Contact Area 12":455.0,
+      "Cases Risk: Contact Area 13":330.0,
+      "Cases Risk: Contact Area 2":79.0,
+      "Cases Risk: Contact Area 3":34.0,
+      "Cases Risk: Contact Area 4":559.0,
+      "Cases Risk: Contact Area 5":222.0,
+      "Cases Risk: Contact Area 6":354.0,
+      "Cases Risk: Contact Area 7":28.0,
+      "Cases Risk: Contact Area 8":28.0,
+      "Cases Risk: Contact Area 9":9.0,
       "Cases Risk: Contact Area Prison":null,
       "Cases Risk: Contact Unknown":null,
       "Cases Risk: Entertainment":null,
@@ -110204,15 +110204,15 @@
       "Cases Risk: Entertainment Area 9":null,
       "Cases Risk: Entertainment Area Prison":null,
       "Cases Risk: Entertainment Unknown":null,
-      "Cases Risk: Imported":null,
+      "Cases Risk: Imported":8.0,
       "Cases Risk: Imported Area 1":null,
       "Cases Risk: Imported Area 10":null,
       "Cases Risk: Imported Area 11":null,
-      "Cases Risk: Imported Area 12":null,
-      "Cases Risk: Imported Area 13":null,
-      "Cases Risk: Imported Area 2":null,
+      "Cases Risk: Imported Area 12":3.0,
+      "Cases Risk: Imported Area 13":1.0,
+      "Cases Risk: Imported Area 2":3.0,
       "Cases Risk: Imported Area 3":null,
-      "Cases Risk: Imported Area 4":null,
+      "Cases Risk: Imported Area 4":1.0,
       "Cases Risk: Imported Area 5":null,
       "Cases Risk: Imported Area 6":null,
       "Cases Risk: Imported Area 7":null,
@@ -110220,33 +110220,33 @@
       "Cases Risk: Imported Area 9":null,
       "Cases Risk: Imported Area Prison":null,
       "Cases Risk: Imported Unknown":null,
-      "Cases Risk: Investigating":null,
-      "Cases Risk: Investigating Area 1":null,
-      "Cases Risk: Investigating Area 10":null,
-      "Cases Risk: Investigating Area 11":null,
+      "Cases Risk: Investigating":708.0,
+      "Cases Risk: Investigating Area 1":15.0,
+      "Cases Risk: Investigating Area 10":2.0,
+      "Cases Risk: Investigating Area 11":15.0,
       "Cases Risk: Investigating Area 12":null,
-      "Cases Risk: Investigating Area 13":null,
-      "Cases Risk: Investigating Area 2":null,
-      "Cases Risk: Investigating Area 3":null,
-      "Cases Risk: Investigating Area 4":null,
-      "Cases Risk: Investigating Area 5":null,
-      "Cases Risk: Investigating Area 6":null,
-      "Cases Risk: Investigating Area 7":null,
-      "Cases Risk: Investigating Area 8":null,
-      "Cases Risk: Investigating Area 9":null,
+      "Cases Risk: Investigating Area 13":297.0,
+      "Cases Risk: Investigating Area 2":2.0,
+      "Cases Risk: Investigating Area 3":12.0,
+      "Cases Risk: Investigating Area 4":17.0,
+      "Cases Risk: Investigating Area 5":112.0,
+      "Cases Risk: Investigating Area 6":203.0,
+      "Cases Risk: Investigating Area 7":5.0,
+      "Cases Risk: Investigating Area 8":5.0,
+      "Cases Risk: Investigating Area 9":23.0,
       "Cases Risk: Investigating Area Prison":null,
       "Cases Risk: Investigating Unknown":null,
-      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Pneumonia":8.0,
       "Cases Risk: Pneumonia Area 1":null,
       "Cases Risk: Pneumonia Area 10":null,
       "Cases Risk: Pneumonia Area 11":null,
-      "Cases Risk: Pneumonia Area 12":null,
-      "Cases Risk: Pneumonia Area 13":null,
+      "Cases Risk: Pneumonia Area 12":3.0,
+      "Cases Risk: Pneumonia Area 13":1.0,
       "Cases Risk: Pneumonia Area 2":null,
       "Cases Risk: Pneumonia Area 3":null,
-      "Cases Risk: Pneumonia Area 4":null,
-      "Cases Risk: Pneumonia Area 5":null,
-      "Cases Risk: Pneumonia Area 6":null,
+      "Cases Risk: Pneumonia Area 4":2.0,
+      "Cases Risk: Pneumonia Area 5":1.0,
+      "Cases Risk: Pneumonia Area 6":1.0,
       "Cases Risk: Pneumonia Area 7":null,
       "Cases Risk: Pneumonia Area 8":null,
       "Cases Risk: Pneumonia Area 9":null,
@@ -110268,52 +110268,52 @@
       "Cases Risk: Prison Area 9":null,
       "Cases Risk: Prison Area Prison":null,
       "Cases Risk: Prison Unknown":null,
-      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Proactive Search":1297.0,
       "Cases Risk: Proactive Search Area 1":null,
-      "Cases Risk: Proactive Search Area 10":null,
-      "Cases Risk: Proactive Search Area 11":null,
-      "Cases Risk: Proactive Search Area 12":null,
-      "Cases Risk: Proactive Search Area 13":null,
-      "Cases Risk: Proactive Search Area 2":null,
-      "Cases Risk: Proactive Search Area 3":null,
-      "Cases Risk: Proactive Search Area 4":null,
-      "Cases Risk: Proactive Search Area 5":null,
-      "Cases Risk: Proactive Search Area 6":null,
-      "Cases Risk: Proactive Search Area 7":null,
-      "Cases Risk: Proactive Search Area 8":null,
+      "Cases Risk: Proactive Search Area 10":1.0,
+      "Cases Risk: Proactive Search Area 11":14.0,
+      "Cases Risk: Proactive Search Area 12":89.0,
+      "Cases Risk: Proactive Search Area 13":570.0,
+      "Cases Risk: Proactive Search Area 2":62.0,
+      "Cases Risk: Proactive Search Area 3":23.0,
+      "Cases Risk: Proactive Search Area 4":51.0,
+      "Cases Risk: Proactive Search Area 5":210.0,
+      "Cases Risk: Proactive Search Area 6":258.0,
+      "Cases Risk: Proactive Search Area 7":1.0,
+      "Cases Risk: Proactive Search Area 8":18.0,
       "Cases Risk: Proactive Search Area 9":null,
       "Cases Risk: Proactive Search Area Prison":null,
       "Cases Risk: Proactive Search Unknown":null,
-      "Cases Risk: Unknown":null,
-      "Cases Risk: Unknown Area 1":null,
-      "Cases Risk: Unknown Area 10":null,
-      "Cases Risk: Unknown Area 11":null,
-      "Cases Risk: Unknown Area 12":null,
-      "Cases Risk: Unknown Area 13":null,
+      "Cases Risk: Unknown":702.0,
+      "Cases Risk: Unknown Area 1":18.0,
+      "Cases Risk: Unknown Area 10":7.0,
+      "Cases Risk: Unknown Area 11":1.0,
+      "Cases Risk: Unknown Area 12":101.0,
+      "Cases Risk: Unknown Area 13":102.0,
       "Cases Risk: Unknown Area 2":null,
       "Cases Risk: Unknown Area 3":null,
-      "Cases Risk: Unknown Area 4":null,
-      "Cases Risk: Unknown Area 5":null,
-      "Cases Risk: Unknown Area 6":null,
-      "Cases Risk: Unknown Area 7":null,
-      "Cases Risk: Unknown Area 8":null,
-      "Cases Risk: Unknown Area 9":null,
+      "Cases Risk: Unknown Area 4":132.0,
+      "Cases Risk: Unknown Area 5":220.0,
+      "Cases Risk: Unknown Area 6":6.0,
+      "Cases Risk: Unknown Area 7":76.0,
+      "Cases Risk: Unknown Area 8":36.0,
+      "Cases Risk: Unknown Area 9":3.0,
       "Cases Risk: Unknown Area Prison":null,
       "Cases Risk: Unknown Unknown":null,
-      "Cases Risk: Work":null,
-      "Cases Risk: Work Area 1":null,
+      "Cases Risk: Work":180.0,
+      "Cases Risk: Work Area 1":1.0,
       "Cases Risk: Work Area 10":null,
       "Cases Risk: Work Area 11":null,
-      "Cases Risk: Work Area 12":null,
-      "Cases Risk: Work Area 13":null,
+      "Cases Risk: Work Area 12":1.0,
+      "Cases Risk: Work Area 13":130.0,
       "Cases Risk: Work Area 2":null,
       "Cases Risk: Work Area 3":null,
-      "Cases Risk: Work Area 4":null,
-      "Cases Risk: Work Area 5":null,
-      "Cases Risk: Work Area 6":null,
+      "Cases Risk: Work Area 4":14.0,
+      "Cases Risk: Work Area 5":8.0,
+      "Cases Risk: Work Area 6":25.0,
       "Cases Risk: Work Area 7":null,
       "Cases Risk: Work Area 8":null,
-      "Cases Risk: Work Area 9":null,
+      "Cases Risk: Work Area 9":1.0,
       "Cases Risk: Work Area Prison":null,
       "Cases Risk: Work Unknown":null,
       "Cases Unknown":null,
@@ -110349,6 +110349,6 @@
       "Deaths Area 9":null,
       "Deaths Area Prison":null,
       "Deaths Unknown":null,
-      "Unknown":null
+      "Unknown":0
    }
 ]
