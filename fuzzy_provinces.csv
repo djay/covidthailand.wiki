@@ -19,32 +19,32 @@ Province,ProvinceEn,count
 สระแกว,Sa Kaeo,27
 อุตรดิตถ,Uttaradit,27
 ลําพูน,Lamphun,27
-อางทอง,Ang Thong,27
-กําแพงเพชร,Kamphaeng Phet,27
-อํานาจเจริญ,Amnat Charoen,27
 ขอนแกน,Khon Kaen,27
+อางทอง,Ang Thong,27
+อํานาจเจริญ,Amnat Charoen,27
+กําแพงเพชร,Kamphaeng Phet,27
 กาฬสนิธุ์,Kalasin,22
 พระนครศรีอยธุยา,Phra Nakhon Si Ayutthaya,21
 สงิหบุ์รี,Sing Buri,20
 สพุรรณบุรี,Suphan Buri,20
+อุุดรธานี,Udon Thani,18
 ร้้อยเอ็ด,Roi Et,18
-สมุทรสงครำม,Samut Songkhram,17
 สมุทรปรำกำร,Samut Prakan,17
+สมุทรสงครำม,Samut Songkhram,17
 สมุทรสำคร,Samut Sakhon,17
 พิษณโุลก,Phitsanulok,16
 แมฮ่่องสอน,Mae Hong Son,14
 กรุงเทพมหำนคร,Bangkok,12
-สุรำษฎร์ธำนี,Surat Thani,11
 ปทุมธำนี,Pathum Thani,11
+สุรำษฎร์ธำนี,Surat Thani,11
 รำชบุรี,Ratchaburi,11
-พิจติร,Phichit,9
 จนัทบุรี,Chanthaburi,9
+พิจติร,Phichit,9
 กระบี,Krabi,8
 นนทบรุี,Nonthaburi,8
 ปราจนีบุรี,Prachinburi,8
 สุมทรสาคร,Samut Sakhon,8
 ชลบรุี,Chonburi,8
-อุุดรธานี,Udon Thani,8
 สุรนิทร์,Surin,7
 สุโขทยั,Sukhothai,7
 ปทมุธำนี,Pathum Thani,6
@@ -67,42 +67,43 @@ Province,ProvinceEn,count
 อุทยัธำนี,Uthai Thani,3
 อุบลรำชธำนี,Ubon Ratchathani,3
 อุตรดติถ์,Uttaradit,3
-มุกดำหำร,Mukdahan,3
+ยะลำ,Yala,3
+ฉะเชิงเทรำ,Chachoengsao,3
+พะเยำ,Phayao,3
 ลำปำง,Lampang,3
 บรุีรัมย์,Buriram,3
-ยะลำ,Yala,3
-น่ำน,Nan,3
-พังงำ,Phang Nga,3
 ปรำจีนบรุี,Prachinburi,3
-พะเยำ,Phayao,3
+ชัยนำท,Chai Nat,3
+น่ำน,Nan,3
 กำญจนบรุี,Kanchanaburi,3
 บงึกำฬ,Bueng Kan,3
-ฉะเชิงเทรำ,Chachoengsao,3
-ชัยนำท,Chai Nat,3
-นครศรธรรมาช,Nakhon Si Thammarat,2
-อำนำจเจรญิ,Amnat Charoen,2
-นาราธิวาส,Narathiwat,2
-นรำธิวำส,Narathiwat,2
-นนทุบรี,Nonthaburi,2
-ศีรษะเกษ,Sisaket,2
-นครรำชสีมำ,Nakhon Ratchasima,2
-กำฬสินธุ์,Kalasin,2
+มุกดำหำร,Mukdahan,3
+พังงำ,Phang Nga,3
 กาฬสิินธุ์,Kalasin,2
-เพรชบุรี,Phetchaburi,2
-เพรบุรี,Phetchaburi,2
-กาฬสินธุ์ุ์,Kalasin,2
+นรำธิวำส,Narathiwat,2
 กาญจนบรุี,Kanchanaburi,2
+กาฬสินธุ์ุ์,Kalasin,2
+อำนำจเจรญิ,Amnat Charoen,2
+อุดรธานีี,Udon Thani,2
+นาราธิวาส,Narathiwat,2
+นนทุบรี,Nonthaburi,2
+นครศรธรรมาช,Nakhon Si Thammarat,2
+นครรำชสีมำ,Nakhon Ratchasima,2
+เพรบุรี,Phetchaburi,2
+เพรชบุรี,Phetchaburi,2
 จังหวัดร้อยเอ็ด,Roi Et,2
+กำฬสินธุ์,Kalasin,2
+ศีรษะเกษ,Sisaket,2
 บรุรีมัย์,Buriram,2
 ประจวบคีรขีันธ์,Prachuap Khiri Khan,2
 พระนครศีรอยุธยา,Phra Nakhon Si Ayutthaya,2
+ประจวบคีรีขันธื,Prachuap Khiri Khan,2
 ปราจีนบรุี,Prachinburi,2
 ราชบรุี,Ratchaburi,2
-สมุทรปาการ,Samut Prakan,2
 สุพรรณบรุี,Suphan Buri,2
 พระนครศรีอยุธนา,Phra Nakhon Si Ayutthaya,2
+สมุทรปาการ,Samut Prakan,2
 สิงหบ์รุี,Sing Buri,2
-ประจวบคีรีขันธื,Prachuap Khiri Khan,2
 สมุทสงคราม,Samut Songkhram,2
 Phangnga,Phang Nga,1
 KrungThepMahaNakhon,Bangkok,1
@@ -110,9 +111,9 @@ KrungThepMahaNakhon,Bangkok,1
 พระนครศรีอยุธยำ,Phra Nakhon Si Ayutthaya,1
 กำฬสนิธุ์,Kalasin,1
 สรุำษฎร์ธำนี,Surat Thani,1
+อำนำจเจริญ,Amnat Charoen,1
 สิงหบ์ุรี,Sing Buri,1
 นครศรีธรรมรำช,Nakhon Si Thammarat,1
 พทัลุง,Phatthalung,1
 พจิิตร,Phichit,1
-อำนำจเจริญ,Amnat Charoen,1
 BuengKan,Bueng Kan,1
