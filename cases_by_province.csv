@@ -10955,7 +10955,7 @@ Date,Province,Cases,Cases Proactive,Cases Risk: Community,Cases Risk: Contact,Ca
 2021-05-28,Phuket,2.0,,,2.0,,,,,,,,,,,11
 2021-05-28,Prachinburi,0.0,,,,,,,,,,,,,,6
 2021-05-28,Prachuap Khiri Khan,24.0,,1.0,10.0,,,,,,,6.0,,,,5
-2021-05-28,Prison,1294.0,,,,,1.0,,,,,,,,2.0,Prison
+2021-05-28,Prison,1294.0,,,,,,,,,,,,,2.0,Prison
 2021-05-28,Ranong,9.0,,,,,,,,,9.0,,,,,11
 2021-05-28,Ratchaburi,6.0,,1.0,5.0,,,,,,,1.0,,,,5
 2021-05-28,Rayong,1.0,,,1.0,,,,,,,3.0,,,,6
@@ -10979,6 +10979,7 @@ Date,Province,Cases,Cases Proactive,Cases Risk: Community,Cases Risk: Contact,Ca
 2021-05-28,Trat,0.0,,,,,,,,,,,,,,6
 2021-05-28,Ubon Ratchathani,1.0,,1.0,,,,,,,1.0,,,,,10
 2021-05-28,Udon Thani,6.0,,1.0,4.0,,,,,,,1.0,,,,8
+2021-05-28,Unknown,,,,,,1.0,,,,,,,,,Unknown
 2021-05-28,Uthai Thani,0.0,,,,,,,,,,,,,,3
 2021-05-28,Uttaradit,0.0,,,,,,,,,,,,,,2
 2021-05-28,Yala,4.0,,2.0,2.0,,,,,,1.0,,,,,12
