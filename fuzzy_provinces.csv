@@ -1,23 +1,24 @@
 Province,ProvinceEn,count
-สงขลา​,Songkhla,32
 เชียงใหม,Chiang Mai,32
+สงขลา​,Songkhla,32
+อุุดรธานี,Udon Thani,32
 สุราษฎรธานี,Surat Thani,31
 แมฮองสอน,Mae Hong Son,29
-กาฬสินธุ,Kalasin,28
-นาน,Nan,28
-หนองบัวลําภู,Nong Bua Lamphu,28
-ประจวบคีรีขันธ,Prachuap Khiri Khan,28
-เพชรบูรณ,Phetchabun,28
 แพร,Phrae,28
+กาฬสินธุ,Kalasin,28
+เพชรบูรณ,Phetchabun,28
+ประจวบคีรีขันธ,Prachuap Khiri Khan,28
 รอยเอ็ด,Roi Et,28
+หนองบัวลําภู,Nong Bua Lamphu,28
+นาน,Nan,28
 นครสวรรค,Nakhon Sawan,28
-อุทยัธานี,Uthai Thani,27
 ปตตานี,Pattani,27
-สุรินทร,Surin,27
-บุรีรัมย,Buriram,27
 สิงหบุรี,Sing Buri,27
 สระแกว,Sa Kaeo,27
+สุรินทร,Surin,27
+บุรีรัมย,Buriram,27
 อุตรดิตถ,Uttaradit,27
+อุทยัธานี,Uthai Thani,27
 ลําพูน,Lamphun,27
 ขอนแกน,Khon Kaen,27
 อางทอง,Ang Thong,27
@@ -27,46 +28,45 @@ Province,ProvinceEn,count
 พระนครศรีอยธุยา,Phra Nakhon Si Ayutthaya,21
 สงิหบุ์รี,Sing Buri,20
 สพุรรณบุรี,Suphan Buri,20
-อุุดรธานี,Udon Thani,18
 ร้้อยเอ็ด,Roi Et,18
 สมุทรปรำกำร,Samut Prakan,17
-สมุทรสงครำม,Samut Songkhram,17
 สมุทรสำคร,Samut Sakhon,17
+สมุทรสงครำม,Samut Songkhram,17
 พิษณโุลก,Phitsanulok,16
 แมฮ่่องสอน,Mae Hong Son,14
 กรุงเทพมหำนคร,Bangkok,12
 ปทุมธำนี,Pathum Thani,11
-สุรำษฎร์ธำนี,Surat Thani,11
 รำชบุรี,Ratchaburi,11
+สุรำษฎร์ธำนี,Surat Thani,11
 จนัทบุรี,Chanthaburi,9
 พิจติร,Phichit,9
-กระบี,Krabi,8
+สุมทรสาคร,Samut Sakhon,8
 นนทบรุี,Nonthaburi,8
 ปราจนีบุรี,Prachinburi,8
-สุมทรสาคร,Samut Sakhon,8
 ชลบรุี,Chonburi,8
+กระบี,Krabi,8
 สุรนิทร์,Surin,7
 สุโขทยั,Sukhothai,7
-ปทมุธำนี,Pathum Thani,6
 รำชบรุี,Ratchaburi,6
-ชัยภมูิ,Chaiyaphum,5
-อานาจเจรญิ,Amnat Charoen,5
-ลพบรุี,Lopburi,5
-แม่ฮอ่งสอน,Mae Hong Son,5
-จันทบรุี,Chanthaburi,5
-สุรำษฎรธ์ำนี,Surat Thani,5
-บุรรีมัย์,Buriram,5
+ปทมุธำนี,Pathum Thani,6
 สระบรุี,Saraburi,5
+แม่ฮอ่งสอน,Mae Hong Son,5
+ลพบรุี,Lopburi,5
+ชัยภมูิ,Chaiyaphum,5
 สิงหบุ์รี,Sing Buri,5
 ประจวบคีรขัีนธ์,Prachuap Khiri Khan,5
-หนองบวัลำภู,Nong Bua Lamphu,3
-อุดรธำนี,Udon Thani,3
+บุรรีมัย์,Buriram,5
+อานาจเจรญิ,Amnat Charoen,5
+จันทบรุี,Chanthaburi,5
+สุรำษฎรธ์ำนี,Surat Thani,5
+อุบลรำชธำนี,Ubon Ratchathani,3
 เชียงรำย,Chiang Rai,3
+หนองบวัลำภู,Nong Bua Lamphu,3
 สงิหบ์รุี,Sing Buri,3
+อุดรธำนี,Udon Thani,3
+อุตรดติถ์,Uttaradit,3
 อ่ำงทอง,Ang Thong,3
 อุทยัธำนี,Uthai Thani,3
-อุบลรำชธำนี,Ubon Ratchathani,3
-อุตรดติถ์,Uttaradit,3
 ยะลำ,Yala,3
 ฉะเชิงเทรำ,Chachoengsao,3
 พะเยำ,Phayao,3
