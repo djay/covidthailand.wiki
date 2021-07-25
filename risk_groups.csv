@@ -1,33 +1,33 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,165650
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,74106
-อยู่ระหว่างการสอบสวน,Investigating,55025
-อื่นๆ,Unknown,44383
-ทัณฑสถาน/เรือนจำ,Prison,38991
-สถานที่ทำงาน,Work,26550
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,177801
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,78050
+อยู่ระหว่างการสอบสวน,Investigating,59201
+อื่นๆ,Unknown,50674
+ทัณฑสถาน/เรือนจำ,Prison,40287
+สถานที่ทำงาน,Work,26909
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,14733
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,15562
 สถานบันเทิง,Entertainment,4753
-ระบุไม่ได้,Unknown,3717
+ระบุไม่ได้,Unknown,3920
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2682
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,1916
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1350
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1253
+State Quarantine,Imported,2691
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,2063
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1365
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1256
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,762
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,749
-ตรวจก่อนทำหัตถการ,Unknown,711
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,865
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,764
+ตรวจก่อนทำหัตถการ,Unknown,754
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
-ปอดอักเสบ (Pneumonia),Pneumonia,646
+ปอดอักเสบ (Pneumonia),Pneumonia,653
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Community,482
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,277
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,210
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,211
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
 ACF สีลม,Entertainment,110
@@ -50,11 +50,11 @@ Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 Cluster ทัณฑสถานโรงพยาบาลราชทัณฑ์,Prison,30
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,25
+Sandbox,Sandbox,24
 ACF รองเมือง,Entertainment,24
 Cluster มหาสารคาม,Entertainment,23
 Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
 ACF สนามกีฬาธูปะเตมีย์,Entertainment,23
-Sandbox,Sandbox,21
 สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,20
 Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
 สัมผัสใกล้ชิดผู้ป่วยยันยันก่อนหน้า,Contact,19
