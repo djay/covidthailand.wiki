@@ -1,24 +1,24 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,177801
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,78050
-อยู่ระหว่างการสอบสวน,Investigating,59201
-อื่นๆ,Unknown,50674
-ทัณฑสถาน/เรือนจำ,Prison,40287
-สถานที่ทำงาน,Work,26909
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,183668
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,81083
+อยู่ระหว่างการสอบสวน,Investigating,61465
+อื่นๆ,Unknown,53476
+ทัณฑสถาน/เรือนจำ,Prison,41331
+สถานที่ทำงาน,Work,27129
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,15562
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,15754
 สถานบันเทิง,Entertainment,4753
-ระบุไม่ได้,Unknown,3920
+ระบุไม่ได้,Unknown,4041
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2691
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,2063
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1365
+State Quarantine,Imported,2703
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,2091
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1377
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1256
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,865
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,873
+ตรวจก่อนทำหัตถการ,Unknown,765
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,764
-ตรวจก่อนทำหัตถการ,Unknown,754
 Cluster บางแค,Community,677
 Cluster คลองเตย,Community,671
 ปอดอักเสบ (Pneumonia),Pneumonia,653
@@ -26,15 +26,15 @@ Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Community,482
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
 Cluster ตลาดสี่มุมเมือง,Community,344
-สนามมวย,Entertainment,277
+สนามมวย,Entertainment,278
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,211
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
 ACF สีลม,Entertainment,110
 พิธีกรรมทางศาสนา,Community,109
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,86
 Cluster ตลาดนนทบุรี,Community,85
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,85
 Cluster ทัณฑสถานหญิงกลาง,Prison,78
 Cluster จันทบุรี,Entertainment,75
 Cluster โรงงาน QPP ประจวบฯ,Work,69
@@ -50,7 +50,7 @@ Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 Cluster ทัณฑสถานโรงพยาบาลราชทัณฑ์,Prison,30
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,25
-Sandbox,Sandbox,24
+Sandbox,Sandbox,25
 ACF รองเมือง,Entertainment,24
 Cluster มหาสารคาม,Entertainment,23
 Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
