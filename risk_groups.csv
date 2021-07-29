@@ -1,33 +1,33 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,188228
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,84542
-อยู่ระหว่างการสอบสวน,Investigating,63079
-อื่นๆ,Unknown,57117
-ทัณฑสถาน/เรือนจำ,Prison,41576
-สถานที่ทำงาน,Work,27368
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,194112
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,86442
+อยู่ระหว่างการสอบสวน,Investigating,65066
+อื่นๆ,Unknown,62543
+ทัณฑสถาน/เรือนจำ,Prison,41778
+สถานที่ทำงาน,Work,27732
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,15796
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,15931
+ระบุไม่ได้,Unknown,4802
 สถานบันเทิง,Entertainment,4753
-ระบุไม่ได้,Unknown,4247
 Cluster เรือนจำพิเศษกรุงเทพ,Prison,2836
-State Quarantine,Imported,2713
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,2146
+State Quarantine,Imported,2717
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,2198
 อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1393
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1262
 Cluster ผับ Thonglor,Entertainment,1093
 Cluster เรือนจำกลางคลองเปรม,Prison,894
 ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,886
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,778
-ตรวจก่อนทำหัตถการ,Unknown,770
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,783
+ตรวจก่อนทำหัตถการ,Unknown,780
 Cluster บางแค,Community,677
+ปอดอักเสบ (Pneumonia),Pneumonia,672
 Cluster คลองเตย,Community,671
-ปอดอักเสบ (Pneumonia),Pneumonia,664
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Community,482
 ศูนย์กักกัน ผู้ต้องกัก,Prison,454
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,278
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,218
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,219
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
 ACF สีลม,Entertainment,110
