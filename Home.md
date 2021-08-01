@@ -70,6 +70,16 @@ From the test data by area we can see which areas have more cases than public po
 ### Possible reasons why
 
 There are few possibilities
+- Maybe [Combinational pooled Testing](https://en.wikipedia.org/wiki/Group_testing#Combinatorial_group_testing) was sometimes used
+   - e.g. [Origami Assays](https://www.smarterbetter.design/origamiassays) can confirm/clear 600 patients with only 60 tests
+   - But would labs report single assay as a "positive test" or the result of how many were confirmed by the combinational approach?
+   - This would also drop the total number of tests performed also at times where this used used
+   - [News report from May 2020](https://news.thaipbs.or.th/content/291958?fbclid=IwAR1I30sETCxgg2yOCVr0c7Z3UVkOI4uvCkMJQ23ZjAM-OpbAf793OHxZlyA) says they use it for proactive tests
+   - Thailand doesn't appear on the list of [List of countries implementing pool testing strategy against COVID-19](https://en.wikipedia.org/wiki/List_of_countries_implementing_pool_testing_strategy_against_COVID-19)
+- Maybe double entry failures
+   - the system for reporting cases (co-ward) and reporting tests (co-lab) are two seperate system (TODO: reference)
+   - Delays or omissions might happen if there isn't a need to always enter both at the same time, for example payment 
+     for some kinds of tests might rely on entries in co-lab but others might not?
 - Maybe some Anit-body tests were used without PCR test confirmation afterwards
    - Reports seem to indicate some cases are "historical" which could mean antibody tests were used which would be unusual. 
    - The MOPH testing data seems to only be for PCR tests
@@ -88,11 +98,6 @@ There are few possibilities
 
 - Maybe Antigen tests were used without PCR test confirmation
    - No evidence rapid tests were used to confirm cases other than they are available and used by provinces for allowing travel in some circumstances.
-- Maybe [Combinational Group Testing](https://en.wikipedia.org/wiki/Group_testing#Combinatorial_group_testing) was sometimes used
-   - e.g. [Origami Assays](https://www.smarterbetter.design/origamiassays) can confirm/clear 600 patients with only 60 tests
-   - But would labs report single assay as a "positive test" or the result of how many were confirmed by the combinational approach?
-   - This would also drop the total number of tests performed also at times where this used used
-   - Thailand doesn't appear on the list of [List of countries implementing pool testing strategy against COVID-19](https://en.wikipedia.org/wiki/List_of_countries_implementing_pool_testing_strategy_against_COVID-19)
 - Maybe Simple [Group Testing](https://en.wikipedia.org/wiki/Group_testing) was used
    - This seems unlikely since a positive group result means further followup testing of each patient in the group.
    
