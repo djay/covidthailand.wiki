@@ -308106,7 +308106,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Amnat Charoen",
-      "Cases":null,
+      "Cases":60.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308119,13 +308119,13 @@
       "Cases Risk: Unknown":4.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"10"
    },
    {
       "Date":"2021-08-04",
       "Province":"Ang Thong",
-      "Cases":null,
+      "Cases":151.0,
       "Cases Proactive":null,
       "Cases Risk: Community":3.0,
       "Cases Risk: Contact":136.0,
@@ -308138,13 +308138,13 @@
       "Cases Risk: Unknown":2.0,
       "Cases Risk: Work":1.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":6.0,
       "Health District Number":"4"
    },
    {
       "Date":"2021-08-04",
       "Province":"Bangkok",
-      "Cases":null,
+      "Cases":4118.0,
       "Cases Proactive":null,
       "Cases Risk: Community":66.0,
       "Cases Risk: Contact":905.0,
@@ -308157,13 +308157,13 @@
       "Cases Risk: Unknown":1886.0,
       "Cases Risk: Work":91.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":92.0,
       "Health District Number":"13"
    },
    {
       "Date":"2021-08-04",
       "Province":"Bueng Kan",
-      "Cases":null,
+      "Cases":62.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308182,7 +308182,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Buriram",
-      "Cases":null,
+      "Cases":234.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":4.0,
@@ -308201,7 +308201,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Chachoengsao",
-      "Cases":null,
+      "Cases":556.0,
       "Cases Proactive":null,
       "Cases Risk: Community":5.0,
       "Cases Risk: Contact":362.0,
@@ -308214,13 +308214,13 @@
       "Cases Risk: Unknown":18.0,
       "Cases Risk: Work":8.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":3.0,
       "Health District Number":"6"
    },
    {
       "Date":"2021-08-04",
       "Province":"Chai Nat",
-      "Cases":null,
+      "Cases":75.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":38.0,
@@ -308239,7 +308239,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Chaiyaphum",
-      "Cases":null,
+      "Cases":136.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308258,7 +308258,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Chanthaburi",
-      "Cases":null,
+      "Cases":42.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":26.0,
@@ -308277,7 +308277,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Chiang Mai",
-      "Cases":null,
+      "Cases":66.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308296,7 +308296,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Chiang Rai",
-      "Cases":null,
+      "Cases":48.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":12.0,
@@ -308315,7 +308315,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Chonburi",
-      "Cases":null,
+      "Cases":1678.0,
       "Cases Proactive":null,
       "Cases Risk: Community":23.0,
       "Cases Risk: Contact":610.0,
@@ -308328,13 +308328,13 @@
       "Cases Risk: Unknown":59.0,
       "Cases Risk: Work":33.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":5.0,
       "Health District Number":"6"
    },
    {
       "Date":"2021-08-04",
       "Province":"Chumphon",
-      "Cases":null,
+      "Cases":142.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":44.0,
@@ -308353,7 +308353,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Kalasin",
-      "Cases":null,
+      "Cases":188.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -308366,13 +308366,13 @@
       "Cases Risk: Unknown":6.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":3.0,
       "Health District Number":"7"
    },
    {
       "Date":"2021-08-04",
       "Province":"Kamphaeng Phet",
-      "Cases":null,
+      "Cases":113.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":33.0,
@@ -308385,13 +308385,13 @@
       "Cases Risk: Unknown":63.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"3"
    },
    {
       "Date":"2021-08-04",
       "Province":"Kanchanaburi",
-      "Cases":null,
+      "Cases":218.0,
       "Cases Proactive":null,
       "Cases Risk: Community":2.0,
       "Cases Risk: Contact":82.0,
@@ -308410,7 +308410,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Khon Kaen",
-      "Cases":null,
+      "Cases":171.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":16.0,
@@ -308423,13 +308423,13 @@
       "Cases Risk: Unknown":64.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"7"
    },
    {
       "Date":"2021-08-04",
       "Province":"Krabi",
-      "Cases":null,
+      "Cases":17.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -308448,7 +308448,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Lampang",
-      "Cases":null,
+      "Cases":36.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308461,13 +308461,13 @@
       "Cases Risk: Unknown":38.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":2.0,
       "Health District Number":"1"
    },
    {
       "Date":"2021-08-04",
       "Province":"Lamphun",
-      "Cases":null,
+      "Cases":20.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -308486,7 +308486,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Loei",
-      "Cases":null,
+      "Cases":48.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308505,7 +308505,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Lopburi",
-      "Cases":null,
+      "Cases":108.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":119.0,
@@ -308524,7 +308524,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Mae Hong Son",
-      "Cases":null,
+      "Cases":13.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308543,7 +308543,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Maha Sarakham",
-      "Cases":null,
+      "Cases":300.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":2.0,
@@ -308562,7 +308562,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Mukdahan",
-      "Cases":null,
+      "Cases":52.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308575,13 +308575,13 @@
       "Cases Risk: Unknown":12.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"8"
    },
    {
       "Date":"2021-08-04",
       "Province":"Nakhon Nayok",
-      "Cases":null,
+      "Cases":249.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":239.0,
@@ -308600,7 +308600,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Nakhon Pathom",
-      "Cases":null,
+      "Cases":277.0,
       "Cases Proactive":null,
       "Cases Risk: Community":2.0,
       "Cases Risk: Contact":144.0,
@@ -308619,7 +308619,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Nakhon Phanom",
-      "Cases":null,
+      "Cases":115.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -308638,7 +308638,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Nakhon Ratchasima",
-      "Cases":null,
+      "Cases":456.0,
       "Cases Proactive":null,
       "Cases Risk: Community":1.0,
       "Cases Risk: Contact":9.0,
@@ -308651,13 +308651,13 @@
       "Cases Risk: Unknown":17.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":4.0,
       "Health District Number":"9"
    },
    {
       "Date":"2021-08-04",
       "Province":"Nakhon Sawan",
-      "Cases":null,
+      "Cases":179.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":43.0,
@@ -308670,13 +308670,13 @@
       "Cases Risk: Unknown":17.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":4.0,
       "Health District Number":"3"
    },
    {
       "Date":"2021-08-04",
       "Province":"Nakhon Si Thammarat",
-      "Cases":null,
+      "Cases":93.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":29.0,
@@ -308689,13 +308689,13 @@
       "Cases Risk: Unknown":45.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"11"
    },
    {
       "Date":"2021-08-04",
       "Province":"Nan",
-      "Cases":null,
+      "Cases":59.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":4.0,
@@ -308714,7 +308714,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Narathiwat",
-      "Cases":null,
+      "Cases":248.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":229.0,
@@ -308727,13 +308727,13 @@
       "Cases Risk: Unknown":14.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":3.0,
       "Health District Number":"12"
    },
    {
       "Date":"2021-08-04",
       "Province":"Nong Bua Lamphu",
-      "Cases":null,
+      "Cases":94.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -308752,7 +308752,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Nong Khai",
-      "Cases":null,
+      "Cases":41.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -308771,7 +308771,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Nonthaburi",
-      "Cases":null,
+      "Cases":908.0,
       "Cases Proactive":null,
       "Cases Risk: Community":11.0,
       "Cases Risk: Contact":421.0,
@@ -308784,13 +308784,13 @@
       "Cases Risk: Unknown":69.0,
       "Cases Risk: Work":12.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":5.0,
       "Health District Number":"4"
    },
    {
       "Date":"2021-08-04",
       "Province":"Pathum Thani",
-      "Cases":null,
+      "Cases":269.0,
       "Cases Proactive":null,
       "Cases Risk: Community":16.0,
       "Cases Risk: Contact":382.0,
@@ -308803,13 +308803,13 @@
       "Cases Risk: Unknown":110.0,
       "Cases Risk: Work":4.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":4.0,
       "Health District Number":"4"
    },
    {
       "Date":"2021-08-04",
       "Province":"Pattani",
-      "Cases":null,
+      "Cases":246.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":117.0,
@@ -308822,13 +308822,13 @@
       "Cases Risk: Unknown":22.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":7.0,
       "Health District Number":"12"
    },
    {
       "Date":"2021-08-04",
       "Province":"Phang Nga",
-      "Cases":null,
+      "Cases":24.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":18.0,
@@ -308841,13 +308841,13 @@
       "Cases Risk: Unknown":6.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"11"
    },
    {
       "Date":"2021-08-04",
       "Province":"Phatthalung",
-      "Cases":null,
+      "Cases":17.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":7.0,
@@ -308866,7 +308866,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phayao",
-      "Cases":null,
+      "Cases":49.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":5.0,
@@ -308885,7 +308885,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phetchabun",
-      "Cases":null,
+      "Cases":27.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":6.0,
@@ -308904,7 +308904,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phetchaburi",
-      "Cases":null,
+      "Cases":111.0,
       "Cases Proactive":null,
       "Cases Risk: Community":5.0,
       "Cases Risk: Contact":44.0,
@@ -308923,7 +308923,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phichit",
-      "Cases":null,
+      "Cases":65.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":57.0,
@@ -308942,7 +308942,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phitsanulok",
-      "Cases":null,
+      "Cases":55.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":14.0,
@@ -308961,7 +308961,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":null,
+      "Cases":310.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":346.0,
@@ -308980,7 +308980,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phrae",
-      "Cases":null,
+      "Cases":24.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -308999,7 +308999,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Phuket",
-      "Cases":null,
+      "Cases":21.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":18.0,
@@ -309012,13 +309012,13 @@
       "Cases Risk: Unknown":4.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"11"
    },
    {
       "Date":"2021-08-04",
       "Province":"Prachinburi",
-      "Cases":null,
+      "Cases":128.0,
       "Cases Proactive":null,
       "Cases Risk: Community":2.0,
       "Cases Risk: Contact":48.0,
@@ -309031,13 +309031,13 @@
       "Cases Risk: Unknown":12.0,
       "Cases Risk: Work":7.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"6"
    },
    {
       "Date":"2021-08-04",
       "Province":"Prachuap Khiri Khan",
-      "Cases":null,
+      "Cases":108.0,
       "Cases Proactive":null,
       "Cases Risk: Community":12.0,
       "Cases Risk: Contact":66.0,
@@ -309050,13 +309050,32 @@
       "Cases Risk: Unknown":11.0,
       "Cases Risk: Work":2.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"5"
    },
    {
       "Date":"2021-08-04",
+      "Province":"Prison",
+      "Cases":187.0,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2021-08-04",
       "Province":"Ranong",
-      "Cases":null,
+      "Cases":54.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":null,
@@ -309075,7 +309094,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Ratchaburi",
-      "Cases":null,
+      "Cases":350.0,
       "Cases Proactive":null,
       "Cases Risk: Community":8.0,
       "Cases Risk: Contact":225.0,
@@ -309094,7 +309113,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Rayong",
-      "Cases":null,
+      "Cases":272.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":57.0,
@@ -309107,13 +309126,13 @@
       "Cases Risk: Unknown":28.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":3.0,
       "Health District Number":"6"
    },
    {
       "Date":"2021-08-04",
       "Province":"Roi Et",
-      "Cases":null,
+      "Cases":244.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":12.0,
@@ -309126,13 +309145,13 @@
       "Cases Risk: Unknown":224.0,
       "Cases Risk: Work":4.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"7"
    },
    {
       "Date":"2021-08-04",
       "Province":"Sa Kaeo",
-      "Cases":null,
+      "Cases":192.0,
       "Cases Proactive":null,
       "Cases Risk: Community":15.0,
       "Cases Risk: Contact":8.0,
@@ -309151,7 +309170,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Sakon Nakhon",
-      "Cases":null,
+      "Cases":175.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":3.0,
@@ -309164,13 +309183,13 @@
       "Cases Risk: Unknown":182.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"8"
    },
    {
       "Date":"2021-08-04",
       "Province":"Samut Prakan",
-      "Cases":null,
+      "Cases":945.0,
       "Cases Proactive":null,
       "Cases Risk: Community":11.0,
       "Cases Risk: Contact":376.0,
@@ -309183,13 +309202,13 @@
       "Cases Risk: Unknown":154.0,
       "Cases Risk: Work":16.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":10.0,
       "Health District Number":"6"
    },
    {
       "Date":"2021-08-04",
       "Province":"Samut Sakhon",
-      "Cases":null,
+      "Cases":1294.0,
       "Cases Proactive":null,
       "Cases Risk: Community":2.0,
       "Cases Risk: Contact":200.0,
@@ -309208,7 +309227,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Samut Songkhram",
-      "Cases":null,
+      "Cases":63.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":41.0,
@@ -309227,7 +309246,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Saraburi",
-      "Cases":null,
+      "Cases":522.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":484.0,
@@ -309240,13 +309259,13 @@
       "Cases Risk: Unknown":2.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"4"
    },
    {
       "Date":"2021-08-04",
       "Province":"Satun",
-      "Cases":null,
+      "Cases":17.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":14.0,
@@ -309265,7 +309284,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Sing Buri",
-      "Cases":null,
+      "Cases":51.0,
       "Cases Proactive":null,
       "Cases Risk: Community":12.0,
       "Cases Risk: Contact":36.0,
@@ -309284,7 +309303,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Sisaket",
-      "Cases":null,
+      "Cases":252.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":12.0,
@@ -309303,7 +309322,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Songkhla",
-      "Cases":null,
+      "Cases":353.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":210.0,
@@ -309316,13 +309335,13 @@
       "Cases Risk: Unknown":10.0,
       "Cases Risk: Work":1.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"12"
    },
    {
       "Date":"2021-08-04",
       "Province":"Sukhothai",
-      "Cases":null,
+      "Cases":153.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":3.0,
@@ -309335,13 +309354,13 @@
       "Cases Risk: Unknown":1.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":3.0,
       "Health District Number":"2"
    },
    {
       "Date":"2021-08-04",
       "Province":"Suphan Buri",
-      "Cases":null,
+      "Cases":286.0,
       "Cases Proactive":null,
       "Cases Risk: Community":2.0,
       "Cases Risk: Contact":241.0,
@@ -309360,7 +309379,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Surat Thani",
-      "Cases":null,
+      "Cases":78.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":56.0,
@@ -309373,13 +309392,13 @@
       "Cases Risk: Unknown":12.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"11"
    },
    {
       "Date":"2021-08-04",
       "Province":"Surin",
-      "Cases":null,
+      "Cases":340.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":4.0,
@@ -309398,7 +309417,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Tak",
-      "Cases":null,
+      "Cases":271.0,
       "Cases Proactive":null,
       "Cases Risk: Community":7.0,
       "Cases Risk: Contact":214.0,
@@ -309417,7 +309436,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Trang",
-      "Cases":null,
+      "Cases":57.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":33.0,
@@ -309436,7 +309455,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Trat",
-      "Cases":null,
+      "Cases":30.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":4.0,
@@ -309449,13 +309468,13 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":1.0,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":1.0,
       "Health District Number":"6"
    },
    {
       "Date":"2021-08-04",
       "Province":"Ubon Ratchathani",
-      "Cases":null,
+      "Cases":396.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":32.0,
@@ -309468,13 +309487,13 @@
       "Cases Risk: Unknown":18.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":2.0,
       "Health District Number":"10"
    },
    {
       "Date":"2021-08-04",
       "Province":"Udon Thani",
-      "Cases":null,
+      "Cases":388.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -309487,7 +309506,7 @@
       "Cases Risk: Unknown":4.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":3.0,
       "Health District Number":"8"
    },
    {
@@ -309512,7 +309531,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Uthai Thani",
-      "Cases":null,
+      "Cases":88.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":18.0,
@@ -309531,7 +309550,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Uttaradit",
-      "Cases":null,
+      "Cases":69.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":1.0,
@@ -309550,7 +309569,7 @@
    {
       "Date":"2021-08-04",
       "Province":"Yala",
-      "Cases":null,
+      "Cases":143.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":80.0,
@@ -309563,13 +309582,13 @@
       "Cases Risk: Unknown":22.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":12.0,
       "Health District Number":"12"
    },
    {
       "Date":"2021-08-04",
       "Province":"Yasothon",
-      "Cases":null,
+      "Cases":84.0,
       "Cases Proactive":null,
       "Cases Risk: Community":null,
       "Cases Risk: Contact":2.0,
@@ -309582,7 +309601,7 @@
       "Cases Risk: Unknown":5.0,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":null,
+      "Deaths":2.0,
       "Health District Number":"10"
    }
 ]
