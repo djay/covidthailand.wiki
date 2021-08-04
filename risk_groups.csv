@@ -1,23 +1,23 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,225208
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,101782
-อื่นๆ,Unknown,88647
-อยู่ระหว่างการสอบสวน,Investigating,76591
-ทัณฑสถาน/เรือนจำ,Prison,47976
-สถานที่ทำงาน,Work,29435
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,231059
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,104727
+อื่นๆ,Unknown,95987
+อยู่ระหว่างการสอบสวน,Investigating,78117
+ทัณฑสถาน/เรือนจำ,Prison,48719
+สถานที่ทำงาน,Work,29582
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,16591
-ระบุไม่ได้,Unknown,5375
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,16761
+ระบุไม่ได้,Unknown,5391
 สถานบันเทิง,Entertainment,4741
-State Quarantine,Imported,2733
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,2501
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1507
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1271
+State Quarantine,Imported,2735
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,2604
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1514
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1273
 Cluster ผับ Thonglor,Entertainment,1094
 ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,899
-ตรวจก่อนทำหัตถการ,Unknown,881
+ตรวจก่อนทำหัตถการ,Unknown,892
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,793
-ปอดอักเสบ (Pneumonia),Pneumonia,746
+ปอดอักเสบ (Pneumonia),Pneumonia,760
 Cluster บางแค,Community,678
 Cluster คลองเตย,Community,674
 Cluster ตลาดพรพัฒน์,Community,559
@@ -25,7 +25,7 @@ Cluster ระยอง,Community,483
 ศูนย์กักกัน ผู้ต้องกัก,Prison,453
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,278
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,220
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,221
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
 ACF สีลม,Entertainment,110
@@ -33,27 +33,28 @@ ACF สีลม,Entertainment,110
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,87
 Cluster ตลาดนนทบุรี,Community,85
-อื่น ๆ,Unknown,75
 Cluster จันทบุรี,Entertainment,75
-Cluster โรงงาน QPP ประจวบฯ,Work,69
+อื่น ๆ,Unknown,75
 Cluster บ่อนไก่อ่างทอง,Entertainment,69
+Cluster โรงงาน QPP ประจวบฯ,Work,69
 Cluster โรงงาน Big Star,Work,65
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,50
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 สัมผัสผู้ป่วยยืนยัน,Contact,38
-Sandbox,Imported,35
+Sandbox,Imported,37
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,26
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ACF รองเมือง,Entertainment,24
+Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
 Cluster มหาสารคาม,Entertainment,23
 ACF สนามกีฬาธูปะเตมีย์,Entertainment,23
-Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
+10.อื่นๆ,Unknown,21
 Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
 สัมผัสใกล้ชิดผู้ป่วยยันยันก่อนหน้า,Contact,18
-Cluster ห้างแสงทอง (สายล่าง),Community,16
 Cluster บริษัทศรีสวัสดิ์,Work,16
+Cluster ห้างแสงทอง (สายล่าง),Community,16
 Cluster ตลาดบางพลี,Work,15
 อื่น,Unknown,14
 สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,13
@@ -68,8 +69,8 @@ Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 "อยู่ระหว่างการสอบสวน
 ",Investigating,7
 Cluster โรงงาน standard can,Work,7
-สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,6
 Cluster ตราด,Community,6
+สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,6
 "สัมผัสผู้ติดเชื้อยืนยัน
   อยู่ระหว่างสอบสวน",Contact,5
 ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,5
@@ -77,12 +78,12 @@ Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
 สัมผัสในสถานพยาบาล,Work,4
 ACF เคหะหลักสี่,Work,4
 สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
-Cluster ชลบุรี บริษัทไดกิ้น,Work,3
-Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
-Cluster ตราด ,Community,3
 "สัมผัสผู้ป่วยยืนยัน 
   อยู่ระหว่างสอบสวน",Contact,3
+Cluster ตราด ,Community,3
 ไปยังพื้นที่ที่มีการระบาด,Community,3
+Cluster สถานบันเทิงย่านทองหล่อ,Entertainment,3
+Cluster ชลบุรี บริษัทไดกิ้น,Work,3
 เดินทางมาจากพื้นที่เสี่ยงที่มีการระบาดของโรค,Community,2
  Samui plus,Imported,2
 ร้านอาหาร,Entertainment,2
