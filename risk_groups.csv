@@ -1,35 +1,35 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,269259
-อื่นๆ,Unknown,125525
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,121742
-อยู่ระหว่างการสอบสวน,Investigating,92093
-ทัณฑสถาน/เรือนจำ,Prison,50925
-สถานที่ทำงาน,Work,30678
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,285091
+อื่นๆ,Unknown,135597
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,128335
+อยู่ระหว่างการสอบสวน,Investigating,97113
+ทัณฑสถาน/เรือนจำ,Prison,51636
+สถานที่ทำงาน,Work,30910
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,18159
 Cluster สมุทรสาคร,Work,17900
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,17674
-ระบุไม่ได้,Unknown,5740
+ระบุไม่ได้,Unknown,5800
 สถานบันเทิง,Entertainment,4741
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,3122
-State Quarantine,Imported,2760
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1592
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1283
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,3303
+State Quarantine,Imported,2777
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,1659
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1288
+ตรวจก่อนทำหัตถการ,Unknown,1116
 Cluster ผับ Thonglor,Entertainment,1094
-ตรวจก่อนทำหัตถการ,Unknown,1030
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,962
-ปอดอักเสบ (Pneumonia),Pneumonia,926
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,794
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,984
+ปอดอักเสบ (Pneumonia),Pneumonia,970
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,797
 Cluster บางแค,Community,678
 Cluster คลองเตย,Community,674
 Cluster ตลาดพรพัฒน์,Community,559
 Cluster ระยอง,Community,483
-ศูนย์กักกัน ผู้ต้องกัก,Prison,453
+ศูนย์กักกัน ผู้ต้องกัก,Prison,456
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,278
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,221
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,225
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
+พิธีกรรมทางศาสนา,Community,114
 ACF สีลม,Entertainment,110
-พิธีกรรมทางศาสนา,Community,109
 Cluster บ่อนพัทยา/ชลบุรี,Entertainment,98
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า HQ/AHQ,Imported,87
 Cluster ตลาดนนทบุรี,Community,85
@@ -40,8 +40,8 @@ Cluster โรงงาน QPP ประจวบฯ,Work,69
 Cluster โรงงาน Big Star,Work,65
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
+Sandbox,Imported,53
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,50
-Sandbox,Imported,49
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 สัมผัสผู้ป่วยยืนยัน,Contact,38
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
@@ -53,8 +53,8 @@ ACF สนามกีฬาธูปะเตมีย์,Entertainment,23
 10.อื่นๆ,Unknown,22
 Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
 สัมผัสใกล้ชิดผู้ป่วยยันยันก่อนหน้า,Contact,18
-Cluster บริษัทศรีสวัสดิ์,Work,16
 Cluster ห้างแสงทอง (สายล่าง),Community,16
+Cluster บริษัทศรีสวัสดิ์,Work,16
 Cluster ตลาดบางพลี,Work,15
 อื่น,Unknown,14
 สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,13
@@ -63,8 +63,8 @@ Cluster บ่อนเทพารักษ์,Community,12
 Cluster The Lounge Salaya,Entertainment,11
 Cluster Icon siam,Community,11
 2.สัมผัสผู้ติดเชื้อ,Contact,10
-อยู่ระหว่างสอบสวน,Unknown,9
 Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
+อยู่ระหว่างสอบสวน,Unknown,9
 ระหว่างการสอบสวนโรค,Investigating,8
 "อยู่ระหว่างการสอบสวน
 ",Investigating,7
@@ -87,7 +87,7 @@ Cluster ชลบุรี บริษัทไดกิ้น,Work,3
 เดินทางมาจากพื้นที่เสี่ยงที่มีการระบาดของโรค,Community,2
  Samui plus,Imported,2
 รอประสาน,Unknown,2
-ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร.,Community,2
+ผู้เดินทางมาจากพื้นที่เสี่ยง กรุงเทพมหานคร,Community,2
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
 Cluster ปากช่อง,Entertainment,2
 ร้านอาหาร,Entertainment,2
@@ -98,7 +98,7 @@ Samui plus,Imported,1
 Cluster งานมอเตอร์ โชว์,Community,1
 ไปสถานที่เสี่ยง เช่น ตลาด สถานที่ชุมชน,Community,1
 Cluster ตลาดบางแค,Community,1
-ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานคร.,Community,1
+ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานคร,Community,1
 Cluster สมุทรปราการ ตลาดเคหะบางพลี,Work,1
 เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,Community,1
 เดินทางมาจากพื้นที่มีการระบาดของโรค,Community,1
