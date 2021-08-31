@@ -242,15 +242,28 @@ r0 is many much each person spreads the virus too if no one changes their behavi
 Also, as of June 2021, Walk-ins are going down, Proactive testing is going up and overall cases are going up. Nothing is staying very flat. What can seem like the same numbers at the small scale can hide a large trend viewed over time.
 
 
-# Why is the median age so low?
+# Why is the median age so low? (why so few elderly deaths)
 
 Estimates of IFR applied to Thailands population result in a predicted median age of around 80. The median age during the 3rd wave seems to 65-70. Why?
 
 ![Age of covid related deaths](https://github.com/djay/covidthailand/wiki/deaths_age_3.png)
 
-Not really sure why this is yet. 
+![Age of covid related deaths](https://github.com/djay/covidthailand/wiki/deaths_age_dash_3.png)
 
-- TODO: Use the age IFR to estimate deaths from cases and compare to actual deaths. Should be able to see how factory and prison clusters might reduce the deaths. Would also result in a different estimate of median age as it will be based on cases ages, not the population.
+For comparison [2nd wave in UK about 90% of deaths were over 60](https://www.gov.uk/government/publications/covid-19-reported-sars-cov-2-deaths-in-england/covid-19-confirmed-deaths-in-england-report)
+
+It's not really clear why this is
+- Is the IFR in thailand lower than elsewhere why were elderly protected in thailand?
+   - previous exposure to similar infections like SARS?
+   - previous vaccinations like BCG?
+   - Lack of old peoples homes reduced spread in older age groups?
+   - is compliance in elderly higher than younger people?
+   - did the compulsory hospitalisation policy save lives by getting
+- If the IFR in thailand is expected or higher then why are so many younger people dying?
+   - Are there more co-morbidities than other countries?
+   - did the testing capacity problem mean only younger people got tested as they could queue?
+   - Are there just lots of elderly excess deaths?
+
 
 There is some interesting info in situation-no515-010664.pdf showing CFR for different ages groups across different periods. The ratio for elderly was lower in wave 2 than wave 1 or 3 which perhaps reflects the worker related cases found. The time to treatment was also shorter. Given the small sample sizes and potential issues with testing it probably just shows that the latest wave as more useful data.
 
