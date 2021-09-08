@@ -501777,7 +501777,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Bangkok",
-      "Cases":3708.0,
+      "Cases":3691.0,
       "Cases Area Prison":12.0,
       "Cases Imported":5.0,
       "Cases Proactive":395.0,
@@ -501977,7 +501977,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Chiang Rai",
-      "Cases":15.0,
+      "Cases":11.0,
       "Cases Area Prison":0.0,
       "Cases Imported":4.0,
       "Cases Proactive":0.0,
@@ -502027,7 +502027,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Chumphon",
-      "Cases":139.0,
+      "Cases":137.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":12.0,
@@ -502252,7 +502252,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Lopburi",
-      "Cases":83.0,
+      "Cases":82.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -502352,7 +502352,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Nakhon Nayok",
-      "Cases":53.0,
+      "Cases":51.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -502452,7 +502452,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Nakhon Sawan",
-      "Cases":83.0,
+      "Cases":50.0,
       "Cases Area Prison":33.0,
       "Cases Imported":0.0,
       "Cases Proactive":5.0,
@@ -502477,7 +502477,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Nakhon Si Thammarat",
-      "Cases":215.0,
+      "Cases":210.0,
       "Cases Area Prison":5.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -502527,7 +502527,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Narathiwat",
-      "Cases":366.0,
+      "Cases":332.0,
       "Cases Area Prison":34.0,
       "Cases Imported":0.0,
       "Cases Proactive":9.0,
@@ -502602,7 +502602,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Nonthaburi",
-      "Cases":366.0,
+      "Cases":362.0,
       "Cases Area Prison":4.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -502852,7 +502852,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":406.0,
+      "Cases":388.0,
       "Cases Area Prison":18.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -502952,7 +502952,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Prachuap Khiri Khan",
-      "Cases":339.0,
+      "Cases":103.0,
       "Cases Area Prison":236.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -502973,6 +502973,31 @@
       "Vac Given 2 Cum":null,
       "Vac Given 3 Cum":null,
       "Health District Number":"5"
+   },
+   {
+      "Date":"2021-09-08",
+      "Province":"Prison",
+      "Cases":506.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
    },
    {
       "Date":"2021-09-08",
@@ -503002,7 +503027,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Ratchaburi",
-      "Cases":529.0,
+      "Cases":528.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":7.0,
@@ -503077,7 +503102,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Sa Kaeo",
-      "Cases":128.0,
+      "Cases":125.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":53.0,
@@ -503227,7 +503252,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Satun",
-      "Cases":15.0,
+      "Cases":11.0,
       "Cases Area Prison":0.0,
       "Cases Imported":4.0,
       "Cases Proactive":0.0,
@@ -503502,7 +503527,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Ubon Ratchathani",
-      "Cases":48.0,
+      "Cases":46.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -503527,7 +503552,7 @@
    {
       "Date":"2021-09-08",
       "Province":"Udon Thani",
-      "Cases":236.0,
+      "Cases":80.0,
       "Cases Area Prison":156.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
