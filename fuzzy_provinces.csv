@@ -1,46 +1,47 @@
 Province,ProvinceEn,count
+สุมทรสาคร,Samut Sakhon,200
 ชลบุรี	,Chonburi,200
  สมุทรสาคร,Samut Sakhon,72
-สุมทรสาคร,Samut Sakhon,50
 อํานาจเจริญ,Amnat Charoen,50
-สุมทรปราการ,Samut Prakan,32
 สมุทราปราการ,Samut Prakan,32
+สุมทรปราการ,Samut Prakan,32
 ชุุมพร,Chumphon,32
-หนองบััวลำภู,Nong Bua Lamphu,18
 สมุทรปรากร,Samut Prakan,18
-กาญจนบุรึ,Kanchanaburi,18
-กาฬสินธิ์,Kalasin,18
-อุดรธานีี,Udon Thani,18
 ปทุมธานีี,Pathum Thani,18
-สุทรปราการ,Samut Prakan,8
-ปมุมธานี,Pathum Thani,8
-มหาสาคาม,Maha Sarakham,8
-ปัตาตานี,Pattani,8
+หนองบััวลำภู,Nong Bua Lamphu,18
+กาฬสินธิ์,Kalasin,18
+กาญจนบุรึ,Kanchanaburi,18
+อุดรธานีี,Udon Thani,18
 ปุทมธานี,Pathum Thani,8
-นาราธิวาส,Narathiwat,8
-สมทรสาคร,Samut Sakhon,8
 สมุทสาคร,Samut Sakhon,8
+ปมุมธานี,Pathum Thani,8
+นาราธิวาส,Narathiwat,8
+ปัตาตานี,Pattani,8
 นครรชสีมา,Nakhon Ratchasima,8
-ขัยนาท,Chai Nat,8
 นคปฐม,Nakhon Pathom,8
-อยุุธยา,Phra Nakhon Si Ayutthaya,2
-อุุทัยธานี,Uthai Thani,2
-สมุครปราการ,Samut Prakan,2
-สมุทปราการ,Samut Prakan,2
-อุุดรธาน,Udon Thani,2
-สมุทรปรากรร,Samut Prakan,2
-อุบลราขธานี,Ubon Ratchathani,2
+มหาสาคาม,Maha Sarakham,8
+ขัยนาท,Chai Nat,8
+สมทรสาคร,Samut Sakhon,8
+สุทรปราการ,Samut Prakan,8
 สมุทสงคราม,Samut Songkhram,2
-สุมุทรปราการ,Samut Prakan,2
-สุมุทรสาคร,Samut Sakhon,2
-อยุทธยา,Phra Nakhon Si Ayutthaya,2
-สุุพรรณบุรี,Suphan Buri,2
-สุราษฎานี,Surat Thani,2
-สุราษฎร์์ธานี,Surat Thani,2
-สมถทรปราการ,Samut Prakan,2
-สุมทรสาคราม,Samut Songkhram,2
-สมทรปราการ,Samut Prakan,2
+สมุทรปรากรร,Samut Prakan,2
+สมุทปราการ,Samut Prakan,2
+สมุครปราการ,Samut Prakan,2
 	ประจวบคีรีขันธ์,Prachuap Khiri Khan,2
+สุมทรสาคราม,Samut Songkhram,2
+สุมุทรปราการ,Samut Prakan,2
+สมถทรปราการ,Samut Prakan,2
+สุมุทรสาคร,Samut Sakhon,2
+สุราษฎร์์ธานี,Surat Thani,2
+สุราษฎานี,Surat Thani,2
+สุุพรรณบุรี,Suphan Buri,2
+อยุทธยา,Phra Nakhon Si Ayutthaya,2
+อยุุธยา,Phra Nakhon Si Ayutthaya,2
+อุบลราขธานี,Ubon Ratchathani,2
+อุุดรธาน,Udon Thani,2
+อุุทัยธานี,Uthai Thani,2
+สมทรปราการ,Samut Prakan,2
+ภููเก็ต,Phuket,2
 สครสวรรค์,Nakhon Sawan,2
 ลาดพร้าว,Bangkok,2
  ชลบุรี,Chonburi,2
@@ -49,6 +50,7 @@ Province,ProvinceEn,count
  อุทัยธานี,Uthai Thani,2
 กาฬสินธุ์ุ์,Kalasin,2
 กาฬสินธ์,Kalasin,2
+ฉะเชิงเฉา,Chachoengsao,2
 ชลบุรี​,Chonburi,2
 ถูเก็ต,Phuket,2
 นคนปฐม,Nakhon Pathom,2
@@ -62,7 +64,6 @@ Province,ProvinceEn,count
 ปทุมานี,Pathum Thani,2
 พระนรคศรีอยุธยา,Phra Nakhon Si Ayutthaya,2
 พิษณูโลก,Phitsanulok,2
-ภููเก็ต,Phuket,2
  กาญจนบุรี,Kanchanaburi,2
 มหาสารคราม,Maha Sarakham,2
 ระยอง​,Rayong,2
