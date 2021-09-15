@@ -14,21 +14,22 @@ Province,ProvinceEn,count
 กาฬสินธิ์,Kalasin,18
 กาญจนบุรึ,Kanchanaburi,18
 ขัยนาท,Chai Nat,8
-นครรชสีมา,Nakhon Ratchasima,8
-สุทรปราการ,Samut Prakan,8
-สมทรสาคร,Samut Sakhon,8
-นาราธิวาส,Narathiwat,8
-ปัตาตานี,Pattani,8
 ปุทมธานี,Pathum Thani,8
-สมุทสาคร,Samut Sakhon,8
-นคปฐม,Nakhon Pathom,8
 ปมุมธานี,Pathum Thani,8
+สุทรปราการ,Samut Prakan,8
+นาราธิวาส,Narathiwat,8
+สมทรสาคร,Samut Sakhon,8
+ปัตาตานี,Pattani,8
+นครรชสีมา,Nakhon Ratchasima,8
+นคปฐม,Nakhon Pathom,8
 มหาสาคาม,Maha Sarakham,8
+สมุทสาคร,Samut Sakhon,8
 สมุทปราการ,Samut Prakan,2
 สมุทสงคราม,Samut Songkhram,2
 สมุครปราการ,Samut Prakan,2
 สมุทรปรากรร,Samut Prakan,2
 สมทรปราการ,Samut Prakan,2
+	ประจวบคีรีขันธ์,Prachuap Khiri Khan,2
 สุมุทรปราการ,Samut Prakan,2
 สรินทร์,Surin,2
 สุมทรสาคราม,Samut Songkhram,2
@@ -43,9 +44,9 @@ Province,ProvinceEn,count
 อุุดรธาน,Udon Thani,2
 อุุทัยธานี,Uthai Thani,2
 สมถทรปราการ,Samut Prakan,2
-	ประจวบคีรีขันธ์,Prachuap Khiri Khan,2
+ภููเก็ต,Phuket,2
 ลำพุน,Lamphun,2
-นครศร๊ะรรมราช,Nakhon Si Thammarat,2
+นครรราชสีมา,Nakhon Ratchasima,2
  ชลบุรี,Chonburi,2
  ตราด,Trat,2
  นครปฐม,Nakhon Pathom,2
@@ -58,15 +59,15 @@ Province,ProvinceEn,count
 นคนปฐม,Nakhon Pathom,2
 นครนาชสีมา,Nakhon Ratchasima,2
 นครปบม,Nakhon Pathom,2
-นตรปฐม,Nakhon Pathom,2
+นครศร๊ะรรมราช,Nakhon Si Thammarat,2
 ลาดพร้าว,Bangkok,2
+นตรปฐม,Nakhon Pathom,2
 บางกะปิ,Bangkok,2
 บุรีรัมย์ ,Buriram,2
 บุรีรัยม์,Buriram,2
 ปทุมานี,Pathum Thani,2
 พระนรคศรีอยุธยา,Phra Nakhon Si Ayutthaya,2
 พิษณูโลก,Phitsanulok,2
-ภููเก็ต,Phuket,2
  กาญจนบุรี,Kanchanaburi,2
 มหาสารคราม,Maha Sarakham,2
 ระยอง​,Rayong,2
