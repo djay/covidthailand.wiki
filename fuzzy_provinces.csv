@@ -2,30 +2,30 @@ Province,ProvinceEn,count
 ชลบุรี	,Chonburi,200
  สมุทรสาคร,Samut Sakhon,72
 อํานาจเจริญ,Amnat Charoen,50
-ชุุมพร,Chumphon,18
-สุมทรสาคร,Samut Sakhon,18
 หนองบััวลำภู,Nong Bua Lamphu,18
+สุมทรสาคร,Samut Sakhon,18
 อุดรธานีี,Udon Thani,18
-นคปฐม,Nakhon Pathom,8
-ปุทมธานี,Pathum Thani,8
-พัังงา,Phang Nga,8
-มหาสาคาม,Maha Sarakham,8
-สุมทรปราการ,Samut Prakan,8
-สุทรปราการ,Samut Prakan,8
-สมุทรปรากร,Samut Prakan,8
-ปมุมธานี,Pathum Thani,8
-ขัยนาท,Chai Nat,8
+ชุุมพร,Chumphon,18
 กาฬสินธิ์,Kalasin,8
+ขัยนาท,Chai Nat,8
 สมุทสาคร,Samut Sakhon,8
+ปมุมธานี,Pathum Thani,8
+นคปฐม,Nakhon Pathom,8
+สุทรปราการ,Samut Prakan,8
+สุมทรปราการ,Samut Prakan,8
+สมุทรปรากร,Samut Prakan,8
+มหาสาคาม,Maha Sarakham,8
+พัังงา,Phang Nga,8
+ปุทมธานี,Pathum Thani,8
 สรินทร์,Surin,2
 สมุทสงคราม,Samut Songkhram,2
-สมุทราปราการ,Samut Prakan,2
 สุมุทรปราการ,Samut Prakan,2
-	ประจวบคีรีขันธ์,Prachuap Khiri Khan,2
 สุมุทรสาคร,Samut Sakhon,2
+	ประจวบคีรีขันธ์,Prachuap Khiri Khan,2
 สุราษฎร์์ธานี,Surat Thani,2
 สุุพรรณบุรี,Suphan Buri,2
 สุุรินทร์,Surin,2
+หนวงบัวลำภู,Nong Bua Lamphu,2
 สมุทรสารคร,Samut Sakhon,2
 อยุทธยา,Phra Nakhon Si Ayutthaya,2
 อยุุธยา,Phra Nakhon Si Ayutthaya,2
@@ -34,7 +34,8 @@ Province,ProvinceEn,count
 อุบลราขธานี,Ubon Ratchathani,2
 อุุดรธาน,Udon Thani,2
 อุุทัยธานี,Uthai Thani,2
-หนวงบัวลำภู,Nong Bua Lamphu,2
+เพชรบุรึ,Phetchaburi,2
+สมุทราปราการ,Samut Prakan,2
 สครสวรรค์,Nakhon Sawan,2
 สมุทรปรากรร,Samut Prakan,2
 นาราธิวาส,Narathiwat,2
