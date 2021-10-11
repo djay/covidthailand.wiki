@@ -34319,7 +34319,7 @@
    {
       "Date":"2020-04-03",
       "Province":"Kalasin",
-      "Cases":0.0,
+      "Cases":1.0,
       "Cases Area Prison":null,
       "Cases Imported":null,
       "Cases Proactive":null,
@@ -34334,7 +34334,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":null,
-      "Deaths":0.0,
+      "Deaths":null,
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":null,
       "Tests":null,
@@ -540461,7 +540461,7 @@
    {
       "Date":"2020-12-31",
       "Province":"Kalasin",
-      "Cases":1.0,
+      "Cases":0.0,
       "Cases Area Prison":null,
       "Cases Imported":null,
       "Cases Proactive":null,
@@ -542513,7 +542513,7 @@
    {
       "Date":"2021-01-01",
       "Province":"Kalasin",
-      "Cases":1.0,
+      "Cases":0.0,
       "Cases Area Prison":null,
       "Cases Imported":null,
       "Cases Proactive":null,
@@ -546698,7 +546698,7 @@
    {
       "Date":"2021-01-03",
       "Province":"Kalasin",
-      "Cases":1.0,
+      "Cases":0.0,
       "Cases Area Prison":null,
       "Cases Imported":null,
       "Cases Proactive":null,
@@ -548804,7 +548804,7 @@
    {
       "Date":"2021-01-04",
       "Province":"Kalasin",
-      "Cases":1.0,
+      "Cases":0.0,
       "Cases Area Prison":null,
       "Cases Imported":null,
       "Cases Proactive":null,
@@ -1140012,7 +1140012,7 @@
       "Cases Risk: Work":null,
       "Cases Walkin":71.0,
       "Deaths":1.0,
-      "Hospitalized Severe":13.0,
+      "Hospitalized Severe":null,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
