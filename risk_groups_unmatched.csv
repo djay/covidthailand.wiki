@@ -24,92 +24,92 @@ index,risk,count,risk_group
 22,10.อื่นๆ,22,Unknown
 23,10.อื่นๆ,22,Unknown
 24,Cluster โรงงานทำขนม บางขุนเทียน,1,
-25,Phuket Sandbox,77,
-26,Phuket Sandbox,77,
-27,Phuket Sandbox,77,
-28,Phuket Sandbox,77,
-29,Phuket Sandbox,77,
-30,Phuket Sandbox,77,
-31,Phuket Sandbox,77,
-32,Phuket Sandbox,77,
-33,Phuket Sandbox,77,
-34,Phuket Sandbox,77,
-35,Phuket Sandbox,77,
-36,Phuket Sandbox,77,
-37,Phuket Sandbox,77,
-38,Phuket Sandbox,77,
-39,Phuket Sandbox,77,
-40,Phuket Sandbox,77,
-41,Phuket Sandbox,77,
-42,Phuket Sandbox,77,
-43,Phuket Sandbox,77,
-44,Phuket Sandbox,77,
-45,Phuket Sandbox,77,
-46,Phuket Sandbox,77,
-47,Phuket Sandbox,77,
-48,Phuket Sandbox,77,
-49,Phuket Sandbox,77,
-50,Phuket Sandbox,77,
-51,Phuket Sandbox,77,
-52,Phuket Sandbox,77,
-53,Phuket Sandbox,77,
-54,Phuket Sandbox,77,
-55,Phuket Sandbox,77,
-56,Phuket Sandbox,77,
-57,Phuket Sandbox,77,
-58,Phuket Sandbox,77,
-59,Phuket Sandbox,77,
-60,Phuket Sandbox,77,
-61,Phuket Sandbox,77,
-62,Phuket Sandbox,77,
-63,Phuket Sandbox,77,
-64,Phuket Sandbox,77,
-65,Phuket Sandbox,77,
-66,Phuket Sandbox,77,
-67,Phuket Sandbox,77,
-68,Phuket Sandbox,77,
-69,Phuket Sandbox,77,
-70,Phuket Sandbox,77,
-71,Phuket Sandbox,77,
-72,Phuket Sandbox,77,
-73,Phuket Sandbox,77,
-74,Phuket Sandbox,77,
-75,Phuket Sandbox,77,
-76,Phuket Sandbox,77,
-77,Phuket Sandbox,77,
-78,Phuket Sandbox,77,
-79,Phuket Sandbox,77,
-80,Phuket Sandbox,77,
-81,Phuket Sandbox,77,
-82,Phuket Sandbox,77,
-83,Phuket Sandbox,77,
-84,Phuket Sandbox,77,
-85,Phuket Sandbox,77,
-86,Phuket Sandbox,77,
-87,Phuket Sandbox,77,
-88,Phuket Sandbox,77,
-89,Phuket Sandbox,77,
-90,Phuket Sandbox,77,
-91,Phuket Sandbox,77,
-92,Phuket Sandbox,77,
-93,Phuket Sandbox,77,
-94,Phuket Sandbox,77,
-95,Phuket Sandbox,77,
-96,Phuket Sandbox,77,
-97,Phuket Sandbox,77,
-98,Phuket Sandbox,77,
-99,Phuket Sandbox,77,
-100,Phuket Sandbox,77,
-101,Phuket Sandbox,77,
-102,SHUI,1,
-103,ตลาด,1,
-104,ผับหัวหิน,1,
-105,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
-106,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
-107,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
-108,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
-109,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
-110,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+25,Phuket Sandbox,83,
+26,Phuket Sandbox,83,
+27,Phuket Sandbox,83,
+28,Phuket Sandbox,83,
+29,Phuket Sandbox,83,
+30,Phuket Sandbox,83,
+31,Phuket Sandbox,83,
+32,Phuket Sandbox,83,
+33,Phuket Sandbox,83,
+34,Phuket Sandbox,83,
+35,Phuket Sandbox,83,
+36,Phuket Sandbox,83,
+37,Phuket Sandbox,83,
+38,Phuket Sandbox,83,
+39,Phuket Sandbox,83,
+40,Phuket Sandbox,83,
+41,Phuket Sandbox,83,
+42,Phuket Sandbox,83,
+43,Phuket Sandbox,83,
+44,Phuket Sandbox,83,
+45,Phuket Sandbox,83,
+46,Phuket Sandbox,83,
+47,Phuket Sandbox,83,
+48,Phuket Sandbox,83,
+49,Phuket Sandbox,83,
+50,Phuket Sandbox,83,
+51,Phuket Sandbox,83,
+52,Phuket Sandbox,83,
+53,Phuket Sandbox,83,
+54,Phuket Sandbox,83,
+55,Phuket Sandbox,83,
+56,Phuket Sandbox,83,
+57,Phuket Sandbox,83,
+58,Phuket Sandbox,83,
+59,Phuket Sandbox,83,
+60,Phuket Sandbox,83,
+61,Phuket Sandbox,83,
+62,Phuket Sandbox,83,
+63,Phuket Sandbox,83,
+64,Phuket Sandbox,83,
+65,Phuket Sandbox,83,
+66,Phuket Sandbox,83,
+67,Phuket Sandbox,83,
+68,Phuket Sandbox,83,
+69,Phuket Sandbox,83,
+70,Phuket Sandbox,83,
+71,Phuket Sandbox,83,
+72,Phuket Sandbox,83,
+73,Phuket Sandbox,83,
+74,Phuket Sandbox,83,
+75,Phuket Sandbox,83,
+76,Phuket Sandbox,83,
+77,Phuket Sandbox,83,
+78,Phuket Sandbox,83,
+79,Phuket Sandbox,83,
+80,Phuket Sandbox,83,
+81,Phuket Sandbox,83,
+82,Phuket Sandbox,83,
+83,Phuket Sandbox,83,
+84,Phuket Sandbox,83,
+85,Phuket Sandbox,83,
+86,Phuket Sandbox,83,
+87,Phuket Sandbox,83,
+88,Phuket Sandbox,83,
+89,Phuket Sandbox,83,
+90,Phuket Sandbox,83,
+91,Phuket Sandbox,83,
+92,Phuket Sandbox,83,
+93,Phuket Sandbox,83,
+94,Phuket Sandbox,83,
+95,Phuket Sandbox,83,
+96,Phuket Sandbox,83,
+97,Phuket Sandbox,83,
+98,Phuket Sandbox,83,
+99,Phuket Sandbox,83,
+100,Phuket Sandbox,83,
+101,Phuket Sandbox,83,
+102,Phuket Sandbox,83,
+103,Phuket Sandbox,83,
+104,Phuket Sandbox,83,
+105,Phuket Sandbox,83,
+106,Phuket Sandbox,83,
+107,Phuket Sandbox,83,
+108,SHUI,1,
+109,ตลาด,1,
+110,ผับหัวหิน,1,
 111,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
 112,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
 113,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
@@ -211,54 +211,60 @@ index,risk,count,risk_group
 209,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
 210,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
 211,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
-212,ผู้ป่วย PUI,2,
-213,ผู้ป่วย PUI,2,
-214,ผู้ป่วย กรุงเทพมหานคร,1,
-215,พื้นที่เสียง,1,
-216,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-217,มาจากพื้นที่เสี่ยง,1,Community
-218,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-219,รับจ้างขนของที่ตลาดท่ายาง,1,
-220,สน.วัดพระยาไกร,1,
-221,"สัมผัสผู้ติดเชื้อยืนยัน
+212,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+213,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+214,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+215,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+216,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+217,ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,107,Imported
+218,ผู้ป่วย PUI,2,
+219,ผู้ป่วย PUI,2,
+220,ผู้ป่วย กรุงเทพมหานคร,1,
+221,พื้นที่เสียง,1,
+222,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+223,มาจากพื้นที่เสี่ยง,1,Community
+224,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+225,รับจ้างขนของที่ตลาดท่ายาง,1,
+226,สน.วัดพระยาไกร,1,
+227,"สัมผัสผู้ติดเชื้อยืนยัน
   อยู่ระหว่างสอบสวน",5,Contact
-222,"สัมผัสผู้ติดเชื้อยืนยัน
+228,"สัมผัสผู้ติดเชื้อยืนยัน
   อยู่ระหว่างสอบสวน",5,Contact
-223,"สัมผัสผู้ติดเชื้อยืนยัน
+229,"สัมผัสผู้ติดเชื้อยืนยัน
   อยู่ระหว่างสอบสวน",5,Contact
-224,"สัมผัสผู้ติดเชื้อยืนยัน
+230,"สัมผัสผู้ติดเชื้อยืนยัน
   อยู่ระหว่างสอบสวน",5,Contact
-225,"สัมผัสผู้ติดเชื้อยืนยัน
+231,"สัมผัสผู้ติดเชื้อยืนยัน
   อยู่ระหว่างสอบสวน",5,Contact
-226,"สัมผัสผู้ป่วยยืนยัน 
+232,"สัมผัสผู้ป่วยยืนยัน 
   อยู่ระหว่างสอบสวน",3,Contact
-227,"สัมผัสผู้ป่วยยืนยัน 
+233,"สัมผัสผู้ป่วยยืนยัน 
   อยู่ระหว่างสอบสวน",3,Contact
-228,"สัมผัสผู้ป่วยยืนยัน 
+234,"สัมผัสผู้ป่วยยืนยัน 
   อยู่ระหว่างสอบสวน",3,Contact
-229,สัมผัสผู้ป่วยยืนยัน (ยังไม่สามารถระบุได้),1,
-230,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
-231,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
-232,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
-233,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
-234,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
-235,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+235,สัมผัสผู้ป่วยยืนยัน (ยังไม่สามารถระบุได้),1,
 236,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
 237,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
 238,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
 239,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
 240,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
-241,สัมผัสผู้ป่วยยืนยันเพื่อนร่วมงาน,1,Contact
-242,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-243,อาชีพเสี่ยง,1,
-244,อิ่นๆ,1,Unknown
-245,เดินทางจากพื้นที่เสี่ยง,2,Community
-246,เดินทางจากพื้นที่เสี่ยง,2,Community
-247,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-248,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-249,แรงงานต่างด้าวตรวจก่อนขึ้นทะเบียน,1,
-250,ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานคร,1,Community
-251,ไม่ระบุ,4,
-252,ไม่ระบุ,4,
-253,ไม่ระบุ,4,
-254,ไม่ระบุ,4,
+241,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+242,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+243,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+244,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+245,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+246,สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,11,
+247,สัมผัสผู้ป่วยยืนยันเพื่อนร่วมงาน,1,Contact
+248,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+249,อาชีพเสี่ยง,1,
+250,อิ่นๆ,1,Unknown
+251,เดินทางจากพื้นที่เสี่ยง,2,Community
+252,เดินทางจากพื้นที่เสี่ยง,2,Community
+253,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+254,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+255,แรงงานต่างด้าวตรวจก่อนขึ้นทะเบียน,1,
+256,ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานคร,1,Community
+257,ไม่ระบุ,4,
+258,ไม่ระบุ,4,
+259,ไม่ระบุ,4,
+260,ไม่ระบุ,4,
