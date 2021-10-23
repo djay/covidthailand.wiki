@@ -1171532,7 +1171532,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Bangkok",
-      "Cases":940.0,
+      "Cases":935.0,
       "Cases Area Prison":4.0,
       "Cases Imported":1.0,
       "Cases Proactive":13.0,
@@ -1171613,7 +1171613,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Chachoengsao",
-      "Cases":81.0,
+      "Cases":77.0,
       "Cases Area Prison":4.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1171721,7 +1171721,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Chiang Mai",
-      "Cases":357.0,
+      "Cases":356.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1171748,7 +1171748,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Chiang Rai",
-      "Cases":38.0,
+      "Cases":30.0,
       "Cases Area Prison":8.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1171910,7 +1171910,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Khon Kaen",
-      "Cases":247.0,
+      "Cases":231.0,
       "Cases Area Prison":16.0,
       "Cases Imported":0.0,
       "Cases Proactive":13.0,
@@ -1171937,7 +1171937,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Krabi",
-      "Cases":95.0,
+      "Cases":94.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1172234,7 +1172234,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Nakhon Ratchasima",
-      "Cases":84.0,
+      "Cases":82.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1172261,7 +1172261,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Nakhon Sawan",
-      "Cases":142.0,
+      "Cases":124.0,
       "Cases Area Prison":18.0,
       "Cases Imported":0.0,
       "Cases Proactive":20.0,
@@ -1172747,7 +1172747,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Phuket",
-      "Cases":119.0,
+      "Cases":118.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1172801,7 +1172801,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Prachuap Khiri Khan",
-      "Cases":446.0,
+      "Cases":445.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1172824,6 +1172824,33 @@
       "Vac Given 2 Cum":null,
       "Vac Given 3 Cum":null,
       "Health District Number":"5"
+   },
+   {
+      "Date":"2021-10-23",
+      "Province":"Prison",
+      "Cases":70.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Hospitalized Severe":null,
+      "Positive Rate Dash":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
    },
    {
       "Date":"2021-10-23",
@@ -1172936,7 +1172963,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Sa Kaeo",
-      "Cases":144.0,
+      "Cases":143.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":5.0,
@@ -1172990,7 +1173017,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Samut Prakan",
-      "Cases":313.0,
+      "Cases":312.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":5.0,
@@ -1173179,7 +1173206,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Songkhla",
-      "Cases":696.0,
+      "Cases":695.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":69.0,
@@ -1173395,7 +1173422,7 @@
    {
       "Date":"2021-10-23",
       "Province":"Ubon Ratchathani",
-      "Cases":150.0,
+      "Cases":135.0,
       "Cases Area Prison":15.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
