@@ -1186274,7 +1186274,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Bangkok",
-      "Cases":778.0,
+      "Cases":758.0,
       "Cases Area Prison":19.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1186382,7 +1186382,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Chai Nat",
-      "Cases":21.0,
+      "Cases":20.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1186571,7 +1186571,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Kalasin",
-      "Cases":59.0,
+      "Cases":57.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":26.0,
@@ -1186652,7 +1186652,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Khon Kaen",
-      "Cases":66.0,
+      "Cases":170.0,
       "Cases Area Prison":66.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1186976,7 +1186976,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Nakhon Ratchasima",
-      "Cases":160.0,
+      "Cases":155.0,
       "Cases Area Prison":5.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1187003,7 +1187003,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Nakhon Sawan",
-      "Cases":97.0,
+      "Cases":91.0,
       "Cases Area Prison":6.0,
       "Cases Imported":0.0,
       "Cases Proactive":20.0,
@@ -1187165,7 +1187165,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Nonthaburi",
-      "Cases":102.0,
+      "Cases":100.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":6.0,
@@ -1187219,7 +1187219,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Pattani",
-      "Cases":669.0,
+      "Cases":666.0,
       "Cases Area Prison":3.0,
       "Cases Imported":0.0,
       "Cases Proactive":17.0,
@@ -1187489,7 +1187489,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Phuket",
-      "Cases":63.0,
+      "Cases":61.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1187543,7 +1187543,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Prachuap Khiri Khan",
-      "Cases":282.0,
+      "Cases":281.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1187569,8 +1187569,35 @@
    },
    {
       "Date":"2021-10-30",
+      "Province":"Prison",
+      "Cases":126.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Hospitalized Severe":null,
+      "Positive Rate Dash":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2021-10-30",
       "Province":"Ranong",
-      "Cases":20.0,
+      "Cases":18.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1187732,7 +1187759,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Samut Prakan",
-      "Cases":252.0,
+      "Cases":251.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":3.0,
@@ -1187840,7 +1187867,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Satun",
-      "Cases":98.0,
+      "Cases":97.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1187921,7 +1187948,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Songkhla",
-      "Cases":564.0,
+      "Cases":548.0,
       "Cases Area Prison":16.0,
       "Cases Imported":0.0,
       "Cases Proactive":27.0,
@@ -1188029,7 +1188056,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Surin",
-      "Cases":47.0,
+      "Cases":46.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1188056,7 +1188083,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Tak",
-      "Cases":284.0,
+      "Cases":281.0,
       "Cases Area Prison":1.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1188245,7 +1188272,7 @@
    {
       "Date":"2021-10-30",
       "Province":"Yala",
-      "Cases":426.0,
+      "Cases":425.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
