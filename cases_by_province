@@ -1188380,7 +1188380,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Bangkok",
-      "Cases":639.0,
+      "Cases":630.0,
       "Cases Area Prison":7.0,
       "Cases Imported":2.0,
       "Cases Proactive":15.0,
@@ -1188461,7 +1188461,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Chachoengsao",
-      "Cases":93.0,
+      "Cases":90.0,
       "Cases Area Prison":3.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1188569,7 +1188569,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Chiang Mai",
-      "Cases":397.0,
+      "Cases":394.0,
       "Cases Area Prison":3.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1188692,7 +1188692,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":32.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Hospitalized Severe":7.0,
       "Positive Rate Dash":null,
       "Tests":null,
@@ -1188704,7 +1188704,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Kamphaeng Phet",
-      "Cases":26.0,
+      "Cases":22.0,
       "Cases Area Prison":1.0,
       "Cases Imported":3.0,
       "Cases Proactive":0.0,
@@ -1188758,7 +1188758,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Khon Kaen",
-      "Cases":207.0,
+      "Cases":112.0,
       "Cases Area Prison":95.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189136,7 +1189136,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Nakhon Si Thammarat",
-      "Cases":575.0,
+      "Cases":574.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189190,7 +1189190,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Narathiwat",
-      "Cases":290.0,
+      "Cases":289.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":4.0,
@@ -1189298,7 +1189298,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Pathum Thani",
-      "Cases":71.0,
+      "Cases":67.0,
       "Cases Area Prison":4.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189325,7 +1189325,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Pattani",
-      "Cases":559.0,
+      "Cases":558.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":24.0,
@@ -1189433,7 +1189433,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Phetchabun",
-      "Cases":55.0,
+      "Cases":42.0,
       "Cases Area Prison":13.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189460,7 +1189460,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Phetchaburi",
-      "Cases":105.0,
+      "Cases":104.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189595,7 +1189595,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Phuket",
-      "Cases":62.0,
+      "Cases":59.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":0.0,
@@ -1189622,7 +1189622,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Prachinburi",
-      "Cases":144.0,
+      "Cases":143.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189649,7 +1189649,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Prachuap Khiri Khan",
-      "Cases":152.0,
+      "Cases":150.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1189672,6 +1189672,33 @@
       "Vac Given 2 Cum":null,
       "Vac Given 3 Cum":null,
       "Health District Number":"5"
+   },
+   {
+      "Date":"2021-10-31",
+      "Province":"Prison",
+      "Cases":330.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Hospitalized Severe":null,
+      "Positive Rate Dash":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
    },
    {
       "Date":"2021-10-31",
@@ -1189730,7 +1189757,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Rayong",
-      "Cases":287.0,
+      "Cases":286.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1189784,7 +1189811,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Sa Kaeo",
-      "Cases":82.0,
+      "Cases":70.0,
       "Cases Area Prison":10.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1190027,7 +1190054,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Songkhla",
-      "Cases":585.0,
+      "Cases":583.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":143.0,
@@ -1190135,7 +1190162,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Surin",
-      "Cases":201.0,
+      "Cases":17.0,
       "Cases Area Prison":184.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1190189,7 +1190216,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Trang",
-      "Cases":282.0,
+      "Cases":280.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1190270,7 +1190297,7 @@
    {
       "Date":"2021-10-31",
       "Province":"Udon Thani",
-      "Cases":141.0,
+      "Cases":140.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1190339,7 +1190366,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":8.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":null,
       "Tests":null,
