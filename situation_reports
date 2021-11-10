@@ -24005,9 +24005,9 @@
       "Tested Proactive Cum":null,
       "Tested Quarantine":null,
       "Tested Quarantine Cum":null,
-      "W3 CFR 15-39":null,
-      "W3 CFR 40-59":null,
-      "W3 CFR 60-":null,
+      "W3 CFR 15-39":0.1,
+      "W3 CFR 40-59":0.81,
+      "W3 CFR 60-":5.91,
       "W3 Time To Treatment Avg":null,
       "W3 Time To Treatment Max":null,
       "W3 Time To Treatment Min":null
