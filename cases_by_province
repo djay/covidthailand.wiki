@@ -1075836,8 +1075836,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0658199319,
       "Tests":179.429,
-      "Vac Given 1 Cum":76102.0,
-      "Vac Given 2 Cum":25907.0,
+      "Vac Given 1 Cum":76101.0,
+      "Vac Given 2 Cum":25908.0,
       "Vac Given 3 Cum":2479.0,
       "Health District Number":"3"
    },
@@ -1077969,8 +1077969,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0583334659,
       "Tests":null,
-      "Vac Given 1 Cum":77956.0,
-      "Vac Given 2 Cum":29098.0,
+      "Vac Given 1 Cum":77955.0,
+      "Vac Given 2 Cum":29099.0,
       "Vac Given 3 Cum":2502.0,
       "Health District Number":"3"
    },
@@ -1080102,8 +1080102,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0530628571,
       "Tests":null,
-      "Vac Given 1 Cum":79529.0,
-      "Vac Given 2 Cum":30391.0,
+      "Vac Given 1 Cum":79528.0,
+      "Vac Given 2 Cum":30392.0,
       "Vac Given 3 Cum":2511.0,
       "Health District Number":"3"
    },
@@ -1082235,8 +1082235,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.04365,
       "Tests":null,
-      "Vac Given 1 Cum":82876.0,
-      "Vac Given 2 Cum":32128.0,
+      "Vac Given 1 Cum":82875.0,
+      "Vac Given 2 Cum":32130.0,
       "Vac Given 3 Cum":2540.0,
       "Health District Number":"3"
    },
@@ -1084369,7 +1084369,7 @@
       "Positive Rate Dash":0.0445479517,
       "Tests":null,
       "Vac Given 1 Cum":84781.0,
-      "Vac Given 2 Cum":33340.0,
+      "Vac Given 2 Cum":33342.0,
       "Vac Given 3 Cum":2547.0,
       "Health District Number":"3"
    },
@@ -1086502,7 +1086502,7 @@
       "Positive Rate Dash":0.0424615,
       "Tests":null,
       "Vac Given 1 Cum":85796.0,
-      "Vac Given 2 Cum":33340.0,
+      "Vac Given 2 Cum":33342.0,
       "Vac Given 3 Cum":2547.0,
       "Health District Number":"3"
    },
@@ -1088635,7 +1088635,7 @@
       "Positive Rate Dash":0.0440649794,
       "Tests":null,
       "Vac Given 1 Cum":85796.0,
-      "Vac Given 2 Cum":33340.0,
+      "Vac Given 2 Cum":33342.0,
       "Vac Given 3 Cum":2547.0,
       "Health District Number":"3"
    },
@@ -1090768,7 +1090768,7 @@
       "Positive Rate Dash":0.0531423837,
       "Tests":null,
       "Vac Given 1 Cum":87260.0,
-      "Vac Given 2 Cum":35732.0,
+      "Vac Given 2 Cum":35734.0,
       "Vac Given 3 Cum":2622.0,
       "Health District Number":"3"
    },
@@ -1092901,7 +1092901,7 @@
       "Positive Rate Dash":0.0572844104,
       "Tests":null,
       "Vac Given 1 Cum":88036.0,
-      "Vac Given 2 Cum":39535.0,
+      "Vac Given 2 Cum":39537.0,
       "Vac Given 3 Cum":2910.0,
       "Health District Number":"3"
    },
@@ -1095034,7 +1095034,7 @@
       "Positive Rate Dash":0.0466451967,
       "Tests":null,
       "Vac Given 1 Cum":89178.0,
-      "Vac Given 2 Cum":42674.0,
+      "Vac Given 2 Cum":42676.0,
       "Vac Given 3 Cum":2959.0,
       "Health District Number":"3"
    },
@@ -1097167,7 +1097167,7 @@
       "Positive Rate Dash":0.0519659188,
       "Tests":null,
       "Vac Given 1 Cum":91672.0,
-      "Vac Given 2 Cum":45377.0,
+      "Vac Given 2 Cum":45378.0,
       "Vac Given 3 Cum":3026.0,
       "Health District Number":"3"
    },
@@ -1099300,7 +1099300,7 @@
       "Positive Rate Dash":0.0467295474,
       "Tests":null,
       "Vac Given 1 Cum":93341.0,
-      "Vac Given 2 Cum":47961.0,
+      "Vac Given 2 Cum":47962.0,
       "Vac Given 3 Cum":3094.0,
       "Health District Number":"3"
    },
@@ -1101433,7 +1101433,7 @@
       "Positive Rate Dash":0.043998544,
       "Tests":null,
       "Vac Given 1 Cum":94626.0,
-      "Vac Given 2 Cum":48726.0,
+      "Vac Given 2 Cum":48727.0,
       "Vac Given 3 Cum":3097.0,
       "Health District Number":"3"
    },
@@ -1103566,7 +1103566,7 @@
       "Positive Rate Dash":0.0423058649,
       "Tests":null,
       "Vac Given 1 Cum":95334.0,
-      "Vac Given 2 Cum":48726.0,
+      "Vac Given 2 Cum":48727.0,
       "Vac Given 3 Cum":3097.0,
       "Health District Number":"3"
    },
@@ -1105699,7 +1105699,7 @@
       "Positive Rate Dash":0.0362168894,
       "Tests":null,
       "Vac Given 1 Cum":96228.0,
-      "Vac Given 2 Cum":51287.0,
+      "Vac Given 2 Cum":51288.0,
       "Vac Given 3 Cum":3176.0,
       "Health District Number":"3"
    },
@@ -1107832,7 +1107832,7 @@
       "Positive Rate Dash":0.0318491803,
       "Tests":null,
       "Vac Given 1 Cum":97799.0,
-      "Vac Given 2 Cum":54535.0,
+      "Vac Given 2 Cum":54536.0,
       "Vac Given 3 Cum":3247.0,
       "Health District Number":"3"
    },
@@ -1109965,7 +1109965,7 @@
       "Positive Rate Dash":0.0328046231,
       "Tests":null,
       "Vac Given 1 Cum":98768.0,
-      "Vac Given 2 Cum":57708.0,
+      "Vac Given 2 Cum":57709.0,
       "Vac Given 3 Cum":3309.0,
       "Health District Number":"3"
    },
@@ -1112097,8 +1112097,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0289917785,
       "Tests":null,
-      "Vac Given 1 Cum":100114.0,
-      "Vac Given 2 Cum":60986.0,
+      "Vac Given 1 Cum":100115.0,
+      "Vac Given 2 Cum":60987.0,
       "Vac Given 3 Cum":3373.0,
       "Health District Number":"3"
    },
@@ -1114230,8 +1114230,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0337488133,
       "Tests":null,
-      "Vac Given 1 Cum":105509.0,
-      "Vac Given 2 Cum":61575.0,
+      "Vac Given 1 Cum":105518.0,
+      "Vac Given 2 Cum":61576.0,
       "Vac Given 3 Cum":3493.0,
       "Health District Number":"3"
    },
@@ -1116363,8 +1116363,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0368378609,
       "Tests":null,
-      "Vac Given 1 Cum":106201.0,
-      "Vac Given 2 Cum":62462.0,
+      "Vac Given 1 Cum":106210.0,
+      "Vac Given 2 Cum":62463.0,
       "Vac Given 3 Cum":3494.0,
       "Health District Number":"3"
    },
@@ -1118496,8 +1118496,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.038915995,
       "Tests":null,
-      "Vac Given 1 Cum":106209.0,
-      "Vac Given 2 Cum":63360.0,
+      "Vac Given 1 Cum":106218.0,
+      "Vac Given 2 Cum":63361.0,
       "Vac Given 3 Cum":3496.0,
       "Health District Number":"3"
    },
@@ -1120629,8 +1120629,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0373380095,
       "Tests":null,
-      "Vac Given 1 Cum":107237.0,
-      "Vac Given 2 Cum":65173.0,
+      "Vac Given 1 Cum":107246.0,
+      "Vac Given 2 Cum":65174.0,
       "Vac Given 3 Cum":3522.0,
       "Health District Number":"3"
    },
@@ -1122762,8 +1122762,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0451671233,
       "Tests":null,
-      "Vac Given 1 Cum":108743.0,
-      "Vac Given 2 Cum":68485.0,
+      "Vac Given 1 Cum":108752.0,
+      "Vac Given 2 Cum":68486.0,
       "Vac Given 3 Cum":3551.0,
       "Health District Number":"3"
    },
@@ -1124895,8 +1124895,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0469348209,
       "Tests":null,
-      "Vac Given 1 Cum":109195.0,
-      "Vac Given 2 Cum":70360.0,
+      "Vac Given 1 Cum":109204.0,
+      "Vac Given 2 Cum":70361.0,
       "Vac Given 3 Cum":3581.0,
       "Health District Number":"3"
    },
@@ -1127028,8 +1127028,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0344239845,
       "Tests":null,
-      "Vac Given 1 Cum":110597.0,
-      "Vac Given 2 Cum":73183.0,
+      "Vac Given 1 Cum":110606.0,
+      "Vac Given 2 Cum":73184.0,
       "Vac Given 3 Cum":3624.0,
       "Health District Number":"3"
    },
@@ -1129161,8 +1129161,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0263855544,
       "Tests":null,
-      "Vac Given 1 Cum":110664.0,
-      "Vac Given 2 Cum":76124.0,
+      "Vac Given 1 Cum":110673.0,
+      "Vac Given 2 Cum":76125.0,
       "Vac Given 3 Cum":3670.0,
       "Health District Number":"3"
    },
@@ -1131294,8 +1131294,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0246117131,
       "Tests":null,
-      "Vac Given 1 Cum":111019.0,
-      "Vac Given 2 Cum":76124.0,
+      "Vac Given 1 Cum":111028.0,
+      "Vac Given 2 Cum":76125.0,
       "Vac Given 3 Cum":3670.0,
       "Health District Number":"3"
    },
@@ -1133400,8 +1133400,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0211907806,
       "Tests":null,
-      "Vac Given 1 Cum":111019.0,
-      "Vac Given 2 Cum":76124.0,
+      "Vac Given 1 Cum":111028.0,
+      "Vac Given 2 Cum":76125.0,
       "Vac Given 3 Cum":3670.0,
       "Health District Number":"3"
    },
@@ -1135506,8 +1135506,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0176321752,
       "Tests":null,
-      "Vac Given 1 Cum":111574.0,
-      "Vac Given 2 Cum":78607.0,
+      "Vac Given 1 Cum":111583.0,
+      "Vac Given 2 Cum":78608.0,
       "Vac Given 3 Cum":3699.0,
       "Health District Number":"3"
    },
@@ -1137639,8 +1137639,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":112599.0,
-      "Vac Given 2 Cum":81729.0,
+      "Vac Given 1 Cum":112636.0,
+      "Vac Given 2 Cum":81730.0,
       "Vac Given 3 Cum":3734.0,
       "Health District Number":"3"
    },
@@ -1139745,8 +1139745,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0036311927,
       "Tests":null,
-      "Vac Given 1 Cum":114041.0,
-      "Vac Given 2 Cum":83164.0,
+      "Vac Given 1 Cum":114078.0,
+      "Vac Given 2 Cum":83165.0,
       "Vac Given 3 Cum":3748.0,
       "Health District Number":"3"
    },
@@ -1141851,8 +1141851,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0041306797,
       "Tests":null,
-      "Vac Given 1 Cum":116575.0,
-      "Vac Given 2 Cum":87099.0,
+      "Vac Given 1 Cum":116616.0,
+      "Vac Given 2 Cum":87100.0,
       "Vac Given 3 Cum":3853.0,
       "Health District Number":"3"
    },
@@ -1143957,8 +1143957,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0055206954,
       "Tests":null,
-      "Vac Given 1 Cum":118074.0,
-      "Vac Given 2 Cum":88505.0,
+      "Vac Given 1 Cum":118117.0,
+      "Vac Given 2 Cum":88507.0,
       "Vac Given 3 Cum":3854.0,
       "Health District Number":"3"
    },
@@ -1146063,8 +1146063,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0050530973,
       "Tests":null,
-      "Vac Given 1 Cum":118076.0,
-      "Vac Given 2 Cum":89185.0,
+      "Vac Given 1 Cum":118119.0,
+      "Vac Given 2 Cum":89187.0,
       "Vac Given 3 Cum":3854.0,
       "Health District Number":"3"
    },
@@ -1148169,8 +1148169,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0049775965,
       "Tests":null,
-      "Vac Given 1 Cum":118076.0,
-      "Vac Given 2 Cum":89879.0,
+      "Vac Given 1 Cum":118119.0,
+      "Vac Given 2 Cum":89881.0,
       "Vac Given 3 Cum":3854.0,
       "Health District Number":"3"
    },
@@ -1150275,8 +1150275,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0061400341,
       "Tests":null,
-      "Vac Given 1 Cum":118570.0,
-      "Vac Given 2 Cum":92350.0,
+      "Vac Given 1 Cum":118613.0,
+      "Vac Given 2 Cum":92352.0,
       "Vac Given 3 Cum":3881.0,
       "Health District Number":"3"
    },
@@ -1152381,8 +1152381,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0062474844,
       "Tests":null,
-      "Vac Given 1 Cum":120305.0,
-      "Vac Given 2 Cum":94200.0,
+      "Vac Given 1 Cum":120348.0,
+      "Vac Given 2 Cum":94202.0,
       "Vac Given 3 Cum":3916.0,
       "Health District Number":"3"
    },
@@ -1154487,8 +1154487,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0029528067,
       "Tests":null,
-      "Vac Given 1 Cum":121064.0,
-      "Vac Given 2 Cum":94605.0,
+      "Vac Given 1 Cum":121308.0,
+      "Vac Given 2 Cum":94607.0,
       "Vac Given 3 Cum":3917.0,
       "Health District Number":"3"
    },
@@ -1156620,8 +1156620,8 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0102,
       "Tests":null,
-      "Vac Given 1 Cum":123291.0,
-      "Vac Given 2 Cum":96691.0,
+      "Vac Given 1 Cum":123533.0,
+      "Vac Given 2 Cum":96695.0,
       "Vac Given 3 Cum":3939.0,
       "Health District Number":"3"
    },
@@ -1158726,9 +1158726,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0092096774,
       "Tests":null,
-      "Vac Given 1 Cum":124286.0,
-      "Vac Given 2 Cum":100140.0,
-      "Vac Given 3 Cum":3958.0,
+      "Vac Given 1 Cum":124558.0,
+      "Vac Given 2 Cum":100146.0,
+      "Vac Given 3 Cum":3959.0,
       "Health District Number":"3"
    },
    {
@@ -1160832,9 +1160832,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0102751435,
       "Tests":null,
-      "Vac Given 1 Cum":124286.0,
-      "Vac Given 2 Cum":100862.0,
-      "Vac Given 3 Cum":3958.0,
+      "Vac Given 1 Cum":124558.0,
+      "Vac Given 2 Cum":100868.0,
+      "Vac Given 3 Cum":3959.0,
       "Health District Number":"3"
    },
    {
@@ -1162938,9 +1162938,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0119856977,
       "Tests":null,
-      "Vac Given 1 Cum":124286.0,
-      "Vac Given 2 Cum":100862.0,
-      "Vac Given 3 Cum":3958.0,
+      "Vac Given 1 Cum":124558.0,
+      "Vac Given 2 Cum":100868.0,
+      "Vac Given 3 Cum":3959.0,
       "Health District Number":"3"
    },
    {
@@ -1165071,9 +1165071,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0109807692,
       "Tests":null,
-      "Vac Given 1 Cum":127073.0,
-      "Vac Given 2 Cum":102069.0,
-      "Vac Given 3 Cum":3959.0,
+      "Vac Given 1 Cum":127345.0,
+      "Vac Given 2 Cum":102075.0,
+      "Vac Given 3 Cum":3960.0,
       "Health District Number":"3"
    },
    {
@@ -1167204,9 +1167204,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0139755733,
       "Tests":null,
-      "Vac Given 1 Cum":130290.0,
-      "Vac Given 2 Cum":104293.0,
-      "Vac Given 3 Cum":3981.0,
+      "Vac Given 1 Cum":130563.0,
+      "Vac Given 2 Cum":104299.0,
+      "Vac Given 3 Cum":3982.0,
       "Health District Number":"3"
    },
    {
@@ -1169310,9 +1169310,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0183347783,
       "Tests":null,
-      "Vac Given 1 Cum":133152.0,
-      "Vac Given 2 Cum":105423.0,
-      "Vac Given 3 Cum":3991.0,
+      "Vac Given 1 Cum":133425.0,
+      "Vac Given 2 Cum":105430.0,
+      "Vac Given 3 Cum":3992.0,
       "Health District Number":"3"
    },
    {
@@ -1171416,9 +1171416,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0047216536,
       "Tests":null,
-      "Vac Given 1 Cum":133152.0,
-      "Vac Given 2 Cum":105423.0,
-      "Vac Given 3 Cum":3991.0,
+      "Vac Given 1 Cum":133425.0,
+      "Vac Given 2 Cum":105430.0,
+      "Vac Given 3 Cum":3992.0,
       "Health District Number":"3"
    },
    {
@@ -1173522,9 +1173522,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0056874677,
       "Tests":null,
-      "Vac Given 1 Cum":133154.0,
-      "Vac Given 2 Cum":105423.0,
-      "Vac Given 3 Cum":3991.0,
+      "Vac Given 1 Cum":133427.0,
+      "Vac Given 2 Cum":105430.0,
+      "Vac Given 3 Cum":3992.0,
       "Health District Number":"3"
    },
    {
@@ -1175628,9 +1175628,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0055304173,
       "Tests":null,
-      "Vac Given 1 Cum":133154.0,
-      "Vac Given 2 Cum":105423.0,
-      "Vac Given 3 Cum":3991.0,
+      "Vac Given 1 Cum":133427.0,
+      "Vac Given 2 Cum":105430.0,
+      "Vac Given 3 Cum":3992.0,
       "Health District Number":"3"
    },
    {
@@ -1177734,9 +1177734,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":133154.0,
-      "Vac Given 2 Cum":105425.0,
-      "Vac Given 3 Cum":3991.0,
+      "Vac Given 1 Cum":133427.0,
+      "Vac Given 2 Cum":105432.0,
+      "Vac Given 3 Cum":3992.0,
       "Health District Number":"3"
    },
    {
@@ -1179840,9 +1179840,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":134588.0,
-      "Vac Given 2 Cum":106049.0,
-      "Vac Given 3 Cum":4019.0,
+      "Vac Given 1 Cum":134861.0,
+      "Vac Given 2 Cum":106056.0,
+      "Vac Given 3 Cum":4020.0,
       "Health District Number":"3"
    },
    {
@@ -1181946,9 +1181946,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":136236.0,
-      "Vac Given 2 Cum":107862.0,
-      "Vac Given 3 Cum":4043.0,
+      "Vac Given 1 Cum":136508.0,
+      "Vac Given 2 Cum":107869.0,
+      "Vac Given 3 Cum":4044.0,
       "Health District Number":"3"
    },
    {
@@ -1184052,9 +1184052,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":137672.0,
-      "Vac Given 2 Cum":109470.0,
-      "Vac Given 3 Cum":4045.0,
+      "Vac Given 1 Cum":137944.0,
+      "Vac Given 2 Cum":109477.0,
+      "Vac Given 3 Cum":4046.0,
       "Health District Number":"3"
    },
    {
@@ -1186158,9 +1186158,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":139411.0,
-      "Vac Given 2 Cum":112701.0,
-      "Vac Given 3 Cum":4052.0,
+      "Vac Given 1 Cum":139683.0,
+      "Vac Given 2 Cum":112709.0,
+      "Vac Given 3 Cum":4053.0,
       "Health District Number":"3"
    },
    {
@@ -1188264,9 +1188264,9 @@
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":0.0,
       "Tests":null,
-      "Vac Given 1 Cum":139709.0,
-      "Vac Given 2 Cum":114575.0,
-      "Vac Given 3 Cum":4085.0,
+      "Vac Given 1 Cum":139985.0,
+      "Vac Given 2 Cum":114584.0,
+      "Vac Given 3 Cum":4086.0,
       "Health District Number":"3"
    },
    {
@@ -1215515,7 +1215515,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Bangkok",
-      "Cases":761.0,
+      "Cases":752.0,
       "Cases Area Prison":9.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1215557,7 +1215557,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":5.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Hospitalized Severe":3.0,
       "Positive Rate Dash":null,
       "Tests":null,
@@ -1215677,7 +1215677,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Chanthaburi",
-      "Cases":132.0,
+      "Cases":131.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":79.0,
@@ -1215704,7 +1215704,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Chiang Mai",
-      "Cases":418.0,
+      "Cases":391.0,
       "Cases Area Prison":27.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1215731,7 +1215731,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Chiang Rai",
-      "Cases":53.0,
+      "Cases":51.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1215758,7 +1215758,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Chonburi",
-      "Cases":224.0,
+      "Cases":222.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1216205,7 +1216205,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":6.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Hospitalized Severe":0.0,
       "Positive Rate Dash":null,
       "Tests":null,
@@ -1216217,7 +1216217,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Nakhon Ratchasima",
-      "Cases":238.0,
+      "Cases":122.0,
       "Cases Area Prison":116.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1216244,7 +1216244,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Nakhon Sawan",
-      "Cases":100.0,
+      "Cases":94.0,
       "Cases Area Prison":6.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1216325,7 +1216325,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Narathiwat",
-      "Cases":191.0,
+      "Cases":190.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1216406,7 +1216406,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Nonthaburi",
-      "Cases":90.0,
+      "Cases":89.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1216460,7 +1216460,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Pattani",
-      "Cases":368.0,
+      "Cases":355.0,
       "Cases Area Prison":11.0,
       "Cases Imported":2.0,
       "Cases Proactive":15.0,
@@ -1216730,7 +1216730,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Phuket",
-      "Cases":73.0,
+      "Cases":70.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":0.0,
@@ -1216810,8 +1216810,35 @@
    },
    {
       "Date":"2021-11-11",
+      "Province":"Prison",
+      "Cases":240.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Hospitalized Severe":null,
+      "Positive Rate Dash":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2021-11-11",
       "Province":"Ranong",
-      "Cases":14.0,
+      "Cases":13.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":8.0,
@@ -1216973,7 +1217000,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Samut Prakan",
-      "Cases":281.0,
+      "Cases":262.0,
       "Cases Area Prison":17.0,
       "Cases Imported":2.0,
       "Cases Proactive":3.0,
@@ -1217000,7 +1217027,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Samut Sakhon",
-      "Cases":69.0,
+      "Cases":67.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1217081,7 +1217108,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Satun",
-      "Cases":93.0,
+      "Cases":92.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1217135,7 +1217162,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Sisaket",
-      "Cases":71.0,
+      "Cases":59.0,
       "Cases Area Prison":12.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1217162,7 +1217189,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Songkhla",
-      "Cases":524.0,
+      "Cases":496.0,
       "Cases Area Prison":28.0,
       "Cases Imported":0.0,
       "Cases Proactive":36.0,
@@ -1217216,7 +1217243,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Suphan Buri",
-      "Cases":75.0,
+      "Cases":68.0,
       "Cases Area Prison":7.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1217324,7 +1217351,7 @@
    {
       "Date":"2021-11-11",
       "Province":"Trang",
-      "Cases":163.0,
+      "Cases":162.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
