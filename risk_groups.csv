@@ -1,23 +1,23 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,867462
-อื่นๆ,Unknown,489963
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,239582
-อยู่ระหว่างการสอบสวน,Investigating,196045
-ทัณฑสถาน/เรือนจำ,Prison,80950
-สถานที่ทำงาน,Work,62782
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,40869
-ระบุไม่ได้,Unknown,23116
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,870472
+อื่นๆ,Unknown,491281
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,239806
+อยู่ระหว่างการสอบสวน,Investigating,197136
+ทัณฑสถาน/เรือนจำ,Prison,81721
+สถานที่ทำงาน,Work,62937
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,41202
+ระบุไม่ได้,Unknown,23120
 Cluster สมุทรสาคร,Work,17900
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,8382
-สถานบันเทิง,Entertainment,4828
-ตรวจก่อนทำหัตถการ,Unknown,4031
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,8394
+สถานบันเทิง,Entertainment,4829
+ตรวจก่อนทำหัตถการ,Unknown,4061
 State Quarantine,Imported,3330
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,2993
-ปอดอักเสบ (Pneumonia),Pneumonia,1985
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,1597
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,3007
+ปอดอักเสบ (Pneumonia),Pneumonia,1986
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,1600
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1307
 Cluster ผับ Thonglor,Entertainment,1094
-พิธีกรรมทางศาสนา,Community,987
+พิธีกรรมทางศาสนา,Community,1008
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,925
 Cluster บางแค,Community,678
 Cluster คลองเตย,Community,674
@@ -27,9 +27,9 @@ Cluster ระยอง,Community,483
 Cluster ตลาดสี่มุมเมือง,Community,344
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,331
 สนามมวย,Entertainment,282
-สถานศึกษา,Work,183
-Phuket Sandbox,Imported,164
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,164
+สถานศึกษา,Work,193
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,169
+Phuket Sandbox,Imported,165
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,153
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
@@ -46,7 +46,7 @@ Cluster โรงงาน Big Star,Work,65
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,50
-Test and Go,Imported,46
+Test and Go,Imported,48
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 สัมผัสผู้ป่วยยืนยัน,Contact,38
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
