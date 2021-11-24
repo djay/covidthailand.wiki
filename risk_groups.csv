@@ -1,23 +1,23 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,875779
-อื่นๆ,Unknown,494068
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,240060
-อยู่ระหว่างการสอบสวน,Investigating,198723
-ทัณฑสถาน/เรือนจำ,Prison,82378
-สถานที่ทำงาน,Work,63305
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,41458
-ระบุไม่ได้,Unknown,23263
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,878620
+อื่นๆ,Unknown,495903
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,240330
+อยู่ระหว่างการสอบสวน,Investigating,199032
+ทัณฑสถาน/เรือนจำ,Prison,82606
+สถานที่ทำงาน,Work,63436
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,41579
+ระบุไม่ได้,Unknown,23271
 Cluster สมุทรสาคร,Work,17900
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,8438
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,8477
 สถานบันเทิง,Entertainment,4830
-ตรวจก่อนทำหัตถการ,Unknown,4094
-State Quarantine,Imported,3334
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,3020
+ตรวจก่อนทำหัตถการ,Unknown,4119
+State Quarantine,Imported,3337
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,3035
 ปอดอักเสบ (Pneumonia),Pneumonia,1986
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,1602
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,1603
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1307
+พิธีกรรมทางศาสนา,Community,1109
 Cluster ผับ Thonglor,Entertainment,1094
-พิธีกรรมทางศาสนา,Community,1091
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,925
 Cluster บางแค,Community,678
 Cluster คลองเตย,Community,674
@@ -27,9 +27,9 @@ Cluster ระยอง,Community,483
 Cluster ตลาดสี่มุมเมือง,Community,344
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,333
 สนามมวย,Entertainment,282
-สถานศึกษา,Work,193
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,173
-Phuket Sandbox,Imported,167
+สถานศึกษา,Work,198
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,174
+Phuket Sandbox,Imported,168
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,153
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
@@ -44,36 +44,36 @@ Cluster บ่อนไก่อ่างทอง,Entertainment,69
 Cluster โรงงาน QPP ประจวบฯ,Work,69
 Cluster โรงงาน Big Star,Work,65
 Cluster ชลบุรี,Entertainment,62
+Test and Go,Imported,59
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
-Test and Go,Imported,53
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,50
 Cluster Memory 90's กรุงเทพมหานคร,Entertainment,40
 สัมผัสผู้ป่วยยืนยัน,Contact,38
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ACF รองเมือง,Entertainment,24
-Cluster มหาสารคาม,Entertainment,23
 ACF สนามกีฬาธูปะเตมีย์,Entertainment,23
+Cluster มหาสารคาม,Entertainment,23
 Cluster New Jazz กรุงเทพมหานคร,Entertainment,23
 10.อื่นๆ,Unknown,22
 Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
 สัมผัสใกล้ชิดผู้ป่วยยันยันก่อนหน้า,Contact,18
-Cluster ห้างแสงทอง (สายล่าง),Community,16
 Cluster บริษัทศรีสวัสดิ์,Work,16
+Cluster ห้างแสงทอง (สายล่าง),Community,16
 Cluster ตลาดบางพลี,Work,15
 อื่น,Unknown,14
 สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,13
+2.สัมผัสผู้ติดเชื้อ,Contact,12
 Cluster จันทบุรี (ชาวกินี ),Entertainment,12
 Cluster บ่อนเทพารักษ์,Community,12
-2.สัมผัสผู้ติดเชื้อ,Contact,12
 Cluster The Lounge Salaya,Entertainment,11
 Cluster Icon siam,Community,11
 สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,Contact,11
-Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 อยู่ระหว่างสอบสวน,Unknown,9
+Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 ระหว่างการสอบสวนโรค,Investigating,8
-Cluster โรงงาน standard can,Work,7
 "อยู่ระหว่างการสอบสวน
 ",Investigating,7
+Cluster โรงงาน standard can,Work,7
 สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,6
 Cluster ตราด,Community,6
 "สัมผัสผู้ติดเชื้อยืนยัน
