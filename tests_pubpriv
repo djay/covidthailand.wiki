@@ -7588,5 +7588,82 @@
       "Tests Private":null,
       "Pos Public":null,
       "Tests Public":null
+   },
+   {
+      "Date":"2021-11-21",
+      "% Detection":12.7260780856,
+      "% Detection Private":null,
+      "Pos":3680.0,
+      "Pos Private":null,
+      "Tests":28917.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
+   },
+   {
+      "Date":"2021-11-22",
+      "% Detection":11.22018109,
+      "% Detection Private":null,
+      "Pos":5155.0,
+      "Pos Private":null,
+      "Tests":45944.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
+   },
+   {
+      "Date":"2021-11-23",
+      "% Detection":11.5786321267,
+      "% Detection Private":null,
+      "Pos":6186.0,
+      "Pos Private":null,
+      "Tests":53426.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
+   },
+   {
+      "Date":"2021-11-24",
+      "% Detection":11.2175607755,
+      "% Detection Private":null,
+      "Pos":5468.0,
+      "Pos Private":null,
+      "Tests":48745.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
+   },
+   {
+      "Date":"2021-11-25",
+      "% Detection":11.6793991972,
+      "% Detection Private":null,
+      "Pos":4510.0,
+      "Pos Private":null,
+      "Tests":38615.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
+   },
+   {
+      "Date":"2021-11-26",
+      "% Detection":10.6419807187,
+      "% Detection Private":null,
+      "Pos":4857.0,
+      "Pos Private":null,
+      "Tests":45640.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
+   },
+   {
+      "Date":"2021-11-27",
+      "% Detection":13.5072644899,
+      "% Detection Private":null,
+      "Pos":4323.0,
+      "Pos Private":null,
+      "Tests":32005.0,
+      "Tests Private":null,
+      "Pos Public":null,
+      "Tests Public":null
    }
 ]
