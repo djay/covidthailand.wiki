@@ -1241502,7 +1241502,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Ang Thong",
-      "Cases":3.0,
+      "Cases":31.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241528,7 +1241528,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Bangkok",
-      "Cases":637.0,
+      "Cases":572.0,
       "Cases Area Prison":41.0,
       "Cases Imported":13.0,
       "Cases Proactive":0.0,
@@ -1241543,7 +1241543,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":583.0,
-      "Deaths":3.0,
+      "Deaths":2.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1241554,7 +1241554,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Bueng Kan",
-      "Cases":17.0,
+      "Cases":33.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241580,7 +1241580,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Buriram",
-      "Cases":24.0,
+      "Cases":23.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241606,7 +1241606,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chachoengsao",
-      "Cases":54.0,
+      "Cases":55.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241632,7 +1241632,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chai Nat",
-      "Cases":6.0,
+      "Cases":3.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241658,7 +1241658,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chaiyaphum",
-      "Cases":3.0,
+      "Cases":1.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241684,7 +1241684,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chanthaburi",
-      "Cases":15.0,
+      "Cases":23.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241710,7 +1241710,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chiang Mai",
-      "Cases":90.0,
+      "Cases":68.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241736,7 +1241736,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chiang Rai",
-      "Cases":13.0,
+      "Cases":17.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241762,7 +1241762,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chonburi",
-      "Cases":173.0,
+      "Cases":160.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1241788,7 +1241788,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Chumphon",
-      "Cases":60.0,
+      "Cases":31.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241803,7 +1241803,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":59.0,
-      "Deaths":0.0,
+      "Deaths":2.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1241814,7 +1241814,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Kalasin",
-      "Cases":6.0,
+      "Cases":15.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241840,7 +1241840,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Kamphaeng Phet",
-      "Cases":3.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1241866,7 +1241866,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Kanchanaburi",
-      "Cases":24.0,
+      "Cases":21.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1241892,7 +1241892,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Khon Kaen",
-      "Cases":50.0,
+      "Cases":99.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241918,7 +1241918,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Krabi",
-      "Cases":59.0,
+      "Cases":56.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241933,7 +1241933,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":59.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1241944,7 +1241944,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Lampang",
-      "Cases":22.0,
+      "Cases":38.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241970,7 +1241970,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Lamphun",
-      "Cases":12.0,
+      "Cases":10.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1241996,7 +1241996,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Loei",
-      "Cases":19.0,
+      "Cases":12.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242022,7 +1242022,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Lopburi",
-      "Cases":23.0,
+      "Cases":31.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242048,7 +1242048,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Mae Hong Son",
-      "Cases":40.0,
+      "Cases":30.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242074,7 +1242074,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Maha Sarakham",
-      "Cases":8.0,
+      "Cases":11.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242100,7 +1242100,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Mukdahan",
-      "Cases":4.0,
+      "Cases":1.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1242126,7 +1242126,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nakhon Nayok",
-      "Cases":12.0,
+      "Cases":6.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242152,7 +1242152,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nakhon Pathom",
-      "Cases":0.0,
+      "Cases":37.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242178,7 +1242178,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nakhon Phanom",
-      "Cases":3.0,
+      "Cases":2.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242204,7 +1242204,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nakhon Ratchasima",
-      "Cases":51.0,
+      "Cases":52.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242219,7 +1242219,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":51.0,
-      "Deaths":1.0,
+      "Deaths":2.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242230,7 +1242230,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nakhon Sawan",
-      "Cases":65.0,
+      "Cases":89.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242245,7 +1242245,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":65.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242256,7 +1242256,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nakhon Si Thammarat",
-      "Cases":151.0,
+      "Cases":289.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":14.0,
@@ -1242282,7 +1242282,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nan",
-      "Cases":4.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242308,7 +1242308,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Narathiwat",
-      "Cases":33.0,
+      "Cases":25.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242334,7 +1242334,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nong Bua Lamphu",
-      "Cases":8.0,
+      "Cases":4.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242360,7 +1242360,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nong Khai",
-      "Cases":2.0,
+      "Cases":0.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242386,7 +1242386,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Nonthaburi",
-      "Cases":29.0,
+      "Cases":51.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1242412,7 +1242412,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Pathum Thani",
-      "Cases":27.0,
+      "Cases":34.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242438,7 +1242438,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Pattani",
-      "Cases":117.0,
+      "Cases":67.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":37.0,
@@ -1242464,7 +1242464,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phang Nga",
-      "Cases":54.0,
+      "Cases":67.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242490,7 +1242490,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phatthalung",
-      "Cases":43.0,
+      "Cases":60.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242505,7 +1242505,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":43.0,
-      "Deaths":0.0,
+      "Deaths":2.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242516,7 +1242516,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phayao",
-      "Cases":10.0,
+      "Cases":5.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242542,7 +1242542,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phetchabun",
-      "Cases":16.0,
+      "Cases":22.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242568,7 +1242568,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phetchaburi",
-      "Cases":29.0,
+      "Cases":45.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242594,7 +1242594,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phichit",
-      "Cases":3.0,
+      "Cases":5.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242620,7 +1242620,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phitsanulok",
-      "Cases":67.0,
+      "Cases":62.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242646,7 +1242646,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":35.0,
+      "Cases":90.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242661,7 +1242661,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":35.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242672,7 +1242672,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phrae",
-      "Cases":4.0,
+      "Cases":3.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242698,7 +1242698,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Phuket",
-      "Cases":49.0,
+      "Cases":50.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1242724,7 +1242724,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Prachinburi",
-      "Cases":76.0,
+      "Cases":38.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1242739,7 +1242739,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":75.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242750,7 +1242750,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Prachuap Khiri Khan",
-      "Cases":52.0,
+      "Cases":51.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242775,8 +1242775,34 @@
    },
    {
       "Date":"2021-12-16",
+      "Province":"Prison",
+      "Cases":144.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":null,
+      "Positive Rate Dash":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2021-12-16",
       "Province":"Ranong",
-      "Cases":6.0,
+      "Cases":4.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":3.0,
@@ -1242802,7 +1242828,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Ratchaburi",
-      "Cases":43.0,
+      "Cases":49.0,
       "Cases Area Prison":4.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242828,7 +1242854,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Rayong",
-      "Cases":25.0,
+      "Cases":59.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242854,7 +1242880,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Roi Et",
-      "Cases":2.0,
+      "Cases":5.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242869,7 +1242895,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":2.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242880,7 +1242906,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Sa Kaeo",
-      "Cases":36.0,
+      "Cases":16.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":3.0,
@@ -1242932,7 +1242958,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Samut Prakan",
-      "Cases":142.0,
+      "Cases":166.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1242958,7 +1242984,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Samut Sakhon",
-      "Cases":20.0,
+      "Cases":31.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1242973,7 +1242999,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":20.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1242984,7 +1243010,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Samut Songkhram",
-      "Cases":4.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243010,7 +1243036,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Saraburi",
-      "Cases":47.0,
+      "Cases":44.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243036,7 +1243062,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Satun",
-      "Cases":58.0,
+      "Cases":44.0,
       "Cases Area Prison":2.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1243062,7 +1243088,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Sing Buri",
-      "Cases":3.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1243077,7 +1243103,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":2.0,
-      "Deaths":0.0,
+      "Deaths":2.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1243088,7 +1243114,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Sisaket",
-      "Cases":20.0,
+      "Cases":45.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243103,7 +1243129,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":20.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1243114,7 +1243140,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Songkhla",
-      "Cases":149.0,
+      "Cases":105.0,
       "Cases Area Prison":14.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243129,7 +1243155,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":135.0,
-      "Deaths":0.0,
+      "Deaths":5.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1243140,7 +1243166,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Sukhothai",
-      "Cases":26.0,
+      "Cases":8.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243166,7 +1243192,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Suphan Buri",
-      "Cases":38.0,
+      "Cases":28.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":2.0,
@@ -1243181,7 +1243207,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":36.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1243192,7 +1243218,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Surat Thani",
-      "Cases":97.0,
+      "Cases":96.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1243244,7 +1243270,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Tak",
-      "Cases":60.0,
+      "Cases":81.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":6.0,
@@ -1243270,7 +1243296,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Trang",
-      "Cases":71.0,
+      "Cases":59.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243296,7 +1243322,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Trat",
-      "Cases":34.0,
+      "Cases":10.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243322,7 +1243348,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Ubon Ratchathani",
-      "Cases":8.0,
+      "Cases":10.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243337,7 +1243363,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":8.0,
-      "Deaths":0.0,
+      "Deaths":2.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1243348,7 +1243374,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Udon Thani",
-      "Cases":56.0,
+      "Cases":30.0,
       "Cases Area Prison":45.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243374,7 +1243400,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Uthai Thani",
-      "Cases":4.0,
+      "Cases":0.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243400,7 +1243426,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Uttaradit",
-      "Cases":2.0,
+      "Cases":8.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243426,7 +1243452,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Yala",
-      "Cases":45.0,
+      "Cases":68.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1243452,7 +1243478,7 @@
    {
       "Date":"2021-12-16",
       "Province":"Yasothon",
-      "Cases":2.0,
+      "Cases":4.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
