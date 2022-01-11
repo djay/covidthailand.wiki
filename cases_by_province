@@ -1286144,7 +1286144,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Ang Thong",
-      "Cases":10.0,
+      "Cases":30.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286222,7 +1286222,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Buriram",
-      "Cases":82.0,
+      "Cases":191.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286248,7 +1286248,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Chachoengsao",
-      "Cases":86.0,
+      "Cases":17.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":4.0,
@@ -1286326,7 +1286326,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Chanthaburi",
-      "Cases":53.0,
+      "Cases":57.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":9.0,
@@ -1286378,7 +1286378,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Chiang Rai",
-      "Cases":33.0,
+      "Cases":23.0,
       "Cases Area Prison":0.0,
       "Cases Imported":6.0,
       "Cases Proactive":10.0,
@@ -1286430,7 +1286430,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Chumphon",
-      "Cases":35.0,
+      "Cases":43.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286456,7 +1286456,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Kalasin",
-      "Cases":99.0,
+      "Cases":35.0,
       "Cases Area Prison":3.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286638,7 +1286638,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Loei",
-      "Cases":11.0,
+      "Cases":14.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286690,7 +1286690,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Mae Hong Son",
-      "Cases":14.0,
+      "Cases":24.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":9.0,
@@ -1286716,7 +1286716,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Maha Sarakham",
-      "Cases":94.0,
+      "Cases":13.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286742,7 +1286742,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Mukdahan",
-      "Cases":35.0,
+      "Cases":15.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286872,7 +1286872,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Nakhon Sawan",
-      "Cases":61.0,
+      "Cases":57.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":5.0,
@@ -1286924,7 +1286924,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Nan",
-      "Cases":13.0,
+      "Cases":28.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1286950,7 +1286950,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Narathiwat",
-      "Cases":9.0,
+      "Cases":14.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287106,7 +1287106,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Phang Nga",
-      "Cases":45.0,
+      "Cases":94.0,
       "Cases Area Prison":0.0,
       "Cases Imported":4.0,
       "Cases Proactive":0.0,
@@ -1287184,7 +1287184,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Phetchabun",
-      "Cases":57.0,
+      "Cases":37.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287210,7 +1287210,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Phetchaburi",
-      "Cases":23.0,
+      "Cases":99.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287288,7 +1287288,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":57.0,
+      "Cases":53.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287314,7 +1287314,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Phrae",
-      "Cases":15.0,
+      "Cases":11.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":8.0,
@@ -1287366,7 +1287366,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Prachinburi",
-      "Cases":80.0,
+      "Cases":61.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":3.0,
@@ -1287444,7 +1287444,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Ranong",
-      "Cases":14.0,
+      "Cases":35.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287496,7 +1287496,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Rayong",
-      "Cases":191.0,
+      "Cases":82.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":5.0,
@@ -1287548,7 +1287548,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Sa Kaeo",
-      "Cases":37.0,
+      "Cases":22.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1287574,7 +1287574,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Sakon Nakhon",
-      "Cases":63.0,
+      "Cases":80.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287678,7 +1287678,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Saraburi",
-      "Cases":44.0,
+      "Cases":73.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287704,7 +1287704,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Satun",
-      "Cases":24.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":4.0,
       "Cases Proactive":0.0,
@@ -1287782,7 +1287782,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Songkhla",
-      "Cases":73.0,
+      "Cases":53.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1287834,7 +1287834,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Suphan Buri",
-      "Cases":22.0,
+      "Cases":86.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287886,7 +1287886,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Surin",
-      "Cases":17.0,
+      "Cases":45.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1287912,7 +1287912,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Tak",
-      "Cases":43.0,
+      "Cases":33.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1287964,7 +1287964,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Trat",
-      "Cases":53.0,
+      "Cases":63.0,
       "Cases Area Prison":0.0,
       "Cases Imported":8.0,
       "Cases Proactive":36.0,
@@ -1288094,7 +1288094,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Yala",
-      "Cases":37.0,
+      "Cases":10.0,
       "Cases Area Prison":4.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288120,7 +1288120,7 @@
    {
       "Date":"2022-01-07",
       "Province":"Yasothon",
-      "Cases":28.0,
+      "Cases":44.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288172,7 +1288172,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Ang Thong",
-      "Cases":8.0,
+      "Cases":32.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288250,7 +1288250,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Buriram",
-      "Cases":277.0,
+      "Cases":140.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288276,7 +1288276,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Chachoengsao",
-      "Cases":69.0,
+      "Cases":36.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":1.0,
@@ -1288354,7 +1288354,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Chanthaburi",
-      "Cases":41.0,
+      "Cases":57.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":4.0,
@@ -1288406,7 +1288406,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Chiang Rai",
-      "Cases":30.0,
+      "Cases":51.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":0.0,
@@ -1288458,7 +1288458,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Chumphon",
-      "Cases":39.0,
+      "Cases":76.0,
       "Cases Area Prison":51.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288484,7 +1288484,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Kalasin",
-      "Cases":55.0,
+      "Cases":33.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288666,7 +1288666,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Loei",
-      "Cases":16.0,
+      "Cases":22.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288718,7 +1288718,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Mae Hong Son",
-      "Cases":23.0,
+      "Cases":36.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288744,7 +1288744,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Maha Sarakham",
-      "Cases":93.0,
+      "Cases":42.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288770,7 +1288770,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Mukdahan",
-      "Cases":33.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288900,7 +1288900,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Nakhon Sawan",
-      "Cases":76.0,
+      "Cases":54.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":7.0,
@@ -1288952,7 +1288952,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Nan",
-      "Cases":42.0,
+      "Cases":14.0,
       "Cases Area Prison":8.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1288978,7 +1288978,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Narathiwat",
-      "Cases":19.0,
+      "Cases":23.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289134,7 +1289134,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Phang Nga",
-      "Cases":49.0,
+      "Cases":93.0,
       "Cases Area Prison":0.0,
       "Cases Imported":6.0,
       "Cases Proactive":0.0,
@@ -1289186,7 +1289186,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Phayao",
-      "Cases":54.0,
+      "Cases":50.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289212,7 +1289212,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Phetchabun",
-      "Cases":50.0,
+      "Cases":51.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":3.0,
@@ -1289238,7 +1289238,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Phetchaburi",
-      "Cases":51.0,
+      "Cases":55.0,
       "Cases Area Prison":0.0,
       "Cases Imported":4.0,
       "Cases Proactive":0.0,
@@ -1289316,7 +1289316,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":57.0,
+      "Cases":41.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289342,7 +1289342,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Phrae",
-      "Cases":9.0,
+      "Cases":16.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1289394,7 +1289394,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Prachinburi",
-      "Cases":58.0,
+      "Cases":76.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289472,7 +1289472,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Ranong",
-      "Cases":22.0,
+      "Cases":39.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289524,7 +1289524,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Rayong",
-      "Cases":140.0,
+      "Cases":277.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":4.0,
@@ -1289576,7 +1289576,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Sa Kaeo",
-      "Cases":51.0,
+      "Cases":35.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1289602,7 +1289602,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Sakon Nakhon",
-      "Cases":41.0,
+      "Cases":58.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289706,7 +1289706,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Saraburi",
-      "Cases":60.0,
+      "Cases":100.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289732,7 +1289732,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Satun",
-      "Cases":36.0,
+      "Cases":19.0,
       "Cases Area Prison":2.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1289810,7 +1289810,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Songkhla",
-      "Cases":100.0,
+      "Cases":67.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1289862,7 +1289862,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Suphan Buri",
-      "Cases":35.0,
+      "Cases":69.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1289914,7 +1289914,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Surin",
-      "Cases":36.0,
+      "Cases":49.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":0.0,
@@ -1289940,7 +1289940,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Tak",
-      "Cases":76.0,
+      "Cases":30.0,
       "Cases Area Prison":1.0,
       "Cases Imported":1.0,
       "Cases Proactive":25.0,
@@ -1289992,7 +1289992,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Trat",
-      "Cases":67.0,
+      "Cases":41.0,
       "Cases Area Prison":0.0,
       "Cases Imported":8.0,
       "Cases Proactive":58.0,
@@ -1290122,7 +1290122,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Yala",
-      "Cases":24.0,
+      "Cases":8.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290148,7 +1290148,7 @@
    {
       "Date":"2022-01-08",
       "Province":"Yasothon",
-      "Cases":14.0,
+      "Cases":60.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290200,7 +1290200,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Ang Thong",
-      "Cases":9.0,
+      "Cases":25.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290278,7 +1290278,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Buriram",
-      "Cases":159.0,
+      "Cases":259.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290304,7 +1290304,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Chachoengsao",
-      "Cases":79.0,
+      "Cases":307.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":7.0,
@@ -1290382,7 +1290382,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Chanthaburi",
-      "Cases":47.0,
+      "Cases":84.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":1.0,
@@ -1290434,7 +1290434,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Chiang Rai",
-      "Cases":34.0,
+      "Cases":37.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1290486,7 +1290486,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Chumphon",
-      "Cases":33.0,
+      "Cases":42.0,
       "Cases Area Prison":1.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290512,7 +1290512,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Kalasin",
-      "Cases":55.0,
+      "Cases":17.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":4.0,
@@ -1290694,7 +1290694,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Loei",
-      "Cases":21.0,
+      "Cases":19.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290746,7 +1290746,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Mae Hong Son",
-      "Cases":11.0,
+      "Cases":30.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290772,7 +1290772,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Maha Sarakham",
-      "Cases":76.0,
+      "Cases":58.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1290798,7 +1290798,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Mukdahan",
-      "Cases":17.0,
+      "Cases":4.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1290928,7 +1290928,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Nakhon Sawan",
-      "Cases":54.0,
+      "Cases":28.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":2.0,
@@ -1290980,7 +1290980,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Nan",
-      "Cases":58.0,
+      "Cases":39.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291162,7 +1291162,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Phang Nga",
-      "Cases":56.0,
+      "Cases":76.0,
       "Cases Area Prison":0.0,
       "Cases Imported":11.0,
       "Cases Proactive":0.0,
@@ -1291214,7 +1291214,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Phayao",
-      "Cases":28.0,
+      "Cases":58.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291240,7 +1291240,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Phetchabun",
-      "Cases":58.0,
+      "Cases":14.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291266,7 +1291266,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Phetchaburi",
-      "Cases":37.0,
+      "Cases":55.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1291344,7 +1291344,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Phra Nakhon Si Ayutthaya",
-      "Cases":84.0,
+      "Cases":47.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291370,7 +1291370,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Phrae",
-      "Cases":4.0,
+      "Cases":21.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291422,7 +1291422,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Prachinburi",
-      "Cases":50.0,
+      "Cases":54.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291500,7 +1291500,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Ranong",
-      "Cases":19.0,
+      "Cases":33.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":6.0,
@@ -1291552,7 +1291552,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Rayong",
-      "Cases":259.0,
+      "Cases":159.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":51.0,
@@ -1291604,7 +1291604,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Sa Kaeo",
-      "Cases":14.0,
+      "Cases":37.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291630,7 +1291630,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Sakon Nakhon",
-      "Cases":58.0,
+      "Cases":50.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291734,7 +1291734,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Saraburi",
-      "Cases":65.0,
+      "Cases":100.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291760,7 +1291760,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Satun",
-      "Cases":30.0,
+      "Cases":11.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291838,7 +1291838,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Songkhla",
-      "Cases":100.0,
+      "Cases":48.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291890,7 +1291890,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Suphan Buri",
-      "Cases":37.0,
+      "Cases":79.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291942,7 +1291942,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Surin",
-      "Cases":307.0,
+      "Cases":56.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1291968,7 +1291968,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Tak",
-      "Cases":42.0,
+      "Cases":34.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292020,7 +1292020,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Trat",
-      "Cases":48.0,
+      "Cases":58.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":43.0,
@@ -1292150,7 +1292150,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Yala",
-      "Cases":11.0,
+      "Cases":9.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292176,7 +1292176,7 @@
    {
       "Date":"2022-01-09",
       "Province":"Yasothon",
-      "Cases":39.0,
+      "Cases":65.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292306,7 +1292306,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Buriram",
-      "Cases":162.0,
+      "Cases":157.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292462,7 +1292462,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Chiang Rai",
-      "Cases":24.0,
+      "Cases":30.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1292514,7 +1292514,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Chumphon",
-      "Cases":21.0,
+      "Cases":23.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292540,7 +1292540,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Kalasin",
-      "Cases":29.0,
+      "Cases":31.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":2.0,
@@ -1292722,7 +1292722,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Loei",
-      "Cases":35.0,
+      "Cases":21.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292774,7 +1292774,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Mae Hong Son",
-      "Cases":16.0,
+      "Cases":15.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292800,7 +1292800,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Maha Sarakham",
-      "Cases":59.0,
+      "Cases":64.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292826,7 +1292826,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Mukdahan",
-      "Cases":31.0,
+      "Cases":32.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1292956,7 +1292956,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Nakhon Sawan",
-      "Cases":45.0,
+      "Cases":49.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293008,7 +1293008,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Nan",
-      "Cases":64.0,
+      "Cases":69.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293190,7 +1293190,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Phang Nga",
-      "Cases":55.0,
+      "Cases":59.0,
       "Cases Area Prison":0.0,
       "Cases Imported":9.0,
       "Cases Proactive":0.0,
@@ -1293242,7 +1293242,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Phayao",
-      "Cases":49.0,
+      "Cases":50.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293268,7 +1293268,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Phetchabun",
-      "Cases":50.0,
+      "Cases":51.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293294,7 +1293294,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Phetchaburi",
-      "Cases":30.0,
+      "Cases":29.0,
       "Cases Area Prison":0.0,
       "Cases Imported":3.0,
       "Cases Proactive":0.0,
@@ -1293398,7 +1293398,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Phrae",
-      "Cases":32.0,
+      "Cases":35.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293580,7 +1293580,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Rayong",
-      "Cases":157.0,
+      "Cases":162.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":7.0,
@@ -1293632,7 +1293632,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Sa Kaeo",
-      "Cases":51.0,
+      "Cases":53.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293658,7 +1293658,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Sakon Nakhon",
-      "Cases":44.0,
+      "Cases":45.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293762,7 +1293762,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Saraburi",
-      "Cases":70.0,
+      "Cases":66.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293788,7 +1293788,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Satun",
-      "Cases":15.0,
+      "Cases":16.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293866,7 +1293866,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Songkhla",
-      "Cases":66.0,
+      "Cases":42.0,
       "Cases Area Prison":1.0,
       "Cases Imported":2.0,
       "Cases Proactive":4.0,
@@ -1293970,7 +1293970,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Surin",
-      "Cases":53.0,
+      "Cases":55.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1293996,7 +1293996,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Tak",
-      "Cases":23.0,
+      "Cases":24.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1294048,7 +1294048,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Trat",
-      "Cases":42.0,
+      "Cases":44.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":27.0,
@@ -1294178,7 +1294178,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Yala",
-      "Cases":13.0,
+      "Cases":14.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1294204,7 +1294204,7 @@
    {
       "Date":"2022-01-10",
       "Province":"Yasothon",
-      "Cases":69.0,
+      "Cases":70.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1294282,7 +1294282,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Bangkok",
-      "Cases":640.0,
+      "Cases":593.0,
       "Cases Area Prison":0.0,
       "Cases Imported":47.0,
       "Cases Proactive":1.0,
@@ -1294375,7 +1294375,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":44.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1294464,7 +1294464,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Chiang Mai",
-      "Cases":218.0,
+      "Cases":209.0,
       "Cases Area Prison":1.0,
       "Cases Imported":8.0,
       "Cases Proactive":0.0,
@@ -1294490,7 +1294490,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Chiang Rai",
-      "Cases":49.0,
+      "Cases":47.0,
       "Cases Area Prison":0.0,
       "Cases Imported":2.0,
       "Cases Proactive":0.0,
@@ -1294516,7 +1294516,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Chonburi",
-      "Cases":617.0,
+      "Cases":583.0,
       "Cases Area Prison":1.0,
       "Cases Imported":33.0,
       "Cases Proactive":12.0,
@@ -1294646,7 +1294646,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Khon Kaen",
-      "Cases":281.0,
+      "Cases":280.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1294672,7 +1294672,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Krabi",
-      "Cases":68.0,
+      "Cases":53.0,
       "Cases Area Prison":0.0,
       "Cases Imported":15.0,
       "Cases Proactive":0.0,
@@ -1294776,7 +1294776,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Lopburi",
-      "Cases":46.0,
+      "Cases":45.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1294958,7 +1294958,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Nakhon Ratchasima",
-      "Cases":119.0,
+      "Cases":118.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1294973,7 +1294973,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":118.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1295218,7 +1295218,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Phang Nga",
-      "Cases":69.0,
+      "Cases":59.0,
       "Cases Area Prison":0.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1295311,7 +1295311,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":16.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1295441,7 +1295441,7 @@
       "Cases Risk: Unknown":null,
       "Cases Risk: Work":null,
       "Cases Walkin":8.0,
-      "Deaths":0.0,
+      "Deaths":1.0,
       "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":null,
@@ -1295452,7 +1295452,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Phuket",
-      "Cases":726.0,
+      "Cases":468.0,
       "Cases Area Prison":0.0,
       "Cases Imported":258.0,
       "Cases Proactive":0.0,
@@ -1295504,7 +1295504,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Prachuap Khiri Khan",
-      "Cases":83.0,
+      "Cases":79.0,
       "Cases Area Prison":0.0,
       "Cases Imported":4.0,
       "Cases Proactive":0.0,
@@ -1295529,8 +1295529,34 @@
    },
    {
       "Date":"2022-01-11",
+      "Province":"Prison",
+      "Cases":45.0,
+      "Cases Area Prison":null,
+      "Cases Imported":null,
+      "Cases Proactive":null,
+      "Cases Risk: Community":null,
+      "Cases Risk: Contact":null,
+      "Cases Risk: Entertainment":null,
+      "Cases Risk: Imported":null,
+      "Cases Risk: Investigating":null,
+      "Cases Risk: Pneumonia":null,
+      "Cases Risk: Prison":null,
+      "Cases Risk: Proactive Search":null,
+      "Cases Risk: Unknown":null,
+      "Cases Risk: Work":null,
+      "Cases Walkin":null,
+      "Deaths":0.0,
+      "Positive Rate Dash":null,
+      "Tests":null,
+      "Vac Given 1 Cum":null,
+      "Vac Given 2 Cum":null,
+      "Vac Given 3 Cum":null,
+      "Health District Number":"Prison"
+   },
+   {
+      "Date":"2022-01-11",
       "Province":"Ranong",
-      "Cases":24.0,
+      "Cases":22.0,
       "Cases Area Prison":2.0,
       "Cases Imported":0.0,
       "Cases Proactive":0.0,
@@ -1295686,7 +1295712,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Samut Prakan",
-      "Cases":579.0,
+      "Cases":530.0,
       "Cases Area Prison":41.0,
       "Cases Imported":8.0,
       "Cases Proactive":0.0,
@@ -1295894,7 +1295920,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Sukhothai",
-      "Cases":11.0,
+      "Cases":10.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
@@ -1295946,7 +1295972,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Surat Thani",
-      "Cases":145.0,
+      "Cases":130.0,
       "Cases Area Prison":0.0,
       "Cases Imported":15.0,
       "Cases Proactive":0.0,
@@ -1295972,7 +1295998,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Surin",
-      "Cases":57.0,
+      "Cases":52.0,
       "Cases Area Prison":0.0,
       "Cases Imported":5.0,
       "Cases Proactive":0.0,
@@ -1296050,7 +1296076,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Trat",
-      "Cases":27.0,
+      "Cases":26.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":21.0,
@@ -1296102,7 +1296128,7 @@
    {
       "Date":"2022-01-11",
       "Province":"Udon Thani",
-      "Cases":152.0,
+      "Cases":151.0,
       "Cases Area Prison":0.0,
       "Cases Imported":1.0,
       "Cases Proactive":0.0,
