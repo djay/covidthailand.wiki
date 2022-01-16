@@ -1,65 +1,77 @@
 index,risk,count,risk_group
-0, Samui plus,2,Imported
-1, Samui plus,2,Imported
-2,BKK Sandbox,6,Imported
-3,BKK Sandbox,6,Imported
-4,BKK Sandbox,6,Imported
-5,BKK Sandbox,6,Imported
-6,BKK Sandbox,6,Imported
-7,BKK Sandbox,6,Imported
-8,Cluster โรงงานทำขนม บางขุนเทียน,1,
-9,Phang Nga Sandbox,2,
-10,Phang Nga Sandbox,2,
-11,Rayong Sandbox,1,
-12,SHUI,1,
-13,Samut Prakan Sandbox,1,
-14,prachuap Sandbox,1,
-15,ตลาด,1,
-16,นักกีฬา,3,
-17,นักกีฬา,3,
-18,นักกีฬา,3,
-19,ปอดอักเสบ(Pneumonia),1,Pneumonia
-20,ผับหัวหิน,1,
-21,ผู้ป่วย PUI,2,
-22,ผู้ป่วย PUI,2,
-23,ผู้ป่วย กรุงเทพมหานคร,1,
-24,พื้นที่เสียง,1,
-25,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-26,มาจากพื้นที่เสี่ยง,1,Community
-27,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-28,รับจ้างขนของที่ตลาดท่ายาง,1,
-29,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-30,สถานประกอบการ,1,
-31,สน.วัดพระยาไกร,1,
-32,"สัมผัสผู้ติดเชื้อยืนยัน
-  อยู่ระหว่างสอบสวน",5,Contact
-33,"สัมผัสผู้ติดเชื้อยืนยัน
-  อยู่ระหว่างสอบสวน",5,Contact
-34,"สัมผัสผู้ติดเชื้อยืนยัน
-  อยู่ระหว่างสอบสวน",5,Contact
-35,"สัมผัสผู้ติดเชื้อยืนยัน
-  อยู่ระหว่างสอบสวน",5,Contact
-36,"สัมผัสผู้ติดเชื้อยืนยัน
-  อยู่ระหว่างสอบสวน",5,Contact
-37,"สัมผัสผู้ป่วยยืนยัน 
-  อยู่ระหว่างสอบสวน",3,Contact
-38,"สัมผัสผู้ป่วยยืนยัน 
-  อยู่ระหว่างสอบสวน",3,Contact
-39,"สัมผัสผู้ป่วยยืนยัน 
-  อยู่ระหว่างสอบสวน",3,Contact
-40,สัมผัสผู้ป่วยยืนยัน (ยังไม่สามารถระบุได้),1,
-41,สัมผัสผู้ป่วยยืนยันเพื่อนร่วมงาน,1,Contact
-42,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-43,อาชีพเสี่ยง,1,
-44,อิ่นๆ,1,Unknown
-45,เดินทางจากพื้นที่เสี่ยง,2,Community
-46,เดินทางจากพื้นที่เสี่ยง,2,Community
-47,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-48,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-49,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
-50,แรงงานต่างด้าวตรวจก่อนขึ้นทะเบียน,1,
-51,ไปยัง/มาจาก พื้นที่ระบาดกรุงเทพมหานคร,1,Community
-52,ไม่ระบุ,4,
-53,ไม่ระบุ,4,
-54,ไม่ระบุ,4,
-55,ไม่ระบุ,4,
+0,-,2,
+1,-,2,
+2,Cluster Memory 90's กทม.,40,Entertainment
+3,Cluster Memory 90's กทม.,40,Entertainment
+4,Cluster Memory 90's กทม.,40,Entertainment
+5,Cluster Memory 90's กทม.,40,Entertainment
+6,Cluster Memory 90's กทม.,40,Entertainment
+7,Cluster Memory 90's กทม.,40,Entertainment
+8,Cluster Memory 90's กทม.,40,Entertainment
+9,Cluster Memory 90's กทม.,40,Entertainment
+10,Cluster Memory 90's กทม.,40,Entertainment
+11,Cluster Memory 90's กทม.,40,Entertainment
+12,Cluster Memory 90's กทม.,40,Entertainment
+13,Cluster Memory 90's กทม.,40,Entertainment
+14,Cluster Memory 90's กทม.,40,Entertainment
+15,Cluster Memory 90's กทม.,40,Entertainment
+16,Cluster Memory 90's กทม.,40,Entertainment
+17,Cluster Memory 90's กทม.,40,Entertainment
+18,Cluster Memory 90's กทม.,40,Entertainment
+19,Cluster Memory 90's กทม.,40,Entertainment
+20,Cluster Memory 90's กทม.,40,Entertainment
+21,Cluster Memory 90's กทม.,40,Entertainment
+22,Cluster Memory 90's กทม.,40,Entertainment
+23,Cluster Memory 90's กทม.,40,Entertainment
+24,Cluster Memory 90's กทม.,40,Entertainment
+25,Cluster Memory 90's กทม.,40,Entertainment
+26,Cluster Memory 90's กทม.,40,Entertainment
+27,Cluster Memory 90's กทม.,40,Entertainment
+28,Cluster Memory 90's กทม.,40,Entertainment
+29,Cluster Memory 90's กทม.,40,Entertainment
+30,Cluster Memory 90's กทม.,40,Entertainment
+31,Cluster Memory 90's กทม.,40,Entertainment
+32,Cluster Memory 90's กทม.,40,Entertainment
+33,Cluster Memory 90's กทม.,40,Entertainment
+34,Cluster Memory 90's กทม.,40,Entertainment
+35,Cluster Memory 90's กทม.,40,Entertainment
+36,Cluster Memory 90's กทม.,40,Entertainment
+37,Cluster Memory 90's กทม.,40,Entertainment
+38,Cluster Memory 90's กทม.,40,Entertainment
+39,Cluster Memory 90's กทม.,40,Entertainment
+40,Cluster Memory 90's กทม.,40,Entertainment
+41,Cluster Memory 90's กทม.,40,Entertainment
+42,Cluster New Jazz กทม.,23,Entertainment
+43,Cluster New Jazz กทม.,23,Entertainment
+44,Cluster New Jazz กทม.,23,Entertainment
+45,Cluster New Jazz กทม.,23,Entertainment
+46,Cluster New Jazz กทม.,23,Entertainment
+47,Cluster New Jazz กทม.,23,Entertainment
+48,Cluster New Jazz กทม.,23,Entertainment
+49,Cluster New Jazz กทม.,23,Entertainment
+50,Cluster New Jazz กทม.,23,Entertainment
+51,Cluster New Jazz กทม.,23,Entertainment
+52,Cluster New Jazz กทม.,23,Entertainment
+53,Cluster New Jazz กทม.,23,Entertainment
+54,Cluster New Jazz กทม.,23,Entertainment
+55,Cluster New Jazz กทม.,23,Entertainment
+56,Cluster New Jazz กทม.,23,Entertainment
+57,Cluster New Jazz กทม.,23,Entertainment
+58,Cluster New Jazz กทม.,23,Entertainment
+59,Cluster New Jazz กทม.,23,Entertainment
+60,Cluster New Jazz กทม.,23,Entertainment
+61,Cluster New Jazz กทม.,23,Entertainment
+62,Cluster New Jazz กทม.,23,Entertainment
+63,Cluster New Jazz กทม.,23,Entertainment
+64,Cluster New Jazz กทม.,23,Entertainment
+65,Cluster โรงงานทำขนม บางขุนเทียน,1,
+66,พื้นที่เสียง,1,
+67,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+68,มาจากพื้นที่เสี่ยง,1,Community
+69,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+70,รับจ้างขนของที่ตลาดท่ายาง,1,
+71,สน.วัดพระยาไกร,1,
+72,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+73,อาชีพเสี่ยง,1,
+74,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+75,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
