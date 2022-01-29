@@ -68,75 +68,79 @@ index,risk,count,risk_group
 66,Cluster New Jazz กทม.,23,Entertainment
 67,Cluster New Jazz กทม.,23,Entertainment
 68,Cluster โรงงานทำขนม บางขุนเทียน,1,
-69,Krabi Sandbox,3,Imported
-70,Krabi Sandbox,3,Imported
-71,Krabi Sandbox,3,Imported
-72,Phang Nga Sandbox,10,
-73,Phang Nga Sandbox,10,
-74,Phang Nga Sandbox,10,
-75,Phang Nga Sandbox,10,
-76,Phang Nga Sandbox,10,
-77,Phang Nga Sandbox,10,
-78,Phang Nga Sandbox,10,
-79,Phang Nga Sandbox,10,
-80,Phang Nga Sandbox,10,
-81,Phang Nga Sandbox,10,
-82,Phare Sandbox,2,Imported
-83,Phare Sandbox,2,Imported
-84,Phrae Sandbox,1,Imported
-85,Prachuap Sandbox,2,
-86,Prachuap Sandbox,2,
-87,Rayong Sandbox,2,
-88,Rayong Sandbox,2,
-89,Samui Plus,3,Imported
-90,Samui Plus,3,Imported
+69,Krabi Sandbox,4,Imported
+70,Krabi Sandbox,4,Imported
+71,Krabi Sandbox,4,Imported
+72,Krabi Sandbox,4,Imported
+73,Phang Nga Sandbox,11,
+74,Phang Nga Sandbox,11,
+75,Phang Nga Sandbox,11,
+76,Phang Nga Sandbox,11,
+77,Phang Nga Sandbox,11,
+78,Phang Nga Sandbox,11,
+79,Phang Nga Sandbox,11,
+80,Phang Nga Sandbox,11,
+81,Phang Nga Sandbox,11,
+82,Phang Nga Sandbox,11,
+83,Phang Nga Sandbox,11,
+84,Phare Sandbox,2,Imported
+85,Phare Sandbox,2,Imported
+86,Phrae Sandbox,1,Imported
+87,Prachuap Sandbox,2,
+88,Prachuap Sandbox,2,
+89,Rayong Sandbox,2,
+90,Rayong Sandbox,2,
 91,Samui Plus,3,Imported
-92,Samut Prakan Sandbox,5,
-93,Samut Prakan Sandbox,5,
+92,Samui Plus,3,Imported
+93,Samui Plus,3,Imported
 94,Samut Prakan Sandbox,5,
 95,Samut Prakan Sandbox,5,
 96,Samut Prakan Sandbox,5,
-97,Udon Sandbox,1,
-98,prachuap Sandbox,1,
-99,กลับมาจาก จ.กทม.,1,
-100,ตรวจก่อนทำหัถตการ,7,Unknown
-101,ตรวจก่อนทำหัถตการ,7,Unknown
+97,Samut Prakan Sandbox,5,
+98,Samut Prakan Sandbox,5,
+99,Udon Sandbox,1,
+100,prachuap Sandbox,1,
+101,กลับมาจาก จ.กทม.,1,
 102,ตรวจก่อนทำหัถตการ,7,Unknown
 103,ตรวจก่อนทำหัถตการ,7,Unknown
 104,ตรวจก่อนทำหัถตการ,7,Unknown
 105,ตรวจก่อนทำหัถตการ,7,Unknown
 106,ตรวจก่อนทำหัถตการ,7,Unknown
-107,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
-108,นครสวรรค์,2,
-109,นครสวรรค์,2,
-110,นักกีฬา,3,
-111,นักกีฬา,3,
-112,นักกีฬา,3,
-113,บุคลากรทางการเเพทย์,4,
-114,บุคลากรทางการเเพทย์,4,
-115,บุคลากรทางการเเพทย์,4,
-116,บุคลากรทางการเเพทย์,4,
-117,ปอดอักเสบ(Pneumonia),1,Pneumonia
-118,พื้นที่เสียง,1,
-119,พื้นที่เสี่ยง,1,
-120,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-121,มาจากพื้นที่เสี่ยง,1,Community
-122,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-123,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
-124,รับจ้างขนของที่ตลาดท่ายาง,1,
-125,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-126,สถานประกอบการ,1,
-127,สน.วัดพระยาไกร,1,
-128,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-129,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
-130,อาชีพเสี่ยง,1,
-131,อิ่นๆ,1,Unknown
-132,เดินทางจากพื้นที่เสี่ยง,2,Community
-133,เดินทางจากพื้นที่เสี่ยง,2,Community
-134,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-135,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-136,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
-137,ไม่ระบุ,4,
-138,ไม่ระบุ,4,
-139,ไม่ระบุ,4,
-140,ไม่ระบุ,4,
+107,ตรวจก่อนทำหัถตการ,7,Unknown
+108,ตรวจก่อนทำหัถตการ,7,Unknown
+109,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
+110,นครสวรรค์,2,
+111,นครสวรรค์,2,
+112,นักกีฬา,5,
+113,นักกีฬา,5,
+114,นักกีฬา,5,
+115,นักกีฬา,5,
+116,นักกีฬา,5,
+117,บุคลากรทางการเเพทย์,4,
+118,บุคลากรทางการเเพทย์,4,
+119,บุคลากรทางการเเพทย์,4,
+120,บุคลากรทางการเเพทย์,4,
+121,ปอดอักเสบ(Pneumonia),1,Pneumonia
+122,พื้นที่เสียง,1,
+123,พื้นที่เสี่ยง,1,
+124,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+125,มาจากพื้นที่เสี่ยง,1,Community
+126,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+127,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
+128,รับจ้างขนของที่ตลาดท่ายาง,1,
+129,ร่วมงานศพในหมู่บ้านทุกวัน,1,
+130,สถานประกอบการ,1,
+131,สน.วัดพระยาไกร,1,
+132,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+133,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
+134,อาชีพเสี่ยง,1,
+135,อิ่นๆ,1,Unknown
+136,เดินทางจากพื้นที่เสี่ยง,2,Community
+137,เดินทางจากพื้นที่เสี่ยง,2,Community
+138,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+139,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+140,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
+141,ไม่ระบุ,4,
+142,ไม่ระบุ,4,
+143,ไม่ระบุ,4,
+144,ไม่ระบุ,4,
