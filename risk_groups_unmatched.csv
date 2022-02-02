@@ -68,84 +68,89 @@ index,risk,count,risk_group
 66,Cluster New Jazz กทม.,23,Entertainment
 67,Cluster New Jazz กทม.,23,Entertainment
 68,Cluster โรงงานทำขนม บางขุนเทียน,1,
-69,Krabi Sandbox,5,Imported
-70,Krabi Sandbox,5,Imported
-71,Krabi Sandbox,5,Imported
-72,Krabi Sandbox,5,Imported
-73,Krabi Sandbox,5,Imported
-74,Phang Nga Sandbox,15,
-75,Phang Nga Sandbox,15,
-76,Phang Nga Sandbox,15,
-77,Phang Nga Sandbox,15,
-78,Phang Nga Sandbox,15,
-79,Phang Nga Sandbox,15,
-80,Phang Nga Sandbox,15,
-81,Phang Nga Sandbox,15,
-82,Phang Nga Sandbox,15,
-83,Phang Nga Sandbox,15,
-84,Phang Nga Sandbox,15,
-85,Phang Nga Sandbox,15,
-86,Phang Nga Sandbox,15,
-87,Phang Nga Sandbox,15,
-88,Phang Nga Sandbox,15,
-89,Phare Sandbox,2,Imported
-90,Phare Sandbox,2,Imported
-91,Phrae Sandbox,1,Imported
-92,Prachuap Sandbox,2,
-93,Prachuap Sandbox,2,
-94,Rayong Sandbox,2,
-95,Rayong Sandbox,2,
-96,Samui Plus,3,Imported
-97,Samui Plus,3,Imported
-98,Samui Plus,3,Imported
-99,Samut Prakan Sandbox,5,
-100,Samut Prakan Sandbox,5,
-101,Samut Prakan Sandbox,5,
-102,Samut Prakan Sandbox,5,
-103,Samut Prakan Sandbox,5,
-104,Udon Sandbox,1,
-105,prachuap Sandbox,1,
-106,กลับมาจาก จ.กทม.,1,
-107,ตรวจก่อนทำหัถตการ,7,Unknown
-108,ตรวจก่อนทำหัถตการ,7,Unknown
-109,ตรวจก่อนทำหัถตการ,7,Unknown
-110,ตรวจก่อนทำหัถตการ,7,Unknown
-111,ตรวจก่อนทำหัถตการ,7,Unknown
+69,Krabi Sandbox,7,Imported
+70,Krabi Sandbox,7,Imported
+71,Krabi Sandbox,7,Imported
+72,Krabi Sandbox,7,Imported
+73,Krabi Sandbox,7,Imported
+74,Krabi Sandbox,7,Imported
+75,Krabi Sandbox,7,Imported
+76,Phang Nga Sandbox,18,
+77,Phang Nga Sandbox,18,
+78,Phang Nga Sandbox,18,
+79,Phang Nga Sandbox,18,
+80,Phang Nga Sandbox,18,
+81,Phang Nga Sandbox,18,
+82,Phang Nga Sandbox,18,
+83,Phang Nga Sandbox,18,
+84,Phang Nga Sandbox,18,
+85,Phang Nga Sandbox,18,
+86,Phang Nga Sandbox,18,
+87,Phang Nga Sandbox,18,
+88,Phang Nga Sandbox,18,
+89,Phang Nga Sandbox,18,
+90,Phang Nga Sandbox,18,
+91,Phang Nga Sandbox,18,
+92,Phang Nga Sandbox,18,
+93,Phang Nga Sandbox,18,
+94,Phare Sandbox,2,Imported
+95,Phare Sandbox,2,Imported
+96,Phrae Sandbox,1,Imported
+97,Prachuap Sandbox,2,
+98,Prachuap Sandbox,2,
+99,Rayong Sandbox,2,
+100,Rayong Sandbox,2,
+101,Samui Plus,3,Imported
+102,Samui Plus,3,Imported
+103,Samui Plus,3,Imported
+104,Samut Prakan Sandbox,5,
+105,Samut Prakan Sandbox,5,
+106,Samut Prakan Sandbox,5,
+107,Samut Prakan Sandbox,5,
+108,Samut Prakan Sandbox,5,
+109,Udon Sandbox,1,
+110,prachuap Sandbox,1,
+111,กลับมาจาก จ.กทม.,1,
 112,ตรวจก่อนทำหัถตการ,7,Unknown
 113,ตรวจก่อนทำหัถตการ,7,Unknown
-114,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
-115,นครสวรรค์,2,
-116,นครสวรรค์,2,
-117,นักกีฬา,5,
-118,นักกีฬา,5,
-119,นักกีฬา,5,
-120,นักกีฬา,5,
-121,นักกีฬา,5,
-122,บุคลากรทางการเเพทย์,4,
-123,บุคลากรทางการเเพทย์,4,
-124,บุคลากรทางการเเพทย์,4,
-125,บุคลากรทางการเเพทย์,4,
-126,ปอดอักเสบ(Pneumonia),1,Pneumonia
-127,พื้นที่เสียง,1,
-128,พื้นที่เสี่ยง,1,
-129,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-130,มาจากพื้นที่เสี่ยง,1,Community
-131,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-132,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
-133,รับจ้างขนของที่ตลาดท่ายาง,1,
-134,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-135,สถานประกอบการ,1,
-136,สน.วัดพระยาไกร,1,
-137,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-138,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
-139,อาชีพเสี่ยง,1,
-140,อิ่นๆ,1,Unknown
-141,เดินทางจากพื้นที่เสี่ยง,2,Community
-142,เดินทางจากพื้นที่เสี่ยง,2,Community
-143,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-144,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-145,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
-146,ไม่ระบุ,4,
-147,ไม่ระบุ,4,
-148,ไม่ระบุ,4,
-149,ไม่ระบุ,4,
+114,ตรวจก่อนทำหัถตการ,7,Unknown
+115,ตรวจก่อนทำหัถตการ,7,Unknown
+116,ตรวจก่อนทำหัถตการ,7,Unknown
+117,ตรวจก่อนทำหัถตการ,7,Unknown
+118,ตรวจก่อนทำหัถตการ,7,Unknown
+119,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
+120,นครสวรรค์,2,
+121,นครสวรรค์,2,
+122,นักกีฬา,5,
+123,นักกีฬา,5,
+124,นักกีฬา,5,
+125,นักกีฬา,5,
+126,นักกีฬา,5,
+127,บุคลากรทางการเเพทย์,4,
+128,บุคลากรทางการเเพทย์,4,
+129,บุคลากรทางการเเพทย์,4,
+130,บุคลากรทางการเเพทย์,4,
+131,ปอดอักเสบ(Pneumonia),1,Pneumonia
+132,พื้นที่เสียง,1,
+133,พื้นที่เสี่ยง,1,
+134,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+135,มาจากพื้นที่เสี่ยง,1,Community
+136,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+137,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
+138,รับจ้างขนของที่ตลาดท่ายาง,1,
+139,ร่วมงานศพในหมู่บ้านทุกวัน,1,
+140,สถานประกอบการ,1,
+141,สน.วัดพระยาไกร,1,
+142,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+143,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
+144,อาชีพเสี่ยง,1,
+145,อิ่นๆ,1,Unknown
+146,เดินทางจากพื้นที่เสี่ยง,2,Community
+147,เดินทางจากพื้นที่เสี่ยง,2,Community
+148,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+149,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+150,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
+151,ไม่ระบุ,4,
+152,ไม่ระบุ,4,
+153,ไม่ระบุ,4,
+154,ไม่ระบุ,4,
