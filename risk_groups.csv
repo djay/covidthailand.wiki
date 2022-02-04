@@ -1,26 +1,26 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1061091
-อื่นๆ,Unknown,627843
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,245953
-อยู่ระหว่างการสอบสวน,Investigating,225153
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1061333
+อื่นๆ,Unknown,627613
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,245927
+อยู่ระหว่างการสอบสวน,Investigating,225161
 ทัณฑสถาน/เรือนจำ,Prison,88978
-สถานที่ทำงาน,Work,71323
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,55198
-ระบุไม่ได้,Unknown,24615
+สถานที่ทำงาน,Work,71344
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,55296
+ระบุไม่ได้,Unknown,24598
 Cluster สมุทรสาคร,Work,18036
-สถานบันเทิง,Entertainment,11634
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,11487
-ตรวจก่อนทำหัตถการ,Unknown,5836
+สถานบันเทิง,Entertainment,11630
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,11495
+ตรวจก่อนทำหัตถการ,Unknown,5837
 Phuket Sandbox,Imported,4126
 อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,3744
-Test and Go,Imported,3736
-State Quarantine,Imported,3553
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,2760
+Test and Go,Imported,3734
+State Quarantine,Imported,3552
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,2762
 ปอดอักเสบ (Pneumonia),Pneumonia,2301
-พิธีกรรมทางศาสนา,Community,1801
+พิธีกรรมทางศาสนา,Community,1750
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
-สถานศึกษา,Work,1252
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1208
+สถานศึกษา,Work,1209
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1204
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,986
 Cluster คลองเตย,Community,674
 Cluster บางแค,Community,646
@@ -31,7 +31,7 @@ Cluster ตลาดสี่มุมเมือง,Community,344
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,339
 สนามมวย,Entertainment,302
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,176
-Chonburi Sandbox,Imported,137
+Chonburi Sandbox,Imported,135
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Samui plus,Imported,131
 Cluster สมุทรปราการ GRP Hightech,Work,130
