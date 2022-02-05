@@ -68,11 +68,11 @@ index,risk,count,risk_group
 66,Cluster New Jazz กทม.,23,Entertainment
 67,Cluster New Jazz กทม.,23,Entertainment
 68,Cluster โรงงานทำขนม บางขุนเทียน,1,
-69,Karbi Sandbox,3,Imported
-70,Karbi Sandbox,3,Imported
-71,Karbi Sandbox,3,Imported
-72,Krabi Sandbox,9,Imported
-73,Krabi Sandbox,9,Imported
+69,Karbi Sandbox,5,Imported
+70,Karbi Sandbox,5,Imported
+71,Karbi Sandbox,5,Imported
+72,Karbi Sandbox,5,Imported
+73,Karbi Sandbox,5,Imported
 74,Krabi Sandbox,9,Imported
 75,Krabi Sandbox,9,Imported
 76,Krabi Sandbox,9,Imported
@@ -80,89 +80,97 @@ index,risk,count,risk_group
 78,Krabi Sandbox,9,Imported
 79,Krabi Sandbox,9,Imported
 80,Krabi Sandbox,9,Imported
-81,Phang Nga Sandbox,24,
-82,Phang Nga Sandbox,24,
-83,Phang Nga Sandbox,24,
-84,Phang Nga Sandbox,24,
-85,Phang Nga Sandbox,24,
-86,Phang Nga Sandbox,24,
-87,Phang Nga Sandbox,24,
-88,Phang Nga Sandbox,24,
-89,Phang Nga Sandbox,24,
-90,Phang Nga Sandbox,24,
-91,Phang Nga Sandbox,24,
-92,Phang Nga Sandbox,24,
-93,Phang Nga Sandbox,24,
-94,Phang Nga Sandbox,24,
-95,Phang Nga Sandbox,24,
-96,Phang Nga Sandbox,24,
-97,Phang Nga Sandbox,24,
-98,Phang Nga Sandbox,24,
-99,Phang Nga Sandbox,24,
-100,Phang Nga Sandbox,24,
-101,Phang Nga Sandbox,24,
-102,Phang Nga Sandbox,24,
-103,Phang Nga Sandbox,24,
-104,Phang Nga Sandbox,24,
-105,Phare Sandbox,2,Imported
-106,Phare Sandbox,2,Imported
-107,Phrae Sandbox,1,Imported
-108,Prachuap Sandbox,3,
-109,Prachuap Sandbox,3,
-110,Prachuap Sandbox,3,
-111,Rayong Sandbox,2,
-112,Rayong Sandbox,2,
-113,Samui Plus,3,Imported
-114,Samui Plus,3,Imported
-115,Samui Plus,3,Imported
-116,Samut Prakan Sandbox,5,
-117,Samut Prakan Sandbox,5,
-118,Samut Prakan Sandbox,5,
-119,Samut Prakan Sandbox,5,
-120,Samut Prakan Sandbox,5,
-121,Udon Sandbox,1,
-122,prachuap Sandbox,1,
-123,กลับมาจาก จ.กทม.,1,
-124,ตรวจก่อนทำหัถตการ,7,Unknown
-125,ตรวจก่อนทำหัถตการ,7,Unknown
-126,ตรวจก่อนทำหัถตการ,7,Unknown
-127,ตรวจก่อนทำหัถตการ,7,Unknown
-128,ตรวจก่อนทำหัถตการ,7,Unknown
-129,ตรวจก่อนทำหัถตการ,7,Unknown
-130,ตรวจก่อนทำหัถตการ,7,Unknown
-131,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
-132,นครสวรรค์,2,
-133,นครสวรรค์,2,
-134,นักกีฬา,5,
-135,นักกีฬา,5,
-136,นักกีฬา,5,
-137,นักกีฬา,5,
-138,นักกีฬา,5,
-139,บุคลากรทางการเเพทย์,4,
-140,บุคลากรทางการเเพทย์,4,
-141,บุคลากรทางการเเพทย์,4,
-142,บุคลากรทางการเเพทย์,4,
-143,ปอดอักเสบ(Pneumonia),1,Pneumonia
-144,พื้นที่เสียง,1,
-145,พื้นที่เสี่ยง,1,
-146,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-147,มาจากพื้นที่เสี่ยง,1,Community
-148,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-149,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
-150,รับจ้างขนของที่ตลาดท่ายาง,1,
-151,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-152,สถานประกอบการ,1,
-153,สน.วัดพระยาไกร,1,
-154,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-155,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
-156,อาชีพเสี่ยง,1,
-157,อิ่นๆ,1,Unknown
-158,เดินทางจากพื้นที่เสี่ยง,2,Community
-159,เดินทางจากพื้นที่เสี่ยง,2,Community
-160,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-161,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-162,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
-163,ไม่ระบุ,4,
-164,ไม่ระบุ,4,
-165,ไม่ระบุ,4,
-166,ไม่ระบุ,4,
+81,Krabi Sandbox,9,Imported
+82,Krabi Sandbox,9,Imported
+83,Phang Nga Sandbox,30,
+84,Phang Nga Sandbox,30,
+85,Phang Nga Sandbox,30,
+86,Phang Nga Sandbox,30,
+87,Phang Nga Sandbox,30,
+88,Phang Nga Sandbox,30,
+89,Phang Nga Sandbox,30,
+90,Phang Nga Sandbox,30,
+91,Phang Nga Sandbox,30,
+92,Phang Nga Sandbox,30,
+93,Phang Nga Sandbox,30,
+94,Phang Nga Sandbox,30,
+95,Phang Nga Sandbox,30,
+96,Phang Nga Sandbox,30,
+97,Phang Nga Sandbox,30,
+98,Phang Nga Sandbox,30,
+99,Phang Nga Sandbox,30,
+100,Phang Nga Sandbox,30,
+101,Phang Nga Sandbox,30,
+102,Phang Nga Sandbox,30,
+103,Phang Nga Sandbox,30,
+104,Phang Nga Sandbox,30,
+105,Phang Nga Sandbox,30,
+106,Phang Nga Sandbox,30,
+107,Phang Nga Sandbox,30,
+108,Phang Nga Sandbox,30,
+109,Phang Nga Sandbox,30,
+110,Phang Nga Sandbox,30,
+111,Phang Nga Sandbox,30,
+112,Phang Nga Sandbox,30,
+113,Phare Sandbox,2,Imported
+114,Phare Sandbox,2,Imported
+115,Phrae Sandbox,1,Imported
+116,Prachuap Sandbox,3,
+117,Prachuap Sandbox,3,
+118,Prachuap Sandbox,3,
+119,Rayong Sandbox,2,
+120,Rayong Sandbox,2,
+121,Samui Plus,3,Imported
+122,Samui Plus,3,Imported
+123,Samui Plus,3,Imported
+124,Samut Prakan Sandbox,5,
+125,Samut Prakan Sandbox,5,
+126,Samut Prakan Sandbox,5,
+127,Samut Prakan Sandbox,5,
+128,Samut Prakan Sandbox,5,
+129,Udon Sandbox,1,
+130,prachuap Sandbox,1,
+131,กลับมาจาก จ.กทม.,1,
+132,ตรวจก่อนทำหัถตการ,7,Unknown
+133,ตรวจก่อนทำหัถตการ,7,Unknown
+134,ตรวจก่อนทำหัถตการ,7,Unknown
+135,ตรวจก่อนทำหัถตการ,7,Unknown
+136,ตรวจก่อนทำหัถตการ,7,Unknown
+137,ตรวจก่อนทำหัถตการ,7,Unknown
+138,ตรวจก่อนทำหัถตการ,7,Unknown
+139,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
+140,นครสวรรค์,2,
+141,นครสวรรค์,2,
+142,นักกีฬา,5,
+143,นักกีฬา,5,
+144,นักกีฬา,5,
+145,นักกีฬา,5,
+146,นักกีฬา,5,
+147,บุคลากรทางการเเพทย์,4,
+148,บุคลากรทางการเเพทย์,4,
+149,บุคลากรทางการเเพทย์,4,
+150,บุคลากรทางการเเพทย์,4,
+151,ปอดอักเสบ(Pneumonia),1,Pneumonia
+152,พื้นที่เสียง,1,
+153,พื้นที่เสี่ยง,1,
+154,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+155,มาจากพื้นที่เสี่ยง,1,Community
+156,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+157,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
+158,รับจ้างขนของที่ตลาดท่ายาง,1,
+159,ร่วมงานศพในหมู่บ้านทุกวัน,1,
+160,สถานประกอบการ,1,
+161,สน.วัดพระยาไกร,1,
+162,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+163,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
+164,อาชีพเสี่ยง,1,
+165,อิ่นๆ,1,Unknown
+166,เดินทางจากพื้นที่เสี่ยง,2,Community
+167,เดินทางจากพื้นที่เสี่ยง,2,Community
+168,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+169,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+170,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
+171,ไม่ระบุ,4,
+172,ไม่ระบุ,4,
+173,ไม่ระบุ,4,
+174,ไม่ระบุ,4,
