@@ -75,17 +75,17 @@ index,risk,count,risk_group
 73,Karbi Sandbox,7,Imported
 74,Karbi Sandbox,7,Imported
 75,Karbi Sandbox,7,Imported
-76,Krabi Sandbox,11,Imported
-77,Krabi Sandbox,11,Imported
-78,Krabi Sandbox,11,Imported
-79,Krabi Sandbox,11,Imported
-80,Krabi Sandbox,11,Imported
-81,Krabi Sandbox,11,Imported
-82,Krabi Sandbox,11,Imported
-83,Krabi Sandbox,11,Imported
-84,Krabi Sandbox,11,Imported
-85,Krabi Sandbox,11,Imported
-86,Krabi Sandbox,11,Imported
+76,Krabi Sandbox,9,Imported
+77,Krabi Sandbox,9,Imported
+78,Krabi Sandbox,9,Imported
+79,Krabi Sandbox,9,Imported
+80,Krabi Sandbox,9,Imported
+81,Krabi Sandbox,9,Imported
+82,Krabi Sandbox,9,Imported
+83,Krabi Sandbox,9,Imported
+84,Krabi Sandbox,9,Imported
+85,Phang Nga Sandbox,36,
+86,Phang Nga Sandbox,36,
 87,Phang Nga Sandbox,36,
 88,Phang Nga Sandbox,36,
 89,Phang Nga Sandbox,36,
@@ -120,70 +120,68 @@ index,risk,count,risk_group
 118,Phang Nga Sandbox,36,
 119,Phang Nga Sandbox,36,
 120,Phang Nga Sandbox,36,
-121,Phang Nga Sandbox,36,
-122,Phang Nga Sandbox,36,
-123,Phare Sandbox,2,Imported
-124,Phare Sandbox,2,Imported
-125,Phrae Sandbox,1,Imported
+121,Phare Sandbox,2,Imported
+122,Phare Sandbox,2,Imported
+123,Phrae Sandbox,1,Imported
+124,Phunga Sandbox,3,Imported
+125,Phunga Sandbox,3,Imported
 126,Phunga Sandbox,3,Imported
-127,Phunga Sandbox,3,Imported
-128,Phunga Sandbox,3,Imported
+127,Prachuap Sandbox,3,
+128,Prachuap Sandbox,3,
 129,Prachuap Sandbox,3,
-130,Prachuap Sandbox,3,
-131,Prachuap Sandbox,3,
-132,Rayong Sandbox,2,
-133,Rayong Sandbox,2,
+130,Rayong Sandbox,2,
+131,Rayong Sandbox,2,
+132,Samui Plus,3,Imported
+133,Samui Plus,3,Imported
 134,Samui Plus,3,Imported
-135,Samui Plus,3,Imported
-136,Samui Plus,3,Imported
+135,Samut Prakan Sandbox,5,
+136,Samut Prakan Sandbox,5,
 137,Samut Prakan Sandbox,5,
 138,Samut Prakan Sandbox,5,
 139,Samut Prakan Sandbox,5,
-140,Samut Prakan Sandbox,5,
-141,Samut Prakan Sandbox,5,
-142,Udon Sandbox,1,
-143,prachuap Sandbox,1,
-144,กลับมาจาก จ.กทม.,1,
+140,Udon Sandbox,1,
+141,prachuap Sandbox,1,
+142,กลับมาจาก จ.กทม.,1,
+143,ตรวจก่อนทำหัถตการ,7,Unknown
+144,ตรวจก่อนทำหัถตการ,7,Unknown
 145,ตรวจก่อนทำหัถตการ,7,Unknown
 146,ตรวจก่อนทำหัถตการ,7,Unknown
 147,ตรวจก่อนทำหัถตการ,7,Unknown
 148,ตรวจก่อนทำหัถตการ,7,Unknown
 149,ตรวจก่อนทำหัถตการ,7,Unknown
-150,ตรวจก่อนทำหัถตการ,7,Unknown
-151,ตรวจก่อนทำหัถตการ,7,Unknown
-152,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
-153,นครสวรรค์,2,
-154,นครสวรรค์,2,
+150,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
+151,นครสวรรค์,2,
+152,นครสวรรค์,2,
+153,นักกีฬา,5,
+154,นักกีฬา,5,
 155,นักกีฬา,5,
 156,นักกีฬา,5,
 157,นักกีฬา,5,
-158,นักกีฬา,5,
-159,นักกีฬา,5,
+158,บุคลากรทางการเเพทย์,4,
+159,บุคลากรทางการเเพทย์,4,
 160,บุคลากรทางการเเพทย์,4,
 161,บุคลากรทางการเเพทย์,4,
-162,บุคลากรทางการเเพทย์,4,
-163,บุคลากรทางการเเพทย์,4,
-164,ปอดอักเสบ(Pneumonia),1,Pneumonia
-165,พื้นที่เสียง,1,
-166,พื้นที่เสี่ยง,1,
-167,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-168,มาจากพื้นที่เสี่ยง,1,Community
-169,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-170,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
-171,รับจ้างขนของที่ตลาดท่ายาง,1,
-172,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-173,สถานประกอบการ,1,
-174,สน.วัดพระยาไกร,1,
-175,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-176,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
-177,อาชีพเสี่ยง,1,
-178,อิ่นๆ,1,Unknown
-179,เดินทางจากพื้นที่เสี่ยง,2,Community
-180,เดินทางจากพื้นที่เสี่ยง,2,Community
-181,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-182,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-183,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
+162,ปอดอักเสบ(Pneumonia),1,Pneumonia
+163,พื้นที่เสียง,1,
+164,พื้นที่เสี่ยง,1,
+165,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+166,มาจากพื้นที่เสี่ยง,1,Community
+167,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+168,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
+169,รับจ้างขนของที่ตลาดท่ายาง,1,
+170,ร่วมงานศพในหมู่บ้านทุกวัน,1,
+171,สถานประกอบการ,1,
+172,สน.วัดพระยาไกร,1,
+173,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+174,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
+175,อาชีพเสี่ยง,1,
+176,อิ่นๆ,1,Unknown
+177,เดินทางจากพื้นที่เสี่ยง,2,Community
+178,เดินทางจากพื้นที่เสี่ยง,2,Community
+179,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+180,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+181,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
+182,ไม่ระบุ,4,
+183,ไม่ระบุ,4,
 184,ไม่ระบุ,4,
 185,ไม่ระบุ,4,
-186,ไม่ระบุ,4,
-187,ไม่ระบุ,4,
