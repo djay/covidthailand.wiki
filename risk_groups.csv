@@ -1,26 +1,26 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1087060
-อื่นๆ,Unknown,647157
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,246117
-อยู่ระหว่างการสอบสวน,Investigating,228750
-ทัณฑสถาน/เรือนจำ,Prison,89204
-สถานที่ทำงาน,Work,72995
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,56757
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1092995
+อื่นๆ,Unknown,654022
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,246280
+อยู่ระหว่างการสอบสวน,Investigating,229484
+ทัณฑสถาน/เรือนจำ,Prison,89256
+สถานที่ทำงาน,Work,73436
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,56907
 ระบุไม่ได้,Unknown,24710
 Cluster สมุทรสาคร,Work,18036
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,11960
-สถานบันเทิง,Entertainment,11744
-ตรวจก่อนทำหัตถการ,Unknown,6037
-Phuket Sandbox,Imported,4960
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,3837
-Test and Go,Imported,3793
-State Quarantine,Imported,3561
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,3051
-ปอดอักเสบ (Pneumonia),Pneumonia,2378
-พิธีกรรมทางศาสนา,Community,1881
-สถานศึกษา,Work,1706
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,12063
+สถานบันเทิง,Entertainment,11780
+ตรวจก่อนทำหัตถการ,Unknown,6063
+Phuket Sandbox,Imported,5026
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,3848
+Test and Go,Imported,3834
+State Quarantine,Imported,3565
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,3073
+ปอดอักเสบ (Pneumonia),Pneumonia,2383
+พิธีกรรมทางศาสนา,Community,1926
+สถานศึกษา,Work,1802
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1268
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1283
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,988
 Cluster คลองเตย,Community,674
 Cluster บางแค,Community,646
@@ -30,8 +30,8 @@ Cluster ระยอง,Community,483
 Cluster ตลาดสี่มุมเมือง,Community,344
 คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,339
 สนามมวย,Entertainment,302
-Samui plus,Imported,178
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,177
+Samui plus,Imported,184
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,178
 Chonburi Sandbox,Imported,147
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
@@ -66,35 +66,35 @@ Cluster บ่อนเทพารักษ์,Community,12
 Cluster จันทบุรี (ชาวกินี ),Entertainment,12
 Cluster Icon siam,Community,11
 สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,Contact,11
-Krabi Sandbox,Imported,9
+Krabi Sandbox,Imported,10
 Cluster ตราด,Community,9
 Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 ระหว่างการสอบสวนโรค,Investigating,8
+Phunga Sandbox,Imported,8
 Karbi Sandbox,Imported,7
 Cluster โรงงาน standard can,Work,7
 ตรวจก่อนทำหัถตการ,Unknown,7
-Phunga Sandbox,Imported,6
 อยู่ระหว่างสอบสวน,Unknown,6
 Cluster ผับ Thonglor,Entertainment,5
 สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,5
+เดินทางมาจากพื้นที่เสี่ยงที่มีการระบาดของโรค,Community,5
 อยู่ระหว่างสอบสวนโรค,Investigating,5
 ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,5
 สัมผัสผู้ติดเชื้อยืนยัน อยู่ระหว่างสอบสวน,Contact,5
-Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
-ACF เคหะหลักสี่,Work,4
-สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
 สัมผัสในสถานพยาบาล,Work,4
-Samui Plus,Imported,3
+Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
+สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
+ACF เคหะหลักสี่,Work,4
 Cluster ชลบุรี บริษัทไดกิ้น,Work,3
 Cluster The Lounge Salaya,Entertainment,3
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+Samui Plus,Imported,3
 Phare Sandbox,Imported,2
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
 เดินทางจากพื้นที่เสี่ยง,Community,2
-เดินทางมาจากพื้นที่เสี่ยงที่มีการระบาดของโรค,Community,2
+Phrae Sandbox,Imported,1
+มาจากพื้นที่เสี่ยง,Community,1
+ปอดอักเสบ(Pneumonia),Pneumonia,1
+เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,Community,1
+ผู้ติดเชื้อในประเทศ,Contact,1
 คนไทยเดินทางมาจากต่างประเทศ,Imported,1
 อิ่นๆ,Unknown,1
-ผู้ติดเชื้อในประเทศ,Contact,1
-เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,Community,1
-มาจากพื้นที่เสี่ยง,Community,1
-Phrae Sandbox,Imported,1
-ปอดอักเสบ(Pneumonia),Pneumonia,1
