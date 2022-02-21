@@ -88,143 +88,155 @@ index,risk,count,risk_group
 86,Krabi Sandbox,13,Imported
 87,Krabi Sandbox,13,Imported
 88,Krabi Sandbox,13,Imported
-89,Phang Nga Sandbox,59,
-90,Phang Nga Sandbox,59,
-91,Phang Nga Sandbox,59,
-92,Phang Nga Sandbox,59,
-93,Phang Nga Sandbox,59,
-94,Phang Nga Sandbox,59,
-95,Phang Nga Sandbox,59,
-96,Phang Nga Sandbox,59,
-97,Phang Nga Sandbox,59,
-98,Phang Nga Sandbox,59,
-99,Phang Nga Sandbox,59,
-100,Phang Nga Sandbox,59,
-101,Phang Nga Sandbox,59,
-102,Phang Nga Sandbox,59,
-103,Phang Nga Sandbox,59,
-104,Phang Nga Sandbox,59,
-105,Phang Nga Sandbox,59,
-106,Phang Nga Sandbox,59,
-107,Phang Nga Sandbox,59,
-108,Phang Nga Sandbox,59,
-109,Phang Nga Sandbox,59,
-110,Phang Nga Sandbox,59,
-111,Phang Nga Sandbox,59,
-112,Phang Nga Sandbox,59,
-113,Phang Nga Sandbox,59,
-114,Phang Nga Sandbox,59,
-115,Phang Nga Sandbox,59,
-116,Phang Nga Sandbox,59,
-117,Phang Nga Sandbox,59,
-118,Phang Nga Sandbox,59,
-119,Phang Nga Sandbox,59,
-120,Phang Nga Sandbox,59,
-121,Phang Nga Sandbox,59,
-122,Phang Nga Sandbox,59,
-123,Phang Nga Sandbox,59,
-124,Phang Nga Sandbox,59,
-125,Phang Nga Sandbox,59,
-126,Phang Nga Sandbox,59,
-127,Phang Nga Sandbox,59,
-128,Phang Nga Sandbox,59,
-129,Phang Nga Sandbox,59,
-130,Phang Nga Sandbox,59,
-131,Phang Nga Sandbox,59,
-132,Phang Nga Sandbox,59,
-133,Phang Nga Sandbox,59,
-134,Phang Nga Sandbox,59,
-135,Phang Nga Sandbox,59,
-136,Phang Nga Sandbox,59,
-137,Phang Nga Sandbox,59,
-138,Phang Nga Sandbox,59,
-139,Phang Nga Sandbox,59,
-140,Phang Nga Sandbox,59,
-141,Phang Nga Sandbox,59,
-142,Phang Nga Sandbox,59,
-143,Phang Nga Sandbox,59,
-144,Phang Nga Sandbox,59,
-145,Phang Nga Sandbox,59,
-146,Phang Nga Sandbox,59,
-147,Phang Nga Sandbox,59,
-148,Phang nga Sandbox,3,
-149,Phang nga Sandbox,3,
-150,Phang nga Sandbox,3,
-151,Phare Sandbox,2,Imported
-152,Phare Sandbox,2,Imported
-153,Phrae Sandbox,1,Imported
-154,Phunga Sandbox,14,Imported
-155,Phunga Sandbox,14,Imported
-156,Phunga Sandbox,14,Imported
-157,Phunga Sandbox,14,Imported
-158,Phunga Sandbox,14,Imported
-159,Phunga Sandbox,14,Imported
-160,Phunga Sandbox,14,Imported
-161,Phunga Sandbox,14,Imported
-162,Phunga Sandbox,14,Imported
-163,Phunga Sandbox,14,Imported
-164,Phunga Sandbox,14,Imported
-165,Phunga Sandbox,14,Imported
+89,Phang Nga Sandbox,71,
+90,Phang Nga Sandbox,71,
+91,Phang Nga Sandbox,71,
+92,Phang Nga Sandbox,71,
+93,Phang Nga Sandbox,71,
+94,Phang Nga Sandbox,71,
+95,Phang Nga Sandbox,71,
+96,Phang Nga Sandbox,71,
+97,Phang Nga Sandbox,71,
+98,Phang Nga Sandbox,71,
+99,Phang Nga Sandbox,71,
+100,Phang Nga Sandbox,71,
+101,Phang Nga Sandbox,71,
+102,Phang Nga Sandbox,71,
+103,Phang Nga Sandbox,71,
+104,Phang Nga Sandbox,71,
+105,Phang Nga Sandbox,71,
+106,Phang Nga Sandbox,71,
+107,Phang Nga Sandbox,71,
+108,Phang Nga Sandbox,71,
+109,Phang Nga Sandbox,71,
+110,Phang Nga Sandbox,71,
+111,Phang Nga Sandbox,71,
+112,Phang Nga Sandbox,71,
+113,Phang Nga Sandbox,71,
+114,Phang Nga Sandbox,71,
+115,Phang Nga Sandbox,71,
+116,Phang Nga Sandbox,71,
+117,Phang Nga Sandbox,71,
+118,Phang Nga Sandbox,71,
+119,Phang Nga Sandbox,71,
+120,Phang Nga Sandbox,71,
+121,Phang Nga Sandbox,71,
+122,Phang Nga Sandbox,71,
+123,Phang Nga Sandbox,71,
+124,Phang Nga Sandbox,71,
+125,Phang Nga Sandbox,71,
+126,Phang Nga Sandbox,71,
+127,Phang Nga Sandbox,71,
+128,Phang Nga Sandbox,71,
+129,Phang Nga Sandbox,71,
+130,Phang Nga Sandbox,71,
+131,Phang Nga Sandbox,71,
+132,Phang Nga Sandbox,71,
+133,Phang Nga Sandbox,71,
+134,Phang Nga Sandbox,71,
+135,Phang Nga Sandbox,71,
+136,Phang Nga Sandbox,71,
+137,Phang Nga Sandbox,71,
+138,Phang Nga Sandbox,71,
+139,Phang Nga Sandbox,71,
+140,Phang Nga Sandbox,71,
+141,Phang Nga Sandbox,71,
+142,Phang Nga Sandbox,71,
+143,Phang Nga Sandbox,71,
+144,Phang Nga Sandbox,71,
+145,Phang Nga Sandbox,71,
+146,Phang Nga Sandbox,71,
+147,Phang Nga Sandbox,71,
+148,Phang Nga Sandbox,71,
+149,Phang Nga Sandbox,71,
+150,Phang Nga Sandbox,71,
+151,Phang Nga Sandbox,71,
+152,Phang Nga Sandbox,71,
+153,Phang Nga Sandbox,71,
+154,Phang Nga Sandbox,71,
+155,Phang Nga Sandbox,71,
+156,Phang Nga Sandbox,71,
+157,Phang Nga Sandbox,71,
+158,Phang Nga Sandbox,71,
+159,Phang Nga Sandbox,71,
+160,Phang nga Sandbox,3,
+161,Phang nga Sandbox,3,
+162,Phang nga Sandbox,3,
+163,Phare Sandbox,2,Imported
+164,Phare Sandbox,2,Imported
+165,Phrae Sandbox,1,Imported
 166,Phunga Sandbox,14,Imported
 167,Phunga Sandbox,14,Imported
-168,Prachuap Sandbox,4,
-169,Prachuap Sandbox,4,
-170,Prachuap Sandbox,4,
-171,Prachuap Sandbox,4,
-172,Rayong Sandbox,2,
-173,Rayong Sandbox,2,
-174,Samui Plus,3,Imported
-175,Samui Plus,3,Imported
-176,Samui Plus,3,Imported
-177,Samut Prakan Sandbox,5,
-178,Samut Prakan Sandbox,5,
-179,Samut Prakan Sandbox,5,
-180,Samut Prakan Sandbox,5,
-181,Samut Prakan Sandbox,5,
-182,Trat Sandbox,1,
-183,Udon Sandbox,1,
-184,prachuap Sandbox,1,
-185,กลับมาจาก จ.กทม.,1,
-186,ตรวจก่อนทำหัถตการ,7,Unknown
-187,ตรวจก่อนทำหัถตการ,7,Unknown
-188,ตรวจก่อนทำหัถตการ,7,Unknown
-189,ตรวจก่อนทำหัถตการ,7,Unknown
-190,ตรวจก่อนทำหัถตการ,7,Unknown
-191,ตรวจก่อนทำหัถตการ,7,Unknown
-192,ตรวจก่อนทำหัถตการ,7,Unknown
-193,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
-194,นครสวรรค์,2,
-195,นครสวรรค์,2,
-196,นักกีฬา,5,
-197,นักกีฬา,5,
-198,นักกีฬา,5,
-199,นักกีฬา,5,
-200,นักกีฬา,5,
-201,บุคลากรทางการเเพทย์,4,
-202,บุคลากรทางการเเพทย์,4,
-203,บุคลากรทางการเเพทย์,4,
-204,บุคลากรทางการเเพทย์,4,
-205,ปอดอักเสบ(Pneumonia),1,Pneumonia
-206,พื้นที่เสียง,1,
-207,พื้นที่เสี่ยง,1,
-208,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-209,มาจากพื้นที่เสี่ยง,1,Community
-210,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-211,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
-212,รับจ้างขนของที่ตลาดท่ายาง,1,
-213,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-214,สถานประกอบการ,1,
-215,สน.วัดพระยาไกร,1,
-216,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-217,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
-218,อาชีพเสี่ยง,1,
-219,อิ่นๆ,1,Unknown
-220,เดินทางจากพื้นที่เสี่ยง,2,Community
-221,เดินทางจากพื้นที่เสี่ยง,2,Community
-222,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-223,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-224,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
-225,ไม่ระบุ,4,
-226,ไม่ระบุ,4,
-227,ไม่ระบุ,4,
-228,ไม่ระบุ,4,
+168,Phunga Sandbox,14,Imported
+169,Phunga Sandbox,14,Imported
+170,Phunga Sandbox,14,Imported
+171,Phunga Sandbox,14,Imported
+172,Phunga Sandbox,14,Imported
+173,Phunga Sandbox,14,Imported
+174,Phunga Sandbox,14,Imported
+175,Phunga Sandbox,14,Imported
+176,Phunga Sandbox,14,Imported
+177,Phunga Sandbox,14,Imported
+178,Phunga Sandbox,14,Imported
+179,Phunga Sandbox,14,Imported
+180,Prachuap Sandbox,4,
+181,Prachuap Sandbox,4,
+182,Prachuap Sandbox,4,
+183,Prachuap Sandbox,4,
+184,Rayong Sandbox,2,
+185,Rayong Sandbox,2,
+186,Samui Plus,3,Imported
+187,Samui Plus,3,Imported
+188,Samui Plus,3,Imported
+189,Samut Prakan Sandbox,5,
+190,Samut Prakan Sandbox,5,
+191,Samut Prakan Sandbox,5,
+192,Samut Prakan Sandbox,5,
+193,Samut Prakan Sandbox,5,
+194,Trat Sandbox,1,
+195,Udon Sandbox,1,
+196,prachuap Sandbox,1,
+197,กลับมาจาก จ.กทม.,1,
+198,ตรวจก่อนทำหัถตการ,7,Unknown
+199,ตรวจก่อนทำหัถตการ,7,Unknown
+200,ตรวจก่อนทำหัถตการ,7,Unknown
+201,ตรวจก่อนทำหัถตการ,7,Unknown
+202,ตรวจก่อนทำหัถตการ,7,Unknown
+203,ตรวจก่อนทำหัถตการ,7,Unknown
+204,ตรวจก่อนทำหัถตการ,7,Unknown
+205,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
+206,นครสวรรค์,2,
+207,นครสวรรค์,2,
+208,นักกีฬา,5,
+209,นักกีฬา,5,
+210,นักกีฬา,5,
+211,นักกีฬา,5,
+212,นักกีฬา,5,
+213,บุคลากรทางการเเพทย์,4,
+214,บุคลากรทางการเเพทย์,4,
+215,บุคลากรทางการเเพทย์,4,
+216,บุคลากรทางการเเพทย์,4,
+217,ปอดอักเสบ(Pneumonia),1,Pneumonia
+218,พื้นที่เสียง,1,
+219,พื้นที่เสี่ยง,1,
+220,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+221,มาจากพื้นที่เสี่ยง,1,Community
+222,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+223,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
+224,รับจ้างขนของที่ตลาดท่ายาง,1,
+225,ร่วมงานศพในหมู่บ้านทุกวัน,1,
+226,สถานประกอบการ,1,
+227,สน.วัดพระยาไกร,1,
+228,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+229,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
+230,อาชีพเสี่ยง,1,
+231,อิ่นๆ,1,Unknown
+232,เดินทางจากพื้นที่เสี่ยง,2,Community
+233,เดินทางจากพื้นที่เสี่ยง,2,Community
+234,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+235,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+236,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
+237,ไม่ระบุ,4,
+238,ไม่ระบุ,4,
+239,ไม่ระบุ,4,
+240,ไม่ระบุ,4,
