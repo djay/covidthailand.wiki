@@ -1,24 +1,24 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1275365
-อื่นๆ,Unknown,819926
-อยู่ระหว่างการสอบสวน,Investigating,265455
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,249375
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1275747
+อื่นๆ,Unknown,819481
+อยู่ระหว่างการสอบสวน,Investigating,265574
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,249382
 ทัณฑสถาน/เรือนจำ,Prison,91728
-สถานที่ทำงาน,Work,85498
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,70944
-ระบุไม่ได้,Unknown,29351
+สถานที่ทำงาน,Work,85490
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,70899
+ระบุไม่ได้,Unknown,29308
 Cluster สมุทรสาคร,Work,18036
 บุคลากรด้านการแพทย์และสาธารณสุข,Work,16346
 สถานบันเทิง,Entertainment,12346
-ตรวจก่อนทำหัตถการ,Unknown,7300
-Phuket Sandbox,Imported,6371
-Test and Go,Imported,5545
-สถานศึกษา,Work,4572
+ตรวจก่อนทำหัตถการ,Unknown,7299
+Phuket Sandbox,Imported,6389
+Test and Go,Imported,5580
+สถานศึกษา,Work,4568
 อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4382
 ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4150
 State Quarantine,Imported,3783
 ปอดอักเสบ (Pneumonia),Pneumonia,3008
-พิธีกรรมทางศาสนา,Community,2566
+พิธีกรรมทางศาสนา,Community,2547
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1415
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,996
@@ -31,7 +31,7 @@ Cluster ระยอง,Community,483
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,302
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,280
-Samui plus,Imported,240
+Samui plus,Imported,242
 Chonburi Sandbox,Imported,157
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
