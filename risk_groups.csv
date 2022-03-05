@@ -1,25 +1,25 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1280332
-อื่นๆ,Unknown,824714
-อยู่ระหว่างการสอบสวน,Investigating,266746
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,249400
-ทัณฑสถาน/เรือนจำ,Prison,91728
-สถานที่ทำงาน,Work,85541
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,71058
-ระบุไม่ได้,Unknown,29644
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1284520
+อื่นๆ,Unknown,828560
+อยู่ระหว่างการสอบสวน,Investigating,268179
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,249459
+ทัณฑสถาน/เรือนจำ,Prison,91843
+สถานที่ทำงาน,Work,85633
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,71713
+ระบุไม่ได้,Unknown,29830
 Cluster สมุทรสาคร,Work,18036
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,16487
-สถานบันเทิง,Entertainment,12355
-ตรวจก่อนทำหัตถการ,Unknown,7323
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,16587
+สถานบันเทิง,Entertainment,12366
+ตรวจก่อนทำหัตถการ,Unknown,7404
 Phuket Sandbox,Imported,6389
-Test and Go,Imported,5594
-สถานศึกษา,Work,4584
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4382
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4181
-State Quarantine,Imported,3783
-ปอดอักเสบ (Pneumonia),Pneumonia,3013
-พิธีกรรมทางศาสนา,Community,2604
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1415
+Test and Go,Imported,5601
+สถานศึกษา,Work,4632
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4384
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4217
+State Quarantine,Imported,3784
+ปอดอักเสบ (Pneumonia),Pneumonia,3044
+พิธีกรรมทางศาสนา,Community,2653
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1416
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,996
 Cluster คลองเตย,Community,674
@@ -51,13 +51,13 @@ Cluster ชลบุรี,Entertainment,62
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,51
 Cluster Memory 90's กทม.,Entertainment,40
 BKK Sandbox,Imported,28
+อยู่ระหว่างสอบสวน,Unknown,27
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ACF รองเมือง,Entertainment,24
 ACF สนามกีฬาธูปะเตมีย์,Entertainment,23
 Cluster มหาสารคาม,Entertainment,23
 Cluster New Jazz กทม.,Entertainment,23
 Cluster สมุทรปราการ (โรงงาน บริษัทเมทัล โปรดักส์),Work,19
-อยู่ระหว่างสอบสวน,Unknown,17
 Krabi Sandbox,Imported,17
 Cluster บริษัทศรีสวัสดิ์,Work,16
 Cluster ห้างแสงทอง (สายล่าง),Community,16
