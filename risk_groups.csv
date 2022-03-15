@@ -1,37 +1,37 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1358256
-อื่นๆ,Unknown,917843
-อยู่ระหว่างการสอบสวน,Investigating,285189
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,250823
-ทัณฑสถาน/เรือนจำ,Prison,92738
-สถานที่ทำงาน,Work,89826
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,76804
-ระบุไม่ได้,Unknown,34399
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,18965
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1365457
+อื่นๆ,Unknown,926179
+อยู่ระหว่างการสอบสวน,Investigating,286822
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,250985
+ทัณฑสถาน/เรือนจำ,Prison,92861
+สถานที่ทำงาน,Work,90189
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,77165
+ระบุไม่ได้,Unknown,35478
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,19244
 Cluster สมุทรสาคร,Work,18036
-สถานบันเทิง,Entertainment,12426
-ตรวจก่อนทำหัตถการ,Unknown,8228
-Phuket Sandbox,Imported,6515
-Test and Go,Imported,5924
-สถานศึกษา,Work,5244
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4585
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4357
+สถานบันเทิง,Entertainment,12428
+ตรวจก่อนทำหัตถการ,Unknown,8266
+Phuket Sandbox,Imported,6527
+Test and Go,Imported,5951
+สถานศึกษา,Work,5269
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4606
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4371
 State Quarantine,Imported,3923
-ปอดอักเสบ (Pneumonia),Pneumonia,3808
-พิธีกรรมทางศาสนา,Community,2990
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1446
+ปอดอักเสบ (Pneumonia),Pneumonia,3809
+พิธีกรรมทางศาสนา,Community,3006
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1449
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,1002
 Cluster คลองเตย,Community,674
 Cluster บางแค,Community,646
 Cluster ตลาดพรพัฒน์,Community,558
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,522
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,523
 Cluster ระยอง,Community,483
 ศูนย์กักกัน ผู้ต้องกัก,Prison,468
 Cluster ตลาดสี่มุมเมือง,Community,344
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,305
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,311
 สนามมวย,Entertainment,302
-Samui plus,Imported,248
+Samui plus,Imported,251
 Chonburi Sandbox,Imported,157
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
 Cluster สมุทรปราการ GRP Hightech,Work,130
@@ -46,12 +46,12 @@ Cluster จันทบุรี,Entertainment,75
 Cluster บ่อนไก่อ่างทอง,Entertainment,69
 Cluster โรงงาน QPP ประจวบฯ,Work,69
 Cluster โรงงาน Big Star,Work,64
+อยู่ระหว่างสอบสวน,Unknown,63
 Cluster ชลบุรี,Entertainment,62
 "Cluster เครือคัสเซ่อร์พีคโฮลดิ้ง (CPG,CPH)",Work,55
 สัมผัสผู้เดินทางจากต่างประเทศ,Contact,51
 Cluster Memory 90's กทม.,Entertainment,40
 BKK Sandbox,Imported,28
-อยู่ระหว่างสอบสวน,Unknown,27
 Cluster จันทบุรี (ชาวกินี),Entertainment,26
 ACF รองเมือง,Entertainment,24
 Cluster New Jazz กทม.,Entertainment,23
