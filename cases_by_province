@@ -1618042,7 +1618042,7 @@
       "Cases Walkin":269.0,
       "Deaths":1.0,
       "Deaths Cum":484.0,
-      "Positive Rate Dash":0.0,
+      "Positive Rate Dash":null,
       "Tests":null,
       "Vac Given 1 Cum":410993.0,
       "Vac Given 2 Cum":327443.0,
