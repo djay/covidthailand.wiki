@@ -1,0 +1,353 @@
+[
+   {
+      "Start":"2022-02-26",
+      "Health Area":1.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"223",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":2.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"2",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"43",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":3.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"11",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":4.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"58",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":5.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"40",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":6.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"276",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":7.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"174",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":8.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"49",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":9.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"5",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":10.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"25",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":11.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"91",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":12.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"146",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-02-26",
+      "Health Area":13.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"757",
+      "End":"2022-03-04"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":1.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"3",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"97",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":2.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"44",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":3.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"7",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":4.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"75",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":5.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"49",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":6.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"197",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":7.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"167",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":8.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"20",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":9.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"21",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":10.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"18",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":11.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"190",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":12.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"165",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-05-01",
+      "Health Area":13.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"911",
+      "End":"2022-03-11"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":1.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"8",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"113",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":2.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"6",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"86",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":3.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"4",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"38",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":4.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"42",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":5.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"2",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"37",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":6.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"3",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"289",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":7.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"1",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"254",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":8.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"4",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"66",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":9.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"14",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":10.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"12",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":11.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"2",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"283",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":12.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"7",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"161",
+      "End":"2022-02-18"
+   },
+   {
+      "Start":"2022-12-01",
+      "Health Area":13.0,
+      "Potentially B.1.1.7 (Alpha)":"",
+      "Potentially B.1.617.2 (Delta)":"9",
+      "Potentially B.1.351 (Beta)":"",
+      "B.1.1.529 (Omicron)":"749",
+      "End":"2022-02-18"
+   }
+]
