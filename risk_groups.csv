@@ -1,35 +1,35 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1419528
-อื่นๆ,Unknown,991733
-อยู่ระหว่างการสอบสวน,Investigating,303308
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,252101
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1427262
+อื่นๆ,Unknown,1000140
+อยู่ระหว่างการสอบสวน,Investigating,306292
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,252156
+สถานที่ทำงาน,Work,93908
 ทัณฑสถาน/เรือนจำ,Prison,93348
-สถานที่ทำงาน,Work,93332
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,80102
-ระบุไม่ได้,Unknown,38066
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,21360
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,80664
+ระบุไม่ได้,Unknown,38369
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,21719
 Cluster สมุทรสาคร,Work,18036
-สถานบันเทิง,Entertainment,12437
-ตรวจก่อนทำหัตถการ,Unknown,8944
-Phuket Sandbox,Imported,6547
-Test and Go,Imported,6094
-สถานศึกษา,Work,5645
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4813
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4393
-ปอดอักเสบ (Pneumonia),Pneumonia,4185
-State Quarantine,Imported,3952
-พิธีกรรมทางศาสนา,Community,3298
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1467
+สถานบันเทิง,Entertainment,12440
+ตรวจก่อนทำหัตถการ,Unknown,9061
+Phuket Sandbox,Imported,6557
+Test and Go,Imported,6124
+สถานศึกษา,Work,5721
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4828
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4406
+ปอดอักเสบ (Pneumonia),Pneumonia,4200
+State Quarantine,Imported,3953
+พิธีกรรมทางศาสนา,Community,3403
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1469
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
-คนไทยเดินทางกลับจากต่างประเทศ,Imported,1004
+คนไทยเดินทางกลับจากต่างประเทศ,Imported,1006
 Cluster คลองเตย,Community,674
 Cluster บางแค,Community,646
 Cluster ตลาดพรพัฒน์,Community,558
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,537
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,540
 Cluster ระยอง,Community,483
 ศูนย์กักกัน ผู้ต้องกัก,Prison,468
 Cluster ตลาดสี่มุมเมือง,Community,344
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,321
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,328
 สนามมวย,Entertainment,302
 Samui plus,Imported,253
 Chonburi Sandbox,Imported,160
@@ -81,22 +81,23 @@ Cluster โรงงาน standard can,Work,7
 เดินทางมาจากพื้นที่เสี่ยงที่มีการระบาดของโรค,Community,5
 ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,5
 Cluster ผับ Thonglor,Entertainment,5
-สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
-Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
 สัมผัสในสถานพยาบาล,Work,4
 ACF เคหะหลักสี่,Work,4
+สัมผัสผู้ป่วยที่ติดโควิด,Contact,4
+Cluster จนท. สนามบินสุวรรณภูมิ,Work,4
 Cluster ชลบุรี บริษัทไดกิ้น,Work,3
 Samui Plus,Imported,3
 Cluster The Lounge Salaya,Entertainment,3
-เดินทางจากพื้นที่เสี่ยง,Community,2
-Phare Sandbox,Imported,2
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AOQ,Imported,2
+Phare Sandbox,Imported,2
 Surin Sandbox,Imported,2
+เดินทางจากพื้นที่เสี่ยง,Community,2
 Phrae Sandbox,Imported,1
 เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,Community,1
-คนไทยเดินทางมาจากต่างประเทศ,Imported,1
-ก่อนทำหัตถการ,Unknown,1
 อิ่นๆ,Unknown,1
+ก่อนทำหัตถการ,Unknown,1
+สัมผัสใกล้ชิดผู้ติดเชื้อ,Contact,1
+คนไทยเดินทางมาจากต่างประเทศ,Imported,1
 ปอดอักเสบ(Pneumonia),Pneumonia,1
 ผู้ติดเชื้อในประเทศ,Contact,1
 มาจากพื้นที่เสี่ยง,Community,1
