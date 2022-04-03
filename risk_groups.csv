@@ -1,31 +1,31 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1534435
-อื่นๆ,Unknown,1133098
-อยู่ระหว่างการสอบสวน,Investigating,330326
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,253650
-สถานที่ทำงาน,Work,100541
-ทัณฑสถาน/เรือนจำ,Prison,94111
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,82598
-ระบุไม่ได้,Unknown,40363
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,26221
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1544020
+อื่นๆ,Unknown,1146660
+อยู่ระหว่างการสอบสวน,Investigating,332440
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,253837
+สถานที่ทำงาน,Work,101019
+ทัณฑสถาน/เรือนจำ,Prison,94134
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,82691
+ระบุไม่ได้,Unknown,40398
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,26557
 Cluster สมุทรสาคร,Work,18036
-สถานบันเทิง,Entertainment,12483
-ตรวจก่อนทำหัตถการ,Unknown,10493
-Phuket Sandbox,Imported,6595
-Test and Go,Imported,6445
-สถานศึกษา,Work,5975
-ปอดอักเสบ (Pneumonia),Pneumonia,5757
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,5115
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4515
-State Quarantine,Imported,4025
-พิธีกรรมทางศาสนา,Community,3636
+สถานบันเทิง,Entertainment,12484
+ตรวจก่อนทำหัตถการ,Unknown,10614
+Phuket Sandbox,Imported,6600
+Test and Go,Imported,6476
+สถานศึกษา,Work,5976
+ปอดอักเสบ (Pneumonia),Pneumonia,5899
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,5123
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,4621
+State Quarantine,Imported,4026
+พิธีกรรมทางศาสนา,Community,3639
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1518
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,1012
 Cluster คลองเตย,Community,674
 Cluster บางแค,Community,646
 Cluster ตลาดพรพัฒน์,Community,558
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,555
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,557
 Cluster ระยอง,Community,483
 ศูนย์กักกัน ผู้ต้องกัก,Prison,468
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,377
@@ -64,12 +64,12 @@ Cluster ห้างแสงทอง (สายล่าง),Community,16
 Cluster ตลาดบางพลี,Work,15
 อื่น,Unknown,14
 Phunga Sandbox,Imported,14
+อยู่ระหว่างสอบสวนโรค,Investigating,13
 สัมผัสใกล้ชิดผู้ป่วยยืนยันก่อนหน้า,Contact,12
 Cluster จันทบุรี (ชาวกินี ),Entertainment,12
 Cluster บ่อนเทพารักษ์,Community,12
 สัมผัสผู้ป่วยยืนยัน ภายในครอบครัว/ชุมชน/เพื่อน,Contact,11
 Cluster Icon siam,Community,11
-อยู่ระหว่างสอบสวนโรค,Investigating,10
 Cluster ตราด,Community,9
 Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 ระหว่างการสอบสวนโรค,Investigating,8
