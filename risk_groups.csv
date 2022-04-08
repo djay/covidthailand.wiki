@@ -1,25 +1,25 @@
 risk,risk_group,count
-สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1181979
-อื่นๆ,Unknown,736019
-การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,247498
-อยู่ระหว่างการสอบสวน,Investigating,240990
-ทัณฑสถาน/เรือนจำ,Prison,90671
-สถานที่ทำงาน,Work,79623
-ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,63208
-ระบุไม่ได้,Unknown,26655
+สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,Contact,1197302
+อื่นๆ,Unknown,751741
+การค้นหาผู้ป่วยเชิงรุกและค้นหาผู้ติดเชื้อในชุมชน,Proactive Search,247561
+อยู่ระหว่างการสอบสวน,Investigating,244755
+ทัณฑสถาน/เรือนจำ,Prison,90767
+สถานที่ทำงาน,Work,80809
+ไปสถานที่ชุมชน เช่น ตลาดนัด สถานที่ท่องเที่ยว,Community,65864
+ระบุไม่ได้,Unknown,26789
 Cluster สมุทรสาคร,Work,18036
-บุคลากรด้านการแพทย์และสาธารณสุข,Work,13723
-สถานบันเทิง,Entertainment,12227
-ตรวจก่อนทำหัตถการ,Unknown,6598
-Phuket Sandbox,Imported,6019
-Test and Go,Imported,4722
-อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4102
-ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,3712
-สถานศึกษา,Work,3691
-State Quarantine,Imported,3664
-ปอดอักเสบ (Pneumonia),Pneumonia,2633
-พิธีกรรมทางศาสนา,Community,2366
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1388
+บุคลากรด้านการแพทย์และสาธารณสุข,Work,14055
+สถานบันเทิง,Entertainment,12260
+ตรวจก่อนทำหัตถการ,Unknown,6752
+Phuket Sandbox,Imported,6096
+Test and Go,Imported,4844
+อาชีพเสี่ยง เช่น ทำงานในสถานที่แออัด หรือทำงานใกล้ชิดสัมผัสชาวต่างชาติ เป็นต้น,Work,4141
+สถานศึกษา,Work,3814
+ไปสถานที่แออัด เช่น งานแฟร์ คอนเสิร์ต,Community,3773
+State Quarantine,Imported,3689
+ปอดอักเสบ (Pneumonia),Pneumonia,2683
+พิธีกรรมทางศาสนา,Community,2390
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า AQ,Imported,1392
 ผู้ที่เดินทางมาจากต่างประเทศ และเข้า ASQ/ALQ,Imported,1355
 คนไทยเดินทางกลับจากต่างประเทศ,Imported,993
 Cluster คลองเตย,Community,674
@@ -27,10 +27,10 @@ Cluster บางแค,Community,646
 Cluster ตลาดพรพัฒน์,Community,558
 Cluster ระยอง,Community,483
 ศูนย์กักกัน ผู้ต้องกัก,Prison,468
-คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,384
+คนต่างชาติเดินทางมาจากต่างประเทศ,Imported,387
 Cluster ตลาดสี่มุมเมือง,Community,344
 สนามมวย,Entertainment,302
-ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,259
+ผู้ที่เดินทางมาจากต่างประเทศ และเข้า OQ,Imported,264
 Samui plus,Imported,232
 Chonburi Sandbox,Imported,156
 ACF สนามกีฬาไทย-ญี่ปุ่น,Entertainment,135
@@ -72,12 +72,12 @@ Cluster ตราด,Community,9
 Cluster ชลบุรี โรงเบียร์ 90,Entertainment,9
 ระหว่างการสอบสวนโรค,Investigating,8
 Karbi Sandbox,Imported,7
+อยู่ระหว่างสอบสวนโรค,Investigating,7
 ตรวจก่อนทำหัถตการ,Unknown,7
 Cluster โรงงาน standard can,Work,7
 อยู่ระหว่างสอบสวน,Unknown,6
 สัมผัสผู้ป่วยยืนยัน อยู่ระหว่างสอบสวน,Contact,5
 เดินทางมาจากพื้นที่เสี่ยงที่มีการระบาดของโรค,Community,5
-อยู่ระหว่างสอบสวนโรค,Investigating,5
 ไปแหล่งชุมชน/สถานที่คนหนาแน่น,Community,5
 สัมผัสผู้ติดเชื้อยืนยัน อยู่ระหว่างสอบสวน,Contact,5
 Cluster ผับ Thonglor,Entertainment,5
