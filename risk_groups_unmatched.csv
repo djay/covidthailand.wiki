@@ -1,9 +1,9 @@
 index,risk,count,risk_group
 0,-,2,
 1,-,2,
-2,8.สำรวจกลุ่มเสี่ยง (survey),1,
-3,9.ขอตรวจหาเชื้อเอง,2,
-4,9.ขอตรวจหาเชื้อเอง,2,
+2,Cluster Memory 90's กทม.,40,Entertainment
+3,Cluster Memory 90's กทม.,40,Entertainment
+4,Cluster Memory 90's กทม.,40,Entertainment
 5,Cluster Memory 90's กทม.,40,Entertainment
 6,Cluster Memory 90's กทม.,40,Entertainment
 7,Cluster Memory 90's กทม.,40,Entertainment
@@ -41,9 +41,9 @@ index,risk,count,risk_group
 39,Cluster Memory 90's กทม.,40,Entertainment
 40,Cluster Memory 90's กทม.,40,Entertainment
 41,Cluster Memory 90's กทม.,40,Entertainment
-42,Cluster Memory 90's กทม.,40,Entertainment
-43,Cluster Memory 90's กทม.,40,Entertainment
-44,Cluster Memory 90's กทม.,40,Entertainment
+42,Cluster New Jazz กทม.,23,Entertainment
+43,Cluster New Jazz กทม.,23,Entertainment
+44,Cluster New Jazz กทม.,23,Entertainment
 45,Cluster New Jazz กทม.,23,Entertainment
 46,Cluster New Jazz กทม.,23,Entertainment
 47,Cluster New Jazz กทม.,23,Entertainment
@@ -64,227 +64,22 @@ index,risk,count,risk_group
 62,Cluster New Jazz กทม.,23,Entertainment
 63,Cluster New Jazz กทม.,23,Entertainment
 64,Cluster New Jazz กทม.,23,Entertainment
-65,Cluster New Jazz กทม.,23,Entertainment
-66,Cluster New Jazz กทม.,23,Entertainment
-67,Cluster New Jazz กทม.,23,Entertainment
-68,Cluster โรงงานทำขนม บางขุนเทียน,1,
-69,Karbi Sandbox,7,Imported
-70,Karbi Sandbox,7,Imported
-71,Karbi Sandbox,7,Imported
-72,Karbi Sandbox,7,Imported
-73,Karbi Sandbox,7,Imported
-74,Karbi Sandbox,7,Imported
-75,Karbi Sandbox,7,Imported
-76,Krabi Sandbox,18,Imported
-77,Krabi Sandbox,18,Imported
-78,Krabi Sandbox,18,Imported
-79,Krabi Sandbox,18,Imported
-80,Krabi Sandbox,18,Imported
-81,Krabi Sandbox,18,Imported
-82,Krabi Sandbox,18,Imported
-83,Krabi Sandbox,18,Imported
-84,Krabi Sandbox,18,Imported
-85,Krabi Sandbox,18,Imported
-86,Krabi Sandbox,18,Imported
-87,Krabi Sandbox,18,Imported
-88,Krabi Sandbox,18,Imported
-89,Krabi Sandbox,18,Imported
-90,Krabi Sandbox,18,Imported
-91,Krabi Sandbox,18,Imported
-92,Krabi Sandbox,18,Imported
-93,Krabi Sandbox,18,Imported
-94,Narathiwat Sandbox,3,
-95,Narathiwat Sandbox,3,
-96,Narathiwat Sandbox,3,
-97,Phang Nga Sandbox,97,
-98,Phang Nga Sandbox,97,
-99,Phang Nga Sandbox,97,
-100,Phang Nga Sandbox,97,
-101,Phang Nga Sandbox,97,
-102,Phang Nga Sandbox,97,
-103,Phang Nga Sandbox,97,
-104,Phang Nga Sandbox,97,
-105,Phang Nga Sandbox,97,
-106,Phang Nga Sandbox,97,
-107,Phang Nga Sandbox,97,
-108,Phang Nga Sandbox,97,
-109,Phang Nga Sandbox,97,
-110,Phang Nga Sandbox,97,
-111,Phang Nga Sandbox,97,
-112,Phang Nga Sandbox,97,
-113,Phang Nga Sandbox,97,
-114,Phang Nga Sandbox,97,
-115,Phang Nga Sandbox,97,
-116,Phang Nga Sandbox,97,
-117,Phang Nga Sandbox,97,
-118,Phang Nga Sandbox,97,
-119,Phang Nga Sandbox,97,
-120,Phang Nga Sandbox,97,
-121,Phang Nga Sandbox,97,
-122,Phang Nga Sandbox,97,
-123,Phang Nga Sandbox,97,
-124,Phang Nga Sandbox,97,
-125,Phang Nga Sandbox,97,
-126,Phang Nga Sandbox,97,
-127,Phang Nga Sandbox,97,
-128,Phang Nga Sandbox,97,
-129,Phang Nga Sandbox,97,
-130,Phang Nga Sandbox,97,
-131,Phang Nga Sandbox,97,
-132,Phang Nga Sandbox,97,
-133,Phang Nga Sandbox,97,
-134,Phang Nga Sandbox,97,
-135,Phang Nga Sandbox,97,
-136,Phang Nga Sandbox,97,
-137,Phang Nga Sandbox,97,
-138,Phang Nga Sandbox,97,
-139,Phang Nga Sandbox,97,
-140,Phang Nga Sandbox,97,
-141,Phang Nga Sandbox,97,
-142,Phang Nga Sandbox,97,
-143,Phang Nga Sandbox,97,
-144,Phang Nga Sandbox,97,
-145,Phang Nga Sandbox,97,
-146,Phang Nga Sandbox,97,
-147,Phang Nga Sandbox,97,
-148,Phang Nga Sandbox,97,
-149,Phang Nga Sandbox,97,
-150,Phang Nga Sandbox,97,
-151,Phang Nga Sandbox,97,
-152,Phang Nga Sandbox,97,
-153,Phang Nga Sandbox,97,
-154,Phang Nga Sandbox,97,
-155,Phang Nga Sandbox,97,
-156,Phang Nga Sandbox,97,
-157,Phang Nga Sandbox,97,
-158,Phang Nga Sandbox,97,
-159,Phang Nga Sandbox,97,
-160,Phang Nga Sandbox,97,
-161,Phang Nga Sandbox,97,
-162,Phang Nga Sandbox,97,
-163,Phang Nga Sandbox,97,
-164,Phang Nga Sandbox,97,
-165,Phang Nga Sandbox,97,
-166,Phang Nga Sandbox,97,
-167,Phang Nga Sandbox,97,
-168,Phang Nga Sandbox,97,
-169,Phang Nga Sandbox,97,
-170,Phang Nga Sandbox,97,
-171,Phang Nga Sandbox,97,
-172,Phang Nga Sandbox,97,
-173,Phang Nga Sandbox,97,
-174,Phang Nga Sandbox,97,
-175,Phang Nga Sandbox,97,
-176,Phang Nga Sandbox,97,
-177,Phang Nga Sandbox,97,
-178,Phang Nga Sandbox,97,
-179,Phang Nga Sandbox,97,
-180,Phang Nga Sandbox,97,
-181,Phang Nga Sandbox,97,
-182,Phang Nga Sandbox,97,
-183,Phang Nga Sandbox,97,
-184,Phang Nga Sandbox,97,
-185,Phang Nga Sandbox,97,
-186,Phang Nga Sandbox,97,
-187,Phang Nga Sandbox,97,
-188,Phang Nga Sandbox,97,
-189,Phang Nga Sandbox,97,
-190,Phang Nga Sandbox,97,
-191,Phang Nga Sandbox,97,
-192,Phang Nga Sandbox,97,
-193,Phang Nga Sandbox,97,
-194,Phang nga Sandbox,3,
-195,Phang nga Sandbox,3,
-196,Phang nga Sandbox,3,
-197,Phangnga Sandbox,1,
-198,Phare Sandbox,2,Imported
-199,Phare Sandbox,2,Imported
-200,Phrae Sandbox,1,Imported
-201,Phunga Sandbox,14,Imported
-202,Phunga Sandbox,14,Imported
-203,Phunga Sandbox,14,Imported
-204,Phunga Sandbox,14,Imported
-205,Phunga Sandbox,14,Imported
-206,Phunga Sandbox,14,Imported
-207,Phunga Sandbox,14,Imported
-208,Phunga Sandbox,14,Imported
-209,Phunga Sandbox,14,Imported
-210,Phunga Sandbox,14,Imported
-211,Phunga Sandbox,14,Imported
-212,Phunga Sandbox,14,Imported
-213,Phunga Sandbox,14,Imported
-214,Phunga Sandbox,14,Imported
-215,Prachuap Sandbox,4,
-216,Prachuap Sandbox,4,
-217,Prachuap Sandbox,4,
-218,Prachuap Sandbox,4,
-219,Rayong Sandbox,2,
-220,Rayong Sandbox,2,
-221,Samui Plus,3,Imported
-222,Samui Plus,3,Imported
-223,Samui Plus,3,Imported
-224,Samut Prakan Sandbox,5,
-225,Samut Prakan Sandbox,5,
-226,Samut Prakan Sandbox,5,
-227,Samut Prakan Sandbox,5,
-228,Samut Prakan Sandbox,5,
-229,Songkhla Sandbok,3,
-230,Songkhla Sandbok,3,
-231,Songkhla Sandbok,3,
-232,Surin Sandbox,1,Imported
-233,Trat Sandbox,1,
-234,Udon Sandbox,1,
-235,prachuap Sandbox,1,
-236,กลับมาจาก จ.กทม.,1,
-237,ตรวจก่อนทำหัถตการ,7,Unknown
-238,ตรวจก่อนทำหัถตการ,7,Unknown
-239,ตรวจก่อนทำหัถตการ,7,Unknown
-240,ตรวจก่อนทำหัถตการ,7,Unknown
-241,ตรวจก่อนทำหัถตการ,7,Unknown
-242,ตรวจก่อนทำหัถตการ,7,Unknown
-243,ตรวจก่อนทำหัถตการ,7,Unknown
-244,ติดเชื้อในพื้นที่ (สัมผัส ผป.ยืนยัน),1,
-245,นครสวรรค์,2,
-246,นครสวรรค์,2,
-247,นักกีฬา,5,
-248,นักกีฬา,5,
-249,นักกีฬา,5,
-250,นักกีฬา,5,
-251,นักกีฬา,5,
-252,บุคลากรทางการเเพทย์,4,
-253,บุคลากรทางการเเพทย์,4,
-254,บุคลากรทางการเเพทย์,4,
-255,บุคลากรทางการเเพทย์,4,
-256,ปอดอักเสบ(Pneumonia),1,Pneumonia
-257,พื้นที่เสียง,1,
-258,พื้นที่เสี่ยง,1,
-259,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-260,มาจากพื้นที่เสี่ยง,1,Community
-261,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-262,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
-263,รับจ้างขนของที่ตลาดท่ายาง,1,
-264,ร่วมงานศพในหมู่บ้านทุกวัน,1,
-265,สถานประกอบการ,1,
-266,สน.วัดพระยาไกร,1,
-267,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-268,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
-269,อาชีพเสี่ยง,1,
-270,อิ่นๆ,1,Unknown
-271,เดินทางจากพื้นที่เสี่ยง,2,Community
-272,เดินทางจากพื้นที่เสี่ยง,2,Community
-273,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-274,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-275,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,1,
-276,ไปสถานที่ชุมชน,9,
-277,ไปสถานที่ชุมชน,9,
-278,ไปสถานที่ชุมชน,9,
-279,ไปสถานที่ชุมชน,9,
-280,ไปสถานที่ชุมชน,9,
-281,ไปสถานที่ชุมชน,9,
-282,ไปสถานที่ชุมชน,9,
-283,ไปสถานที่ชุมชน,9,
-284,ไปสถานที่ชุมชน,9,
-285,ไม่ระบุ,4,
-286,ไม่ระบุ,4,
-287,ไม่ระบุ,4,
-288,ไม่ระบุ,4,
+65,Cluster โรงงานทำขนม บางขุนเทียน,1,
+66,นครสวรรค์,2,
+67,นครสวรรค์,2,
+68,บุคลากรทางการแพทย์,1,
+69,พื้นที่เสียง,1,
+70,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+71,มาจากพื้นที่เสี่ยง,1,Community
+72,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+73,รับจ้างขนของที่ตลาดท่ายาง,1,
+74,สน.วัดพระยาไกร,1,
+75,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+76,อาชีพเสี่ยง,1,
+77,อิ่นๆ,1,Unknown
+78,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+79,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+80,ไม่ระบุ,4,
+81,ไม่ระบุ,4,
+82,ไม่ระบุ,4,
+83,ไม่ระบุ,4,
