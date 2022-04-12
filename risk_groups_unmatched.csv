@@ -1,88 +1,108 @@
 index,risk,count,risk_group
 0,-,2,
 1,-,2,
-2,Cluster Memory 90's กทม.,40,Entertainment
-3,Cluster Memory 90's กทม.,40,Entertainment
-4,Cluster Memory 90's กทม.,40,Entertainment
-5,Cluster Memory 90's กทม.,40,Entertainment
-6,Cluster Memory 90's กทม.,40,Entertainment
-7,Cluster Memory 90's กทม.,40,Entertainment
-8,Cluster Memory 90's กทม.,40,Entertainment
-9,Cluster Memory 90's กทม.,40,Entertainment
-10,Cluster Memory 90's กทม.,40,Entertainment
-11,Cluster Memory 90's กทม.,40,Entertainment
-12,Cluster Memory 90's กทม.,40,Entertainment
-13,Cluster Memory 90's กทม.,40,Entertainment
-14,Cluster Memory 90's กทม.,40,Entertainment
-15,Cluster Memory 90's กทม.,40,Entertainment
-16,Cluster Memory 90's กทม.,40,Entertainment
-17,Cluster Memory 90's กทม.,40,Entertainment
-18,Cluster Memory 90's กทม.,40,Entertainment
-19,Cluster Memory 90's กทม.,40,Entertainment
-20,Cluster Memory 90's กทม.,40,Entertainment
-21,Cluster Memory 90's กทม.,40,Entertainment
-22,Cluster Memory 90's กทม.,40,Entertainment
-23,Cluster Memory 90's กทม.,40,Entertainment
-24,Cluster Memory 90's กทม.,40,Entertainment
-25,Cluster Memory 90's กทม.,40,Entertainment
-26,Cluster Memory 90's กทม.,40,Entertainment
-27,Cluster Memory 90's กทม.,40,Entertainment
-28,Cluster Memory 90's กทม.,40,Entertainment
-29,Cluster Memory 90's กทม.,40,Entertainment
-30,Cluster Memory 90's กทม.,40,Entertainment
-31,Cluster Memory 90's กทม.,40,Entertainment
-32,Cluster Memory 90's กทม.,40,Entertainment
-33,Cluster Memory 90's กทม.,40,Entertainment
-34,Cluster Memory 90's กทม.,40,Entertainment
-35,Cluster Memory 90's กทม.,40,Entertainment
-36,Cluster Memory 90's กทม.,40,Entertainment
-37,Cluster Memory 90's กทม.,40,Entertainment
-38,Cluster Memory 90's กทม.,40,Entertainment
-39,Cluster Memory 90's กทม.,40,Entertainment
-40,Cluster Memory 90's กทม.,40,Entertainment
-41,Cluster Memory 90's กทม.,40,Entertainment
-42,Cluster New Jazz กทม.,23,Entertainment
-43,Cluster New Jazz กทม.,23,Entertainment
-44,Cluster New Jazz กทม.,23,Entertainment
-45,Cluster New Jazz กทม.,23,Entertainment
-46,Cluster New Jazz กทม.,23,Entertainment
-47,Cluster New Jazz กทม.,23,Entertainment
-48,Cluster New Jazz กทม.,23,Entertainment
-49,Cluster New Jazz กทม.,23,Entertainment
-50,Cluster New Jazz กทม.,23,Entertainment
-51,Cluster New Jazz กทม.,23,Entertainment
-52,Cluster New Jazz กทม.,23,Entertainment
-53,Cluster New Jazz กทม.,23,Entertainment
-54,Cluster New Jazz กทม.,23,Entertainment
-55,Cluster New Jazz กทม.,23,Entertainment
-56,Cluster New Jazz กทม.,23,Entertainment
-57,Cluster New Jazz กทม.,23,Entertainment
-58,Cluster New Jazz กทม.,23,Entertainment
-59,Cluster New Jazz กทม.,23,Entertainment
-60,Cluster New Jazz กทม.,23,Entertainment
-61,Cluster New Jazz กทม.,23,Entertainment
-62,Cluster New Jazz กทม.,23,Entertainment
-63,Cluster New Jazz กทม.,23,Entertainment
-64,Cluster New Jazz กทม.,23,Entertainment
-65,Cluster โรงงานทำขนม บางขุนเทียน,1,
-66,นครสวรรค์,2,
-67,นครสวรรค์,2,
-68,บุคลากรทางการแพทย์,1,
-69,พื้นที่เสียง,1,
-70,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
-71,มาจากพื้นที่เสี่ยง,1,Community
-72,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
-73,รับจ้างขนของที่ตลาดท่ายาง,1,
-74,สน.วัดพระยาไกร,1,
-75,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
-76,อาชีพเสี่ยง,1,
-77,อิ่นๆ,1,Unknown
-78,อืนๆ,1,Unknown
-79,เดินทางจากพื้นที่เสี่ยง,2,Community
-80,เดินทางจากพื้นที่เสี่ยง,2,Community
-81,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
-82,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
-83,ไม่ระบุ,4,
-84,ไม่ระบุ,4,
-85,ไม่ระบุ,4,
-86,ไม่ระบุ,4,
+2,8.สำรวจกลุ่มเสี่ยง (survey),1,
+3,9.ขอตรวจหาเชื้อเอง,2,
+4,9.ขอตรวจหาเชื้อเอง,2,
+5,Cluster โรงงานทำขนม บางขุนเทียน,1,
+6,Karbi Sandbox,5,Imported
+7,Karbi Sandbox,5,Imported
+8,Karbi Sandbox,5,Imported
+9,Karbi Sandbox,5,Imported
+10,Karbi Sandbox,5,Imported
+11,Krabi Sandbox,10,Imported
+12,Krabi Sandbox,10,Imported
+13,Krabi Sandbox,10,Imported
+14,Krabi Sandbox,10,Imported
+15,Krabi Sandbox,10,Imported
+16,Krabi Sandbox,10,Imported
+17,Krabi Sandbox,10,Imported
+18,Krabi Sandbox,10,Imported
+19,Krabi Sandbox,10,Imported
+20,Krabi Sandbox,10,Imported
+21,Phang Nga Sandbox,28,
+22,Phang Nga Sandbox,28,
+23,Phang Nga Sandbox,28,
+24,Phang Nga Sandbox,28,
+25,Phang Nga Sandbox,28,
+26,Phang Nga Sandbox,28,
+27,Phang Nga Sandbox,28,
+28,Phang Nga Sandbox,28,
+29,Phang Nga Sandbox,28,
+30,Phang Nga Sandbox,28,
+31,Phang Nga Sandbox,28,
+32,Phang Nga Sandbox,28,
+33,Phang Nga Sandbox,28,
+34,Phang Nga Sandbox,28,
+35,Phang Nga Sandbox,28,
+36,Phang Nga Sandbox,28,
+37,Phang Nga Sandbox,28,
+38,Phang Nga Sandbox,28,
+39,Phang Nga Sandbox,28,
+40,Phang Nga Sandbox,28,
+41,Phang Nga Sandbox,28,
+42,Phang Nga Sandbox,28,
+43,Phang Nga Sandbox,28,
+44,Phang Nga Sandbox,28,
+45,Phang Nga Sandbox,28,
+46,Phang Nga Sandbox,28,
+47,Phang Nga Sandbox,28,
+48,Phang Nga Sandbox,28,
+49,Phare Sandbox,2,Imported
+50,Phare Sandbox,2,Imported
+51,Phrae Sandbox,1,Imported
+52,Phunga Sandbox,6,Imported
+53,Phunga Sandbox,6,Imported
+54,Phunga Sandbox,6,Imported
+55,Phunga Sandbox,6,Imported
+56,Phunga Sandbox,6,Imported
+57,Phunga Sandbox,6,Imported
+58,Prachuap Sandbox,3,
+59,Prachuap Sandbox,3,
+60,Prachuap Sandbox,3,
+61,Rayong Sandbox,2,
+62,Rayong Sandbox,2,
+63,Samui Plus,3,Imported
+64,Samui Plus,3,Imported
+65,Samui Plus,3,Imported
+66,Samut Prakan Sandbox,5,
+67,Samut Prakan Sandbox,5,
+68,Samut Prakan Sandbox,5,
+69,Samut Prakan Sandbox,5,
+70,Samut Prakan Sandbox,5,
+71,Trat sandbox,1,
+72,Udon Sandbox,1,
+73,prachuap Sandbox,1,
+74,กลับมาจาก จ.กทม.,1,
+75,นครสวรรค์,2,
+76,นครสวรรค์,2,
+77,นักกีฬา,5,
+78,นักกีฬา,5,
+79,นักกีฬา,5,
+80,นักกีฬา,5,
+81,นักกีฬา,5,
+82,บุคลากรทางการเเพทย์,1,
+83,บุคลากรทางการแพทย์,1,
+84,พื้นที่เสียง,1,
+85,มาจากพื้นที่เสียง จ.ปทุมธานี,1,
+86,มาจากพื้นที่เสี่ยง,1,Community
+87,มาจากพื้นที่เสี่ยง จ.ปทุมธานี,1,
+88,มีอาการ มาจาก กทม. พนักงานร้านอาหาร,1,
+89,รับจ้างขนของที่ตลาดท่ายาง,1,
+90,ร่วมงานศพในหมู่บ้านทุกวัน,1,
+91,สน.วัดพระยาไกร,1,
+92,สัมผัสสามีสะอาด เขตบ้าน (รพ.มหาชัย 2),1,
+93,สัมผัสใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้ใกล้ชิดกับผู้ป่วยยืนยันรายก่อนหน้านี้,1,
+94,อาชีพเสี่ยง,1,
+95,อิ่นๆ,1,Unknown
+96,อืนๆ,1,Unknown
+97,เดินทางจากพื้นที่เสี่ยง,2,Community
+98,เดินทางจากพื้นที่เสี่ยง,2,Community
+99,เดินทางมาจากพื้นที่จังหวัดเสี่ยง,1,
+100,เดินทางมาจากพื้นที่เสี่ยง จ.กรุงเทพฯ จอมทอง,1,Community
+101,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,6,
+102,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,6,
+103,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,6,
+104,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,6,
+105,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,6,
+106,เพื่อเฝ้าระวังเชื้อกลายพันธุ์,6,
